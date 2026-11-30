@@ -146,7 +146,7 @@
       "titulo": "Balança de Bioimpedância Bluetooth",
       "link": "https://link.amazon/B09QTmCst",
       "pagina": "p/balanca-bioimpedancia-amazon.html",
-      "imagem": "img/balanca-amazon.png",
+      "imagem": "img/balanca-amazon.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/balanca-bioimpedancia-amazon.html",
       "cartoes": [
         {
@@ -158,7 +158,8 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": false
+      "fixado": true,
+      "imagem_sha256": "dcf594c4a5834074a57099fa929f3579d6d0f983fa5aee7a28e3dad303468356"
     },
     {
       "slug": "balanca-bioimpedancia-ml",
@@ -803,7 +804,7 @@
         }
       ],
       "fixado": true,
-      "imagem_sha256": "0ebc9e30b1628180b568174e58a21c2637fa619c0f2f481627d02a01ec66d8a8"
+      "imagem_sha256": "77a202c195e120c396c0768447edaf80e7985ee951ab1e38c5511fbe53be31af"
     },
     {
       "slug": "robo-aspirador-redroad-r11",
@@ -979,7 +980,7 @@
       "titulo": "SSD SATA 240 GB ADATA SU650",
       "link": "https://link.amazon/B0hjrtiiV",
       "pagina": "p/ssd-sata-240-adata.html",
-      "imagem": "img/ssd-sata-240-adata.png",
+      "imagem": "img/ssd-sata-240-adata.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/ssd-sata-240-adata.html",
       "cartoes": [
         {
@@ -991,7 +992,8 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": false
+      "fixado": true,
+      "imagem_sha256": "3915d1fa64978012582307a49e0073da34c8eb161bd71d934dc0b91511413c64"
     },
     {
       "slug": "ssd-sata-500-sandisk",

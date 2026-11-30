@@ -5,3 +5,31 @@
 [2026-11-29 10:47:01] [proteção] OK: todos os produtos protegidos estão no site.
 [2026-11-29 11:10:44] [proteção] OK: todos os produtos protegidos estão no site.
 [2026-11-29 22:00:58] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-11-29 22:05:43] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-11-29 22:34:45] [proteção] PROBLEMA: balanca-bioimpedancia-amazon / imagem_ausente / img/balanca-amazon.png
+[2026-11-29 22:34:45] [proteção] PROBLEMA: patinete-eletrico-gm5 / imagem_trocada / img/patinete-gm5-p1.jpg (hash diferente do fixado)
+[2026-11-29 22:34:45] [proteção] PROBLEMA: ssd-sata-240-adata / imagem_ausente / img/ssd-sata-240-adata.png
+[2026-11-29 22:34:45] [proteção] 3 problema(s). Rode --restaurar.
+[2026-11-29 22:35:08] [proteção] balanca-bioimpedancia-amazon: manifesto atualizado.
+[2026-11-29 22:35:09]   [proteção] backup ignorado para patinete-eletrico-gm5 (estado com problema)
+[2026-11-29 22:35:09]   [proteção] backup ignorado para ssd-sata-240-adata (estado com problema)
+[2026-11-29 22:35:09] [proteção] backup atualizado para 44 produto(s).
+[2026-11-29 22:35:09] [proteção] balanca-bioimpedancia-amazon: imagem refixada (img/balanca-amazon.jpg).
+[2026-11-29 22:35:09] [proteção] balanca-bioimpedancia-amazon: manifesto atualizado.
+[2026-11-29 22:35:09]   [proteção] backup ignorado para patinete-eletrico-gm5 (estado com problema)
+[2026-11-29 22:35:09]   [proteção] backup ignorado para ssd-sata-240-adata (estado com problema)
+[2026-11-29 22:35:09] [proteção] backup atualizado para 44 produto(s).
+[2026-11-29 22:35:10] [proteção] patinete-eletrico-gm5: manifesto atualizado.
+[2026-11-29 22:35:10]   [proteção] backup ignorado para patinete-eletrico-gm5 (estado com problema)
+[2026-11-29 22:35:10]   [proteção] backup ignorado para ssd-sata-240-adata (estado com problema)
+[2026-11-29 22:35:10] [proteção] backup atualizado para 44 produto(s).
+[2026-11-29 22:35:10] [proteção] patinete-eletrico-gm5: imagem refixada (img/patinete-gm5-p1.jpg).
+[2026-11-29 22:35:10] [proteção] patinete-eletrico-gm5: manifesto atualizado.
+[2026-11-29 22:35:11]   [proteção] backup ignorado para ssd-sata-240-adata (estado com problema)
+[2026-11-29 22:35:11] [proteção] backup atualizado para 45 produto(s).
+[2026-11-29 22:35:11] [proteção] ssd-sata-240-adata: manifesto atualizado.
+[2026-11-29 22:35:11] [proteção] backup atualizado para 46 produto(s).
+[2026-11-29 22:35:11] [proteção] ssd-sata-240-adata: imagem refixada (img/ssd-sata-240-adata.jpg).
+[2026-11-29 22:35:11] [proteção] ssd-sata-240-adata: manifesto atualizado.
+[2026-11-29 22:35:12] [proteção] backup atualizado para 46 produto(s).
+[2026-11-29 22:35:12] [proteção] OK: todos os produtos protegidos estão no site.
