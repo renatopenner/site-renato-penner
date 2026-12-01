@@ -324,3 +324,17 @@ M auto.html
 ?? scripts/_incluir_historico.py
 ?? scripts/historico_precos.py
 [2026-12-01 00:22:42] Executando git add e git commit...
+[2026-12-01 00:22:45] [main b14e3f9] Atualização diária de preços — 01/12/2026 (08:00)
+ 256 files changed, 3353 insertions(+), 662 deletions(-)
+ create mode 100644 dados/historico.json
+ create mode 100644 dados/historico_precos.jsonl
+ create mode 100644 historico.html
+ create mode 100644 js/historico.js
+ create mode 100644 logs/precos_2026-12-01.log
+ create mode 100644 logs/protecao_2026-12-01.log
+ create mode 100644 scripts/_incluir_historico.py
+ create mode 100644 scripts/historico_precos.py
+[2026-12-01 00:22:45] Sincronizando com o remoto (git pull --rebase)...
+[2026-12-01 00:22:47] Enviando alterações para o GitHub Pages (git push origin main)...
+[2026-12-01 00:22:50] Push concluído com sucesso! GitHub Pages publicando...
+[2026-12-01 00:22:50] === MOTOR DE PREÇOS CONCLUÍDO COM SUCESSO ===

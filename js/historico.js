@@ -161,6 +161,7 @@
     if (!validos.length) return '<div class="hp-vazio">Ainda não há leituras de preço para este produto.</div>';
     var min = Math.min.apply(null, validos), max = Math.max.apply(null, validos);
     var faixa = max - min;
+    var plano = faixa < 0.01;
     if (!faixa) { min = min * 0.97; max = max * 1.03 || 1; faixa = max - min; }
     var folga = faixa * 0.12;
     var yMin = Math.max(0, min - folga), yMax = max + folga;
@@ -169,13 +170,14 @@
     var Y = function (v) { return mt + ih - ((v - yMin) / (yMax - yMin)) * ih; };
 
     var linhasY = "", passos = 4;
+    var casas = (yMax - yMin) < 5 ? 2 : (yMax - yMin) < 50 ? 1 : 0;
     for (var g = 0; g <= passos; g++) {
       var val = yMin + ((yMax - yMin) * g) / passos;
       var yp = Y(val);
       linhasY += '<line x1="' + ml + '" y1="' + yp.toFixed(1) + '" x2="' + (W - mr) + '" y2="' + yp.toFixed(1) +
         '" stroke="var(--linha)" stroke-width="1" stroke-dasharray="' + (g === 0 ? "0" : "3 4") + '"/>';
       linhasY += '<text x="' + (ml - 8) + '" y="' + (yp + 3.5).toFixed(1) + '" text-anchor="end" font-size="10.5" fill="var(--texto-sub)">' +
-        val.toLocaleString("pt-BR", { minimumFractionDigits: 0, maximumFractionDigits: 0 }) + "</text>";
+        val.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas }) + "</text>";
     }
 
     var coords = pontos.map(function (p, i) {
@@ -197,7 +199,7 @@
     });
 
     var marcas2 = "";
-    [["min", idxMin, "var(--verde)"], ["max", idxMax, "#dc5b5b"]].forEach(function (t) {
+    if (!plano) [["min", idxMin, "var(--verde)"], ["max", idxMax, "#dc5b5b"]].forEach(function (t) {
       var c = coords[t[1]];
       if (!c) return;
       marcas2 += '<circle cx="' + c.x.toFixed(1) + '" cy="' + c.y.toFixed(1) + '" r="4.5" fill="' + t[2] + '" stroke="var(--card)" stroke-width="2"/>';
