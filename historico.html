@@ -85,6 +85,7 @@
       <option value="preco">Menor preço</option>
       <option value="recente">Atualizado há menos tempo</option>
     </select>
+    <button id="hp-csv" class="hp-ordem" type="button" title="Baixar a série completa em CSV (abre no Excel)">⤓ CSV</button>
   </div>
   <div class="hp-chips" id="hp-chips"></div>
   <div class="hp-lista" id="hp-lista"></div>
@@ -176,6 +177,21 @@
     });
     document.getElementById('hp-q').addEventListener('input',function(e){ Q=e.target.value.trim(); render(); });
     document.getElementById('hp-ordem').addEventListener('change',function(e){ ORDEM=e.target.value; render(); });
+    document.getElementById('hp-csv').addEventListener('click',function(){
+      var linhas=['produto;slug;data;preco;preco_antigo;loja'];
+      Object.keys(DADOS.produtos).forEach(function(k){
+        var p=DADOS.produtos[k];
+        p.pontos.forEach(function(pt){
+          linhas.push([(p.t||k).replace(/;/g,','),k,pt[0],pt[1]==null?'':String(pt[1]).replace('.',','),pt[2]==null?'':String(pt[2]).replace('.',','),(p.loja||'').replace(/;/g,',')].join(';'));
+        });
+      });
+      var blob=new Blob(['\ufeff'+linhas.join('\r\n')],{type:'text/csv;charset=utf-8'});
+      var a=document.createElement('a');
+      a.href=URL.createObjectURL(blob);
+      a.download='historico-precos-pennertech-'+DADOS.atualizado+'.csv';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+    });
     render();
   }).catch(function(e){
     document.getElementById('hp-total').textContent='Não foi possível carregar o histórico agora.';
