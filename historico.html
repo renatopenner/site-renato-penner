@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)pt_tema=(escuro|claro)/);document.documentElement.setAttribute("data-tema",m?m[1]:"claro")}catch(e){document.documentElement.setAttribute("data-tema","claro")}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Histórico de preços de todos os produtos — Penner Tech</title>
+<meta name="description" content="Quanto custava e quanto custa hoje cada produto recomendado aqui: série histórica de preços, mínimo, máximo e variação desde a primeira conferência.">
+<link rel="canonical" href="https://loja.pennertech.com.br/historico.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Penner Tech">
+<meta property="og:title" content="Histórico de preços de todos os produtos — Penner Tech">
+<meta property="og:description" content="Série histórica de preços de todos os produtos recomendados: mínimo, máximo e variação.">
+<meta property="og:url" content="https://loja.pennertech.com.br/historico.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#f7fafc">
+<meta property="og:image" content="https://loja.pennertech.com.br/img/og-image.png?v=e7696119">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png?v=9fb83174">
+<link rel="stylesheet" href="css/style.css?v=4cf08b7c">
+<style>
+.hp-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:6px 0 14px}
+.hp-busca{flex:1 1 260px;min-width:220px;position:relative}
+.hp-busca input{width:100%;font:inherit;font-size:14px;padding:11px 14px 11px 38px;border-radius:11px;
+  border:1px solid var(--ghost-borda);background:var(--card);color:var(--texto)}
+.hp-busca input:focus{outline:none;border-color:var(--acento)}
+.hp-busca svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.55}
+.hp-ordem{font:inherit;font-size:13px;padding:11px 12px;border-radius:11px;border:1px solid var(--ghost-borda);
+  background:var(--card);color:var(--texto);cursor:pointer}
+.hp-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.hp-chips button{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--chip-borda);background:var(--chip-fundo);color:var(--texto-sub)}
+.hp-chips button.on{background:var(--chip-on-fundo);border-color:var(--chip-on-borda);color:var(--chip-on-texto);font-weight:600}
+.hp-lista{display:flex;flex-direction:column;gap:8px;margin-bottom:40px}
+.hrow{display:grid;grid-template-columns:56px minmax(0,1fr) 92px 96px 84px 92px;gap:14px;align-items:center;
+  padding:11px 14px;background:var(--card);border:1px solid var(--card-borda);border-radius:13px;
+  cursor:pointer;transition:border-color .15s,transform .15s}
+.hrow:hover{border-color:var(--acento);transform:translateY(-1px)}
+.hrow img{width:56px;height:56px;object-fit:contain;border-radius:9px;background:var(--bg2)}
+.hrow .semimg{width:56px;height:56px;border-radius:9px;background:var(--bg2);display:flex;align-items:center;justify-content:center;font-size:19px;opacity:.5}
+.hrow h4{margin:0;font-size:14px;line-height:1.35;color:var(--texto);font-weight:600;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hrow .loja{font-size:11.5px;color:var(--texto-sub);margin-top:3px;display:block}
+.hrow .cell{text-align:right;white-space:nowrap}
+.hrow .cell b{display:block;font-size:14px;font-weight:650;color:var(--texto);font-variant-numeric:tabular-nums}
+.hrow .cell small{display:block;font-size:10.5px;font-weight:400;color:var(--texto-sub);margin-top:3px;text-transform:uppercase;letter-spacing:.3px}
+.hrow .min b{color:var(--verde)}
+.hrow .var b{color:var(--texto-sub)}
+.hrow .var b.up{color:#dc5b5b}
+.hrow .var b.down{color:var(--verde)}
+.hp-vazio2{padding:30px;text-align:center;color:var(--texto-sub);font-size:14px}
+.hp-total{font-size:13px;color:var(--texto-sub);margin:0 0 14px}
+@media(max-width:760px){
+  .hrow{grid-template-columns:46px minmax(0,1fr) 88px;grid-template-areas:"img tit atual" "img loja min";row-gap:4px}
+  .hrow img,.hrow .semimg{width:46px;height:46px;grid-area:img}
+  .hrow .tit{grid-area:tit}.hrow .min{grid-area:min}.hrow .atual{grid-area:atual}
+  .hrow .sp,.hrow .max,.hrow .var{display:none}
+}
+</style>
+<script defer src="js/ofertas.js"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a href="index.html" class="logo" aria-label="Penner Tech — início"><img width="1024" height="1024" src="img/marca.png?v=37f05fa5" alt=""><span><b>PENNER</b> <em>TECH</em><small>TECNOLOGIA E RECOMENDAÇÕES</small></span></a>
+  <nav class="links"><a class="link " href="index.html">Início</a><a class="link " href="promocoes.html">Ofertas</a><a class="link " href="notebooks.html">Notebooks</a><a class="link " href="ssd.html">SSD</a><a class="link " href="carregadores.html">Carregadores</a><a class="link " href="saude.html">Saúde</a><a class="link " href="casa.html">Casa</a><a class="link " href="auto.html">Auto</a><a class="link " href="perifericos.html">Periféricos</a><a class="link " href="moda.html">Moda</a><a class="link on" href="historico.html">Histórico</a><a class="link " href="sobre.html">Sobre</a></nav>
+  <div class="dir"><button id="btn-tema" class="tema" type="button" aria-label="Alternar tema claro e escuro" title="Ativar tema escuro">🌙</button><a class="link site-link" href="https://viagens.pennertech.com.br/" target="_blank" rel="noopener" title="PennerTech Viagens — Hotéis & Resorts"><img src="img/viagens-ico.svg" alt="" width="18" height="18"><span>Viagens</span></a><a class="link site-link" href="https://baixa.pennertech.com.br/" target="_blank" rel="noopener" title="Baixa Certa — Apps Grátis Oficiais"><img src="img/baixacerta-ico.svg" alt="" width="18" height="18"><span>Baixa Certa</span></a><a class="link site-link" href="https://baixatube.pennertech.com.br/" target="_blank" rel="noopener" title="BaixaTube Web"><img src="img/baixatube-ico.svg" alt="" width="18" height="18"><span>BaixaTube</span></a><a class="link" href="https://www.youtube.com/@renatopenner" target="_blank" rel="noopener">YouTube ↗</a></div>
+</div></header>
+<main class="wrap">
+  <div class="migalha"><a href="index.html">Início</a> / Histórico de preços</div>
+  <section class="hero" style="padding:34px 0 6px">
+    <h1>Histórico de preços</h1>
+    <p class="lead">Todo dia o preço publicado de cada produto recomendado aqui é registrado. Clique em qualquer linha para ver o gráfico completo.</p>
+  </section>
+  <p class="hp-total" id="hp-total">Carregando…</p>
+  <div class="hp-head">
+    <div class="hp-busca">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="hp-q" type="search" placeholder="Buscar produto…" autocomplete="off">
+    </div>
+    <select id="hp-ordem" class="hp-ordem" aria-label="Ordenar">
+      <option value="nome">Nome (A–Z)</option>
+      <option value="queda">Maior queda</option>
+      <option value="alta">Maior alta</option>
+      <option value="preco">Menor preço</option>
+      <option value="recente">Atualizado há menos tempo</option>
+    </select>
+  </div>
+  <div class="hp-chips" id="hp-chips"></div>
+  <div class="hp-lista" id="hp-lista"></div>
+</main>
+<footer><div class="wrap">
+  <img width="1125" height="585" class="marca" src="img/lockup-rodape.png?v=47717ab9" alt="Penner Tech — Tecnologia e recomendações">
+  <div class="aviso"><strong>Aviso de afiliado:</strong> os links deste site são de afiliado.
+  Se você comprar por eles, eu recebo uma comissão da loja — <strong>sem nenhum custo a mais para você</strong>.
+  Preços e disponibilidade são da data indicada em cada produto e podem mudar sem aviso.</div>
+  <div>Penner Tech · Recomendações de TI que eu testei ·
+  <a href="https://baixa.pennertech.com.br/" target="_blank" rel="noopener">Baixa Certa</a> · <a href="https://viagens.pennertech.com.br/" target="_blank" rel="noopener">Viagens</a> · <a href="sobre.html">Sobre</a> · <a href="contato.html">Contato</a> · <a href="https://www.youtube.com/@renatopenner" target="_blank" rel="noopener">YouTube</a> ·
+  <a href="https://www.instagram.com/pennerrenato/" target="_blank" rel="noopener">Instagram</a></div>
+</div></footer><script src="js/tema.js"></script>
+<script src="js/historico.js"></script>
+<script>
+(function(){
+  var brl = function(v){ return v==null?'—':'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}); };
+  var dd = function(iso){ if(!iso) return ''; var p=iso.split('-'); return p[2]+'/'+p[1]+'/'+p[0]; };
+  var hoje = new Date().toISOString().slice(0,10);
+  var dias = function(iso){ return Math.round((new Date(hoje+'T12:00:00')-new Date(iso+'T12:00:00'))/86400000); };
+
+  function spark(pontos,W,H){
+    var v = pontos.map(function(p){return p[1]!=null?p[1]:p[2];}).filter(function(x){return x!=null;});
+    if(v.length<2) return '';
+    var mn=Math.min.apply(null,v), mx=Math.max.apply(null,v), f=(mx-mn);
+    var x=function(i){return (i/(v.length-1))*(W-2)+1;};
+    if (f < 0.01) {
+      return '<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-hidden="true"><line x1="1" y1="'+(H/2)+'" x2="'+(W-1)+'" y2="'+(H/2)+'" stroke="var(--linha)" stroke-width="1.6" stroke-linecap="round"/></svg>';
+    }
+    var y=function(n){return H-1-((n-mn)/f)*(H-2);};
+    var d=v.map(function(n,i){return (i?'L':'M')+x(i).toFixed(1)+' '+y(n).toFixed(1);}).join(' ');
+    var cor = v[v.length-1] > v[0] ? '#dc5b5b' : 'var(--verde)';
+    return '<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-hidden="true"><path d="'+d+'" fill="none" stroke="'+cor+'" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  }
+
+  var DADOS=null, CHIP='todas', ORDEM='nome', Q='';
+
+  function lojas(){
+    var s={}; Object.keys(DADOS.produtos).forEach(function(k){ var l=DADOS.produtos[k].loja||'Outras'; s[l]=(s[l]||0)+1; });
+    return Object.keys(s).sort();
+  }
+
+  function render(){
+    var P = DADOS.produtos, arr = Object.keys(P).map(function(k){ return Object.assign({slug:k}, P[k]); });
+    if (CHIP!=='todas') arr=arr.filter(function(p){return p.loja===CHIP;});
+    if (Q) { var q=Q.toLowerCase(); arr=arr.filter(function(p){return (p.t||'').toLowerCase().indexOf(q)!==-1 || (p.loja||'').toLowerCase().indexOf(q)!==-1;}); }
+    var ord={'nome':function(a,b){return (a.t||'').localeCompare(b.t||'','pt-BR');},
+      'queda':function(a,b){return (a.var||0)-(b.var||0);},
+      'alta':function(a,b){return (b.var||0)-(a.var||0);},
+      'preco':function(a,b){return (a.atual==null?1e12:a.atual)-(b.atual==null?1e12:b.atual);},
+      'recente':function(a,b){return (b.data||'').localeCompare(a.data||'');}}[ORDEM];
+    arr.sort(ord);
+
+    document.getElementById('hp-total').textContent = arr.length+' produto'+(arr.length===1?'':'s')+
+      ' · '+(DADOS.dias||0)+' dias de série, desde '+dd(DADOS.primeira_leitura)+' · última leitura '+dd(DADOS.atualizado);
+
+    var lista=document.getElementById('hp-lista');
+    if(!arr.length){ lista.innerHTML='<div class="hp-vazio2">Nenhum produto encontrado.</div>'; return; }
+    lista.innerHTML = arr.map(function(p){
+      var varTxt = p.var==null ? '—' : (p.var>0?'+':'')+p.var.toFixed(1).replace('.',',')+'%';
+      var cls = p.var>0.05 ? 'up' : p.var<-0.05 ? 'down' : '';
+      var dUlt = p.data ? dias(p.data) : null;
+      var rotulo = dUlt === null ? 'sem leitura' : dUlt === 0 ? 'lido hoje' : dUlt + ' d atrás';
+      return '<div class="hrow" data-slug="'+p.slug+'" role="button" tabindex="0">'+
+        (p.img ? '<img src="'+p.img+'" alt="" loading="lazy">' : '<div class="semimg">🛒</div>')+
+        '<div class="tit"><h4>'+(p.t||p.slug)+'</h4><span class="loja">'+(p.loja||'')+' · '+(p.n>1?p.n+' leituras':p.n===1?'1 leitura':'aguardando leitura')+'</span></div>'+
+        '<div class="sp">'+spark(p.pontos.slice(-40),80,26)+'</div>'+
+        '<div class="cell atual"><b>'+brl(p.atual)+'</b><small>atual</small></div>'+
+        '<div class="cell min"><b>'+brl(p.min)+'</b><small>mínimo</small></div>'+
+        '<div class="cell var"><b class="'+cls+'">'+varTxt+'</b><small>'+rotulo+'</small></div>'+
+      '</div>';
+    }).join('');
+
+    lista.querySelectorAll('.hrow').forEach(function(r){
+      var abrir=function(){ if(window.historicoPrecos) window.historicoPrecos.abrir(r.getAttribute('data-slug')); };
+      r.addEventListener('click',abrir);
+      r.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir();} });
+    });
+  }
+
+  fetch('dados/historico.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(j){
+    DADOS=j;
+    var chips=document.getElementById('hp-chips');
+    var ls=lojas();
+    chips.innerHTML='<button class="on" data-l="todas">Todas as lojas</button>'+ls.map(function(l){return '<button data-l="'+l+'">'+l+'</button>';}).join('');
+    chips.querySelectorAll('button').forEach(function(b){
+      b.onclick=function(){ CHIP=b.getAttribute('data-l');
+        chips.querySelectorAll('button').forEach(function(x){x.classList.remove('on');}); b.classList.add('on'); render(); };
+    });
+    document.getElementById('hp-q').addEventListener('input',function(e){ Q=e.target.value.trim(); render(); });
+    document.getElementById('hp-ordem').addEventListener('change',function(e){ ORDEM=e.target.value; render(); });
+    render();
+  }).catch(function(e){
+    document.getElementById('hp-total').textContent='Não foi possível carregar o histórico agora.';
+    console.warn(e);
+  });
+})();
+</script>
+</body></html>

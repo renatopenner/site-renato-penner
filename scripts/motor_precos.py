@@ -20,6 +20,7 @@ DADOS_DIR = os.path.join(REPO_DIR, "dados")
 LOGS_DIR = os.path.join(REPO_DIR, "logs")
 CATALOGO_PATH = os.path.join(DADOS_DIR, "produtos.json")
 PROTECAO_PATH = os.path.join(REPO_DIR, "scripts", "protege_produtos.py")
+HISTORICO_PATH = os.path.join(REPO_DIR, "scripts", "historico_precos.py")
 
 os.makedirs(LOGS_DIR, exist_ok=True)
 hoje = datetime.now()
@@ -310,6 +311,29 @@ def rodar_protecao(*args):
     return res.returncode
 
 
+def rodar_historico():
+    """Registra a foto diária de preços e regenera dados/historico.json.
+
+    Falha aqui nunca derruba a publicação: o histórico é complementar à loja.
+    """
+    if not os.path.exists(HISTORICO_PATH):
+        log("Aviso: histórico de preços não encontrado; seguindo sem ele.")
+        return 0
+    try:
+        res = subprocess.run([sys.executable, HISTORICO_PATH, "--registrar", "--gerar"],
+                             cwd=REPO_DIR, capture_output=True, text=True, encoding="utf-8",
+                             errors="replace", timeout=600)
+    except Exception as e:  # noqa: BLE001
+        log(f"Aviso: falha ao atualizar o histórico de preços: {e}")
+        return 1
+    for linha in (res.stdout or "").strip().splitlines():
+        log("  " + linha)
+    if res.returncode != 0:
+        log(f"Aviso: histórico retornou código {res.returncode} (site segue normal).")
+        log("  " + (res.stderr or "").strip().splitlines()[-1][:300] if (res.stderr or "").strip() else "")
+    return res.returncode
+
+
 def main():
     log(f"=== INICIANDO MOTOR DE PREÇOS PENNER TECH ({data_str}) ===")
     
@@ -334,6 +358,9 @@ def main():
         p["ultima_conferencia"] = data_str
     with open(CATALOGO_PATH, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)
+
+    # 4b. Histórico de preços: foto do dia + agregado do site
+    rodar_historico()
 
     # 5. Protege produtos: registra novas páginas, refaz backup e valida tudo
     if rodar_protecao("--rotina") != 0:
