@@ -672,6 +672,29 @@
       "fixado": false
     },
     {
+      "slug": "lenovo-ideapad-slim-3-core5-16gb-512gb",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 15IWC11 (Core 5 · 16GB · 512GB)",
+      "link": "https://magazineluiza.onelink.me/589508454/j2vftcys",
+      "pagina": "p/lenovo-ideapad-slim-3-core5-16gb-512gb.html",
+      "imagem": "img/lenovo-ideapad-slim-3-core5-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-core5-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "luva-isolante-eletricista-400v",
       "titulo": "Luvas Isolantes para Eletricista CW 400V Antiderrapante",
       "link": "https://meli.la/2D5RWdM",
