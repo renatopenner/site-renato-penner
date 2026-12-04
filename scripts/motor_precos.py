@@ -127,7 +127,7 @@ def carregar_e_sincronizar_catalogo():
             with open(page_path, "r", encoding="utf-8", errors="ignore") as pf:
                 html = pf.read()
                 
-            m_title = re.search(r'<title>(.*?) — Renato Penner</title>', html)
+            m_title = re.search(r'<title>(.*?) — (?:Renato Penner|Penner Tech)</title>', html)
             title = m_title.group(1).strip() if m_title else slug
             
             m_link = re.search(r'<a\s+class="btn"[^>]*href="([^"]+)"', html)
@@ -298,9 +298,11 @@ def rodar_protecao(*args):
         log("Aviso: protetor de produtos não encontrado; seguindo sem ele.")
         return 0
     try:
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "utf-8"
         res = subprocess.run([sys.executable, PROTECAO_PATH, *args], cwd=REPO_DIR,
                              capture_output=True, text=True, encoding="utf-8",
-                             errors="replace", timeout=300)
+                             errors="replace", env=env, timeout=300)
     except Exception as e:  # noqa: BLE001
         log(f"Erro ao executar a proteção de produtos: {e}")
         return 2
@@ -320,9 +322,11 @@ def rodar_historico():
         log("Aviso: histórico de preços não encontrado; seguindo sem ele.")
         return 0
     try:
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "utf-8"
         res = subprocess.run([sys.executable, HISTORICO_PATH, "--registrar", "--gerar"],
                              cwd=REPO_DIR, capture_output=True, text=True, encoding="utf-8",
-                             errors="replace", timeout=600)
+                             errors="replace", env=env, timeout=600)
     except Exception as e:  # noqa: BLE001
         log(f"Aviso: falha ao atualizar o histórico de preços: {e}")
         return 1
@@ -349,6 +353,19 @@ def main():
     # 2. Carrega catálogo e descobre novos produtos criados em p/*.html
     catalog = carregar_e_sincronizar_catalogo()
     log(f"Total de {len(catalog)} produtos no catálogo.")
+
+    # 2b. Consulta preços reais nas lojas (Mercado Livre, Amazon, etc.)
+    try:
+        from coletor_precos import atualizar_catalogo_precos
+        log("Consultando preços reais nas lojas...")
+        stats = atualizar_catalogo_precos(catalog, log_fn=log)
+        log(
+            f"Coleta concluída: {stats['atualizados']} conferidos ao vivo "
+            f"({stats['alterados']} alterados), {stats['mantidos']} mantidos, "
+            f"{stats['pulados']} pulados."
+        )
+    except Exception as e:
+        log(f"Aviso: falha na coleta de preços ao vivo ({e}); mantendo preços do catálogo.")
     
     # 3. Atualiza HTMLs (páginas individuais e cards)
     atualizar_arquivos_html(catalog)
