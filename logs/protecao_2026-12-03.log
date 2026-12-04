@@ -2,6 +2,7 @@
 [2026-12-03 08:00:15] [proteção] manifesto com 46 produtos (0 novos).
 [2026-12-03 08:00:15] [proteção] tudo certo: nenhum produto removido.
 [2026-12-03 08:00:17] [proteção] backup atualizado para 46 produto(s).
+<<<<<<< Updated upstream
 [2026-12-03 10:29:08]   [proteção] novo produto registrado: lenovo-ideapad-slim-3-core5-16gb-512gb
 [2026-12-03 10:29:08] [proteção] manifesto com 47 produtos (1 novos).
 [2026-12-03 10:29:08] [proteção] tudo certo: nenhum produto removido.
@@ -27,3 +28,6 @@
 [2026-12-03 23:02:03] [proteção] manifesto com 50 produtos (0 novos).
 [2026-12-03 23:02:03] [proteção] tudo certo: nenhum produto removido.
 [2026-12-03 23:02:04] [proteção] backup atualizado para 50 produto(s).
+=======
+[2026-12-03 08:00:24] [proteção] OK: todos os produtos protegidos estão no site.
+>>>>>>> Stashed changes
