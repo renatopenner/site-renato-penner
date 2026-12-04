@@ -446,6 +446,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-a16-5g.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -460,6 +464,10 @@
       "imagem": "img/galaxy-a55-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-a55-5g.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -503,6 +511,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-s24.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -518,6 +530,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-s24-fe.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -532,6 +548,10 @@
       "imagem": "img/galaxy-s25-ultra.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-s25-ultra.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -613,6 +633,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/iphone-15.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -627,6 +651,10 @@
       "imagem": "img/iphone-16.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/iphone-16.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -942,6 +970,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/moto-edge-50-fusion.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -956,6 +988,10 @@
       "imagem": "img/moto-g55-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/moto-g55-5g.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -1042,6 +1078,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/poco-x7-pro-5g.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -1057,6 +1097,10 @@
       "sitemap": "https://www.renatopenner.com.br/p/redmi-14c.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         }
@@ -1071,6 +1115,10 @@
       "imagem": "img/redmi-note-13-pro-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/redmi-note-13-pro-5g.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
