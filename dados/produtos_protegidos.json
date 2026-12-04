@@ -1087,6 +1087,25 @@
       "fixado": false
     },
     {
+      "slug": "lixeira-inteligente-16l",
+      "titulo": "Lixeira Inteligente 16L com Sensor Automático (USB)",
+      "link": "https://meli.la/2JFBmHq",
+      "pagina": "p/lixeira-inteligente-16l.html",
+      "imagem": "img/lixeira-inteligente-16l.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/lixeira-inteligente-16l.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "luva-isolante-eletricista-400v",
       "titulo": "Luvas Isolantes para Eletricista CW 400V Antiderrapante",
       "link": "https://meli.la/2D5RWdM",
