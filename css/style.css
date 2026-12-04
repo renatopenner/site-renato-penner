@@ -45,8 +45,8 @@ a{color:var(--acento2);text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(12px);
 border-bottom:1px solid var(--linha)}
-.nav{display:flex;align-items:center;gap:26px;height:66px}
-.links{display:flex;align-items:center;gap:19px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:18px;height:66px}
+.links{display:flex;align-items:center;gap:15px;white-space:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0}
 .links::-webkit-scrollbar{display:none}
 .logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .logo img{height:46px;width:auto;display:block}
@@ -57,12 +57,12 @@ border-bottom:1px solid var(--linha)}
 footer .marca{width:270px;max-width:72%;height:auto;display:block;margin:0 0 20px}
 .nav a.link{color:var(--texto-sub);font-size:13px;font-weight:600;white-space:nowrap}
 .nav a.link:hover,.nav a.link.on{color:var(--texto)}
-.nav .dir{margin-left:auto;display:flex;gap:16px;align-items:center}
+.nav .dir{margin-left:auto;display:flex;gap:10px;align-items:center;padding-left:14px;border-left:1px solid var(--linha);flex:0 0 auto}
 .tema{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;
 border:1px solid var(--borda-suave);background:var(--card);color:var(--texto);font-size:15px;line-height:1;
 cursor:pointer;transition:border-color .15s,background .15s,transform .15s;flex:0 0 auto}
 .tema:hover{border-color:var(--acento);transform:translateY(-1px)}
-.hero{padding:64px 0 34px}
+.hero{padding:44px 0 24px}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 background:radial-gradient(1100px 520px at 78% -12%,var(--radial1),transparent 62%),
 radial-gradient(900px 460px at 2% 112%,var(--radial2),transparent 66%)}
@@ -211,6 +211,13 @@ padding:9px 14px;border-radius:10px;white-space:nowrap}
 .baixa-cta:hover .bc-btn{background:var(--btn-hover)}
 @media(max-width:640px){.baixa-cta{flex-wrap:wrap}.baixa-cta .bc-btn{width:100%;text-align:center}}
 .nav .dir a.link[href*="baixa-certa"],.nav .dir a.link[href*="baixa.pennertech"]{color:var(--acento2)}
-.nav .dir a.site-link{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.nav .dir a.site-link img{width:18px;height:18px;border-radius:5px;flex:0 0 auto;display:block}
-@media(max-width:520px){.nav .dir{gap:10px}.nav .dir a.site-link span{display:none}}
+.nav .dir a.site-link{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:5px 10px;border-radius:999px;border:1px solid var(--borda-suave);background:var(--card);font-size:12px;transition:border-color .15s,transform .15s}
+.nav .dir a.site-link:hover{border-color:var(--acento);transform:translateY(-1px)}
+.nav .dir a.site-link img{width:16px;height:16px;border-radius:4px;flex:0 0 auto;display:block}
+.cta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 18px}
+.cta-grid .baixa-cta{margin:0;flex-direction:column;align-items:flex-start;gap:12px;padding:16px}
+.cta-grid .baixa-cta .bc-head{display:flex;align-items:center;gap:12px;width:100%}
+.cta-grid .baixa-cta .bc-btn{width:100%;text-align:center;margin-top:auto}
+@media(max-width:920px){.cta-grid{grid-template-columns:1fr}}
+@media(max-width:820px){.nav .dir{padding-left:0;border-left:0}}
+@media(max-width:520px){.nav .dir{gap:8px}.nav .dir a.site-link{padding:5px 7px}.nav .dir a.site-link span{display:none}}
