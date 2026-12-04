@@ -645,3 +645,91 @@ M auto.html
  M ssd.html
 ?? scripts/coletor_precos.py
 [2026-12-03 22:57:44] Executando git add e git commit...
+[2026-12-03 22:57:47] [main 989113d] Atualização diária de preços — 03/12/2026 (08:00)
+ 215 files changed, 1282 insertions(+), 526 deletions(-)
+ create mode 100644 scripts/coletor_precos.py
+[2026-12-03 22:57:47] Sincronizando com o remoto (git pull --rebase)...
+[2026-12-03 22:57:51] Enviando alterações para o GitHub Pages (git push origin main)...
+[2026-12-03 22:57:55] Push concluído com sucesso! GitHub Pages publicando...
+[2026-12-03 22:57:55] === MOTOR DE PREÇOS CONCLUÍDO COM SUCESSO ===
+[2026-12-03 22:58:42] === INICIANDO MOTOR DE PREÇOS PENNER TECH (03/12/2026) ===
+[2026-12-03 22:58:42] Garantindo sincronização com o remoto antes de iniciar (git pull --rebase)...
+[2026-12-03 22:58:43] Repositório sincronizado com sucesso.
+[2026-12-03 22:58:43]   [2026-12-03 22:58:43] [proteção] tudo certo: nenhum produto removido.
+[2026-12-03 22:58:43] Total de 50 produtos no catálogo.
+[2026-12-03 22:58:44] Consultando preços reais nas lojas...
+[2026-12-03 22:58:49]   [Mantido] air-fryer-mondial-family-4l-afn-40-bi: não foi possível obter preço ao vivo (web).
+[2026-12-03 22:58:54]   [Mantido] smart-tv-50-samsung-crystal-uhd-4k-du7700: não foi possível obter preço ao vivo (web).
+[2026-12-03 22:58:58]   [Alterado] balanca-bioimpedancia-amazon: R$ 26,99 -> R$ 27,90
+[2026-12-03 22:59:01]   [Confirmado] balanca-bioimpedancia-ml: R$ 25,99
+[2026-12-03 22:59:16]   [Mantido] basike-65w: não foi possível obter preço ao vivo (ml).
+[2026-12-03 22:59:18]   [Confirmado] bicicleta-eletrica-cavalletta-c10: R$ 6.717,07
+[2026-12-03 22:59:21]   [Confirmado] bicicleta-eletrica-cavalletta-c12: R$ 8.999,00
+[2026-12-03 22:59:22]   [Confirmado] bomba-pneu-portatil: R$ 75,99
+[2026-12-03 22:59:24]   [Confirmado] caixa-som-coolmusic: R$ 23,40
+[2026-12-03 22:59:27]   [Confirmado] cascata-led-10m: R$ 59,24
+[2026-12-03 22:59:29]   [Confirmado] combo-logitech-mk235: R$ 140,00
+[2026-12-03 22:59:31]   [Confirmado] galaxy-book4: R$ 3.899,90
+[2026-12-03 22:59:32]   [Confirmado] garrafa-termica-1000: R$ 36,66
+[2026-12-03 22:59:34]   [Confirmado] jbl-boombox-4: R$ 2.720,12
+[2026-12-03 22:59:36]   [Confirmado] kit-camisetas-dryfit: R$ 48,67
+[2026-12-03 22:59:37]   [Confirmado] kit-prateleiras-madeira: R$ 78,11
+[2026-12-03 22:59:38]   [Confirmado] kit-refletor-led-400w: R$ 59,98
+[2026-12-03 22:59:54]   [Mantido] patinete-eletrico-dobravel-350w: não foi possível obter preço ao vivo (ml).
+[2026-12-03 22:59:55]   [Confirmado] ssd-nvme-1tb-sandisk: R$ 949,90
+[2026-12-03 22:59:57]   [Confirmado] ssd-nvme-500-wdgreen: R$ 639,89
+[2026-12-03 22:59:59]   [Confirmado] ssd-sata-1tb-sandisk: R$ 1.099,75
+[2026-12-03 23:00:02]   [Mantido] ssd-sata-240-adata: não foi possível obter preço ao vivo (amazon).
+[2026-12-03 23:00:04]   [Confirmado] ssd-sata-500-sandisk: R$ 598,00
+[2026-12-03 23:00:06]   [Confirmado] asus-vivobook-go-15-ryzen5-win11: R$ 3.189,90
+[2026-12-03 23:00:09]   [Confirmado] acer-aspire-16-core-ultra-5: R$ 4.409,10
+[2026-12-03 23:00:12]   [Confirmado] asus-vivobook-go-15-i3-linux: R$ 2.556,68
+[2026-12-03 23:00:15]   [Confirmado] asus-vivobook-go-15-i3-8gb-512gb: R$ 3.154,68
+[2026-12-03 23:00:17]   [Confirmado] asus-vivobook-go-15-ryzen5-linux: R$ 3.099,00
+[2026-12-03 23:00:21]   [Confirmado] mala-bordo-sweet-studio: R$ 199,90
+[2026-12-03 23:00:24]   [Confirmado] kit-2-cameras-woosh: R$ 161,03
+[2026-12-03 23:00:27]   [Confirmado] dock-station-dual-sata-clone: R$ 169,00
+[2026-12-03 23:00:43]   [Mantido] hub-7-em-1-usb-c-3a: não foi possível obter preço ao vivo (ml).
+[2026-12-03 23:00:58]   [Mantido] hd-storage-5-baias-orico: não foi possível obter preço ao vivo (ml).
+[2026-12-03 23:01:01]   [Confirmado] multimetro-digital-portatil-dt830b: R$ 22,99
+[2026-12-03 23:01:03]   [Confirmado] luva-isolante-eletricista-400v: R$ 59,99
+[2026-12-03 23:01:06]   [Confirmado] basike-35w-cabo: R$ 53,27
+[2026-12-03 23:01:08]   [Confirmado] dell-alienware-16-aurora-ac16250: R$ 11.990,00
+[2026-12-03 23:01:11]   [Confirmado] soundcore-p30i-anker: R$ 189,00
+[2026-12-03 23:01:14]   [Confirmado] jbl-partybox-stage-320: R$ 5.000,00
+[2026-12-03 23:01:17]   [Confirmado] vaio-fe16-ryzen7-linux: R$ 3.609,05
+[2026-12-03 23:01:20]   [Confirmado] mochila-viagem-notebook-impermeavel-42l: R$ 57,07
+[2026-12-03 23:01:36]   [Mantido] patinete-eletrico-gm5: não foi possível obter preço ao vivo (ml).
+[2026-12-03 23:01:39]   [Confirmado] walkie-talkie-baofeng-bf-777s: R$ 99,00
+[2026-12-03 23:01:41]   [Confirmado] robo-aspirador-redroad-r11: R$ 1.399,00
+[2026-12-03 23:01:44]   [Confirmado] robo-aspirador-redroad-r11-max: R$ 2.299,00
+[2026-12-03 23:01:46]   [Mantido] lenovo-ideapad-slim-3-core5-16gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-03 23:01:53]   [Mantido] lenovo-ideapad-slim-3-ryzen5-8gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-03 23:01:58]   [Mantido] lenovo-loq-i5-13450hx-rtx3050-16gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-03 23:02:02]   [Mantido] lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled: não foi possível obter preço ao vivo (web).
+[2026-12-03 23:02:02] Coleta concluída: 37 conferidos ao vivo (1 alterados), 12 mantidos, 1 pulados.
+[2026-12-03 23:02:02] Iniciando atualização dos blocos de preço nos arquivos HTML...
+[2026-12-03 23:02:02]   Página p/balanca-bioimpedancia-amazon.html atualizada!
+[2026-12-03 23:02:02]   Cards atualizados em index.html!
+[2026-12-03 23:02:02]   Cards atualizados em saude.html!
+[2026-12-03 23:02:03]   Foto de 2026-12-03: 1 registros atualizados, 50 produtos, 1489 linhas no histórico.
+[2026-12-03 23:02:03]   Agregado gerado: 50 produtos, 38 dias, desde 2026-10-26.
+[2026-12-03 23:02:04]   [2026-12-03 23:02:03] [proteção] manifesto com 50 produtos (0 novos).
+[2026-12-03 23:02:04]   [2026-12-03 23:02:03] [proteção] tudo certo: nenhum produto removido.
+[2026-12-03 23:02:04]   [2026-12-03 23:02:04] [proteção] backup atualizado para 50 produto(s).
+[2026-12-03 23:02:04] Verificando alterações no repositório Git...
+[2026-12-03 23:02:05] Alterações detectadas:
+M dados/historico.json
+ M dados/historico_precos.jsonl
+ M dados/produtos.json
+ M dados/produtos_backup/cartoes/index.html/balanca-bioimpedancia-amazon@idx-1.html
+ M dados/produtos_backup/cartoes/saude.html/balanca-bioimpedancia-amazon@idx-0.html
+ M dados/produtos_backup/catalogo.json
+ M dados/produtos_backup/paginas/balanca-bioimpedancia-amazon.html
+ M index.html
+ M logs/precos_2026-12-03.log
+ M logs/protecao_2026-12-03.log
+ M p/balanca-bioimpedancia-amazon.html
+ M saude.html
+ M scripts/coletor_precos.py
+[2026-12-03 23:02:05] Executando git add e git commit...

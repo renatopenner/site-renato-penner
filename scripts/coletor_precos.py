@@ -73,7 +73,7 @@ def classificar_url(url):
         return "skip"
     if "mercadolivre.com" in u or "meli.la" in u:
         return "ml"
-    if "amazon." in u or "amzn." in u:
+    if "amazon." in u or ".amazon" in u or "amzn." in u:
         return "amazon"
     return "web"
 
