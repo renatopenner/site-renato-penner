@@ -674,10 +674,79 @@
     {
       "slug": "lenovo-ideapad-slim-3-core5-16gb-512gb",
       "titulo": "Notebook Lenovo IdeaPad Slim 3 15IWC11 (Core 5 · 16GB · 512GB)",
-      "link": "https://magazineluiza.onelink.me/589508454/j2vftcys",
+      "link": "https://lmdee.link/obO38lEkfZoD",
       "pagina": "p/lenovo-ideapad-slim-3-core5-16gb-512gb.html",
       "imagem": "img/lenovo-ideapad-slim-3-core5-16gb-512gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-core5-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-ideapad-slim-3-ryzen5-8gb-512gb",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 (Ryzen 5 · 8GB · 512GB)",
+      "link": "https://lmdee.link/nLjiQVrRY5cT",
+      "pagina": "p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html",
+      "imagem": "img/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-loq-i5-13450hx-rtx3050-16gb-512gb",
+      "titulo": "Notebook Gamer Lenovo LOQ (i5-13450HX · RTX 3050 · 16GB · 512GB)",
+      "link": "https://lmdee.link/yK8wEoxSxVFX",
+      "pagina": "p/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.html",
+      "imagem": "img/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled",
+      "titulo": "Notebook Lenovo Yoga Slim 7i (Core Ultra 5 · 16GB · 512GB · OLED)",
+      "link": "https://lmdee.link/OIXVILaaHjVk",
+      "pagina": "p/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html",
+      "imagem": "img/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html",
       "cartoes": [
         {
           "pagina": "index.html",

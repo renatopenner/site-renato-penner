@@ -6,3 +6,15 @@
 [2026-12-03 10:29:08] [proteção] manifesto com 47 produtos (1 novos).
 [2026-12-03 10:29:08] [proteção] tudo certo: nenhum produto removido.
 [2026-12-03 10:29:08] [proteção] backup atualizado para 47 produto(s).
+[2026-12-03 21:52:41] [proteção] lenovo-ideapad-slim-3-core5-16gb-512gb: manifesto atualizado.
+[2026-12-03 21:52:43]   [proteção] backup ignorado para lenovo-ideapad-slim-3-core5-16gb-512gb (estado com problema)
+[2026-12-03 21:52:43] [proteção] backup atualizado para 46 produto(s).
+[2026-12-03 21:52:43]   [proteção] novo produto registrado: lenovo-ideapad-slim-3-ryzen5-8gb-512gb
+[2026-12-03 21:52:43]   [proteção] novo produto registrado: lenovo-loq-i5-13450hx-rtx3050-16gb-512gb
+[2026-12-03 21:52:43]   [proteção] novo produto registrado: lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled
+[2026-12-03 21:52:43] [proteção] manifesto com 50 produtos (3 novos).
+[2026-12-03 21:52:43] [proteção] 1 problema(s) encontrado(s). Restaurando...
+[2026-12-03 21:52:43]   [proteção] catálogo restaurado: lenovo-ideapad-slim-3-core5-16gb-512gb
+[2026-12-03 21:52:43] [proteção] restauração concluída.
+[2026-12-03 21:52:44] [proteção] backup atualizado para 50 produto(s).
+[2026-12-03 21:52:51] [proteção] OK: todos os produtos protegidos estão no site.
