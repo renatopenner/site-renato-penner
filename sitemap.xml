@@ -114,4 +114,10 @@
     <loc>https://loja.pennertech.com.br/p/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
+  <url>
+    <loc>https://loja.pennertech.com.br/comparador.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
