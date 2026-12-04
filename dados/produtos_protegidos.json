@@ -438,6 +438,25 @@
       "fixado": false
     },
     {
+      "slug": "galaxy-a06",
+      "titulo": "Samsung Galaxy A06 (128GB)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-a06-128gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-a06.html",
+      "imagem": "img/galaxy-a06.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-a06.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "galaxy-a16-5g",
       "titulo": "Samsung Galaxy A16 5G (128GB)",
       "link": "https://lista.mercadolivre.com.br/samsung-galaxy-a16-5g-128gb?matt_word=renatopenner&matt_tool=86394049",
@@ -457,12 +476,50 @@
       "fixado": false
     },
     {
+      "slug": "galaxy-a36-5g",
+      "titulo": "Samsung Galaxy A36 5G (256GB)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-a36-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-a36-5g.html",
+      "imagem": "img/galaxy-a36-5g.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-a36-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "galaxy-a55-5g",
       "titulo": "Samsung Galaxy A55 5G (256GB)",
       "link": "https://lista.mercadolivre.com.br/samsung-galaxy-a55-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
       "pagina": "p/galaxy-a55-5g.html",
       "imagem": "img/galaxy-a55-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-a55-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "galaxy-a56-5g",
+      "titulo": "Samsung Galaxy A56 5G (256GB)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-a56-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-a56-5g.html",
+      "imagem": "img/galaxy-a56-5g.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-a56-5g.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -541,12 +598,88 @@
       "fixado": false
     },
     {
+      "slug": "galaxy-s25",
+      "titulo": "Samsung Galaxy S25 (256GB · 12GB)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-s25-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-s25.html",
+      "imagem": "img/galaxy-s25.jpg",
+      "sitemap": "",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "galaxy-s25-ultra",
       "titulo": "Samsung Galaxy S25 Ultra (256GB)",
       "link": "https://lista.mercadolivre.com.br/samsung-galaxy-s25-ultra-256gb?matt_word=renatopenner&matt_tool=86394049",
       "pagina": "p/galaxy-s25-ultra.html",
       "imagem": "img/galaxy-s25-ultra.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/galaxy-s25-ultra.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "galaxy-s26-ultra-1tb",
+      "titulo": "Samsung Galaxy S26 Ultra (1TB · 16GB RAM)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-s26-ultra-1tb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-s26-ultra-1tb.html",
+      "imagem": "img/galaxy-s26-ultra-1tb.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-s26-ultra-1tb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "galaxy-s26-ultra-512gb",
+      "titulo": "Samsung Galaxy S26 Ultra (512GB · 12GB)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-s26-ultra-512gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-s26-ultra-512gb.html",
+      "imagem": "img/galaxy-s26-ultra-512gb.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-s26-ultra-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "galaxy-z-flip6",
+      "titulo": "Samsung Galaxy Z Flip6 (256GB · Dobrável)",
+      "link": "https://lista.mercadolivre.com.br/samsung-galaxy-z-flip6-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/galaxy-z-flip6.html",
+      "imagem": "img/galaxy-z-flip6.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/galaxy-z-flip6.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -650,6 +783,63 @@
       "pagina": "p/iphone-16.html",
       "imagem": "img/iphone-16.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/iphone-16.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "iphone-16-pro",
+      "titulo": "Apple iPhone 16 Pro (256GB · Titânio)",
+      "link": "https://lista.mercadolivre.com.br/apple-iphone-16-pro-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/iphone-16-pro.html",
+      "imagem": "img/iphone-16-pro.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/iphone-16-pro.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "iphone-16-pro-max",
+      "titulo": "Apple iPhone 16 Pro Max (256GB · Titânio)",
+      "link": "https://lista.mercadolivre.com.br/apple-iphone-16-pro-max-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/iphone-16-pro-max.html",
+      "imagem": "img/iphone-16-pro-max.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/iphone-16-pro-max.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "iphone-16e",
+      "titulo": "Apple iPhone 16e (128GB · Chip A18)",
+      "link": "https://lista.mercadolivre.com.br/apple-iphone-16e-128gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/iphone-16e.html",
+      "imagem": "img/iphone-16e.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/iphone-16e.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -981,12 +1171,88 @@
       "fixado": false
     },
     {
+      "slug": "moto-edge-50-pro",
+      "titulo": "Motorola Edge 50 Neo (256GB)",
+      "link": "https://lista.mercadolivre.com.br/motorola-edge-50-neo-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/moto-edge-50-pro.html",
+      "imagem": "img/moto-edge-50-pro.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/moto-edge-50-pro.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "moto-g35-5g",
+      "titulo": "Motorola Moto G54 5G (256GB · 8GB)",
+      "link": "https://lista.mercadolivre.com.br/motorola-moto-g54-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/moto-g35-5g.html",
+      "imagem": "img/moto-g35-5g.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/moto-g35-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "moto-g55-5g",
       "titulo": "Motorola Moto G55 5G (256GB · 8GB)",
       "link": "https://lista.mercadolivre.com.br/motorola-moto-g55-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
       "pagina": "p/moto-g55-5g.html",
       "imagem": "img/moto-g55-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/moto-g55-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "moto-g85-5g",
+      "titulo": "Motorola Moto G85 5G (256GB)",
+      "link": "https://lista.mercadolivre.com.br/motorola-moto-g85-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/moto-g85-5g.html",
+      "imagem": "img/moto-g85-5g.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/moto-g85-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "moto-razr-50",
+      "titulo": "Motorola Razr 50 (256GB · Dobrável)",
+      "link": "https://lista.mercadolivre.com.br/motorola-razr-50-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/moto-razr-50.html",
+      "imagem": "img/moto-razr-50.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/moto-razr-50.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -1070,12 +1336,69 @@
       "imagem_sha256": "77a202c195e120c396c0768447edaf80e7985ee951ab1e38c5511fbe53be31af"
     },
     {
+      "slug": "poco-f7-pro",
+      "titulo": "Xiaomi POCO F7 Pro (512GB · 12GB)",
+      "link": "https://lista.mercadolivre.com.br/xiaomi-poco-f7-pro-512gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/poco-f7-pro.html",
+      "imagem": "img/poco-f7-pro.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/poco-f7-pro.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "poco-x7-pro-5g",
       "titulo": "Xiaomi POCO X7 Pro 5G (256GB · 12GB)",
       "link": "https://lista.mercadolivre.com.br/xiaomi-poco-x7-pro-5g-256gb?matt_word=renatopenner&matt_tool=86394049",
       "pagina": "p/poco-x7-pro-5g.html",
       "imagem": "img/poco-x7-pro-5g.jpg",
       "sitemap": "https://www.renatopenner.com.br/p/poco-x7-pro-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "poco-x8-pro-5g",
+      "titulo": "Xiaomi POCO X8 Pro 5G (512GB · 12GB)",
+      "link": "https://lista.mercadolivre.com.br/xiaomi-poco-x8-pro-5g-512gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/poco-x8-pro-5g.html",
+      "imagem": "img/poco-x8-pro-5g.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/poco-x8-pro-5g.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "realme-c75",
+      "titulo": "Realme C75 (256GB · IP69)",
+      "link": "https://lista.mercadolivre.com.br/realme-c75-256gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/realme-c75.html",
+      "imagem": "img/realme-c75.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/realme-c75.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -1375,6 +1698,44 @@
         },
         {
           "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "xiaomi-14t",
+      "titulo": "Xiaomi 14T (512GB · Câmeras Leica)",
+      "link": "https://lista.mercadolivre.com.br/xiaomi-14t-512gb-leica?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/xiaomi-14t.html",
+      "imagem": "img/xiaomi-14t.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/xiaomi-14t.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "xiaomi-15",
+      "titulo": "Xiaomi 15 (512GB · Snapdragon 8 Elite · Leica)",
+      "link": "https://lista.mercadolivre.com.br/xiaomi-15-512gb?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/xiaomi-15.html",
+      "imagem": "img/xiaomi-15.jpg",
+      "sitemap": "https://www.renatopenner.com.br/p/xiaomi-15.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
           "grid": "idx:0"
         }
       ],
