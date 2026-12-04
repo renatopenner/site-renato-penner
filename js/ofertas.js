@@ -5,6 +5,11 @@
     var h = (href || '').toLowerCase();
     if (h.indexOf('mercadolivre') >= 0 || h.indexOf('meli.la') >= 0) return 'mercadolivre';
     if (h.indexOf('amazon') >= 0) return 'amazon';
+    if (h.indexOf('magazineluiza') >= 0 || h.indexOf('magalu') >= 0 || h.indexOf('onelink.me') >= 0) return 'magalu';
+    if (h.indexOf('casasbahia') >= 0) return 'casasbahia';
+    if (h.indexOf('americanas') >= 0) return 'americanas';
+    if (h.indexOf('awin1') >= 0) return 'awin';
+    if (h.indexOf('lmdee') >= 0) return 'lomadee';
     if (h.indexOf('wa.me') >= 0 || h.indexOf('whatsapp') >= 0) return 'whatsapp';
     if (h.indexOf('youtu') >= 0) return 'youtube';
     return '';

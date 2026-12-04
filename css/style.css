@@ -221,3 +221,25 @@ padding:9px 14px;border-radius:10px;white-space:nowrap}
 @media(max-width:920px){.cta-grid{grid-template-columns:1fr}}
 @media(max-width:820px){.nav .dir{padding-left:0;border-left:0}}
 @media(max-width:520px){.nav .dir{gap:8px}.nav .dir a.site-link{padding:5px 7px}.nav .dir a.site-link span{display:none}}
+
+/* --- Multi-loja (comparação de ofertas por produto) --- */
+.lojas-box{background:var(--card);border:1px solid var(--borda-suave);border-radius:16px;padding:16px 18px;margin:16px 0;box-shadow:var(--sombra)}
+.lojas-box h2,.lojas-box h4{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--acento);margin-bottom:10px}
+.lojas-lista{display:grid;gap:8px}
+.loja-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:12px;
+border:1px solid var(--card-borda);background:var(--bg);color:var(--texto);transition:border-color .15s,transform .15s}
+.loja-row:hover{border-color:var(--acento);transform:translateY(-1px)}
+.loja-row.melhor{border-color:var(--verde);background:var(--chip-on-fundo)}
+.loja-info{display:flex;flex-direction:column;gap:2px;min-width:0}
+.loja-nome{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;color:var(--texto)}
+.loja-tag{font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:var(--verde);color:#fff}
+.loja-cond{font-size:12px;color:var(--texto-sub)}
+.loja-acao{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.loja-preco{font-size:14.5px;font-weight:800;color:var(--preco-por);white-space:nowrap}
+.loja-ir{font-size:12.5px;font-weight:800;color:var(--btn-texto);background:var(--btn);padding:7px 12px;border-radius:9px;white-space:nowrap}
+.loja-row:hover .loja-ir{background:var(--btn-hover)}
+.lojas-mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.loja-pill{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;padding:5px 9px;border-radius:8px;
+border:1px solid var(--ghost-borda);background:var(--ghost-fundo);color:var(--texto-forte);transition:border-color .15s,background .15s}
+.loja-pill:hover{border-color:var(--acento);background:var(--chip-on-fundo);color:var(--texto)}
+@media(max-width:520px){.loja-row{flex-wrap:wrap}.loja-acao{width:100%;justify-content:space-between}}
