@@ -5,6 +5,7 @@
 [2026-12-04 08:00:24] [proteção] manifesto com 50 produtos (0 novos).
 [2026-12-04 08:00:25] [proteção] tudo certo: nenhum produto removido.
 [2026-12-04 08:00:26] [proteção] backup atualizado para 50 produto(s).
+<<<<<<< Updated upstream
 [2026-12-04 08:14:26] [proteção] OK: todos os produtos protegidos estão no site.
 [2026-12-04 08:22:46]   [proteção] novo produto registrado: galaxy-a16-5g
 [2026-12-04 08:22:46]   [proteção] novo produto registrado: galaxy-a55-5g
@@ -56,3 +57,6 @@
 [2026-12-04 14:37:17] [proteção] manifesto com 82 produtos (1 novos).
 [2026-12-04 14:37:18] [proteção] tudo certo: nenhum produto removido.
 [2026-12-04 14:37:19] [proteção] backup atualizado para 82 produto(s).
+=======
+[2026-12-04 08:00:32] [proteção] OK: todos os produtos protegidos estão no site.
+>>>>>>> Stashed changes

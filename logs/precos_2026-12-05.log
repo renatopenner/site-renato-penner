@@ -1,0 +1,587 @@
+[2026-12-05 16:55:50] === INICIANDO MOTOR DE PREÇOS PENNER TECH (05/12/2026) ===
+[2026-12-05 16:55:50] Garantindo sincronização com o remoto antes de iniciar (git pull --rebase)...
+[2026-12-05 17:05:40] Repositório sincronizado com sucesso.
+[2026-12-05 17:06:04]   [2026-12-05 17:06:04] [proteção] tudo certo: nenhum produto removido.
+[2026-12-05 17:06:04] Total de 82 produtos no catálogo.
+[2026-12-05 17:06:13] Consultando preços reais nas lojas...
+[2026-12-05 17:10:03]   [Mantido] air-fryer-mondial-family-4l-afn-40-bi: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:10:20]   [Mantido] smart-tv-50-samsung-crystal-uhd-4k-du7700: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:10:20]   [Mantido] balanca-bioimpedancia-amazon: não foi possível obter preço ao vivo (amazon).
+[2026-12-05 17:10:39]   [Alterado] balanca-bioimpedancia-ml: R$ 25,99 -> R$ 50,00
+[2026-12-05 17:10:56]   [Mantido] basike-65w: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:11:00]   [Alterado] bicicleta-eletrica-cavalletta-c10: R$ 6.717,07 -> R$ 6.529,99
+[2026-12-05 17:11:06]   [Confirmado] bicicleta-eletrica-cavalletta-c12: R$ 8.999,00
+[2026-12-05 17:11:09]   [Confirmado] bomba-pneu-portatil: R$ 75,99
+[2026-12-05 17:11:11]   [Confirmado] caixa-som-coolmusic: R$ 23,40
+[2026-12-05 17:11:15]   [Alterado] cascata-led-10m: R$ 59,24 -> R$ 78,99
+[2026-12-05 17:11:22]   [Alterado] combo-logitech-mk235: R$ 140,00 -> R$ 132,72
+[2026-12-05 17:11:24]   [Alterado] galaxy-book4: R$ 3.899,90 -> R$ 3.699,90
+[2026-12-05 17:11:25]   [Alterado] garrafa-termica-1000: R$ 36,66 -> R$ 59,90
+[2026-12-05 17:11:28]   [Alterado] jbl-boombox-4: R$ 2.720,12 -> R$ 2.700,00
+[2026-12-05 17:11:41]   [Alterado] kit-camisetas-dryfit: R$ 48,67 -> R$ 52,90
+[2026-12-05 17:11:51]   [Confirmado] kit-prateleiras-madeira: R$ 78,11
+[2026-12-05 17:11:54]   [Alterado] kit-refletor-led-400w: R$ 59,98 -> R$ 49,99
+[2026-12-05 17:12:09]   [Mantido] patinete-eletrico-dobravel-350w: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:12:13]   [Confirmado] ssd-nvme-1tb-sandisk: R$ 949,90
+[2026-12-05 17:12:19]   [Alterado] ssd-nvme-500-wdgreen: R$ 639,89 -> R$ 729,00
+[2026-12-05 17:12:22]   [Confirmado] ssd-sata-1tb-sandisk: R$ 1.099,75
+[2026-12-05 17:12:22]   [Mantido] ssd-sata-240-adata: não foi possível obter preço ao vivo (amazon).
+[2026-12-05 17:12:23]   [Alterado] ssd-sata-500-sandisk: R$ 598,00 -> R$ 431,00
+[2026-12-05 17:12:42]   [Alterado] asus-vivobook-go-15-ryzen5-win11: R$ 3.189,90 -> R$ 2.999,90
+[2026-12-05 17:12:50]   [Confirmado] acer-aspire-16-core-ultra-5: R$ 4.409,10
+[2026-12-05 17:13:03]   [Alterado] asus-vivobook-go-15-i3-linux: R$ 2.556,68 -> R$ 2.399,00
+[2026-12-05 17:13:36]   [Alterado] asus-vivobook-go-15-i3-8gb-512gb: R$ 3.154,68 -> R$ 3.349,00
+[2026-12-05 17:13:59]   [Alterado] asus-vivobook-go-15-ryzen5-linux: R$ 3.099,00 -> R$ 2.999,00
+[2026-12-05 17:14:04]   [Alterado] mala-bordo-sweet-studio: R$ 199,90 -> R$ 193,90
+[2026-12-05 17:14:12]   [Confirmado] kit-2-cameras-woosh: R$ 161,03
+[2026-12-05 17:14:16]   [Confirmado] dock-station-dual-sata-clone: R$ 169,00
+[2026-12-05 17:14:32]   [Mantido] hub-7-em-1-usb-c-3a: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:14:48]   [Mantido] hd-storage-5-baias-orico: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:14:56]   [Confirmado] multimetro-digital-portatil-dt830b: R$ 22,99
+[2026-12-05 17:14:59]   [Confirmado] luva-isolante-eletricista-400v: R$ 59,99
+[2026-12-05 17:15:08]   [Alterado] basike-35w-cabo: R$ 53,27 -> R$ 55,27
+[2026-12-05 17:15:12]   [Confirmado] dell-alienware-16-aurora-ac16250: R$ 11.990,00
+[2026-12-05 17:15:15]   [Confirmado] soundcore-p30i-anker: R$ 189,00
+[2026-12-05 17:15:19]   [Alterado] jbl-partybox-stage-320: R$ 5.000,00 -> R$ 2.999,00
+[2026-12-05 17:15:23]   [Confirmado] vaio-fe16-ryzen7-linux: R$ 3.609,05
+[2026-12-05 17:15:31]   [Alterado] mochila-viagem-notebook-impermeavel-42l: R$ 57,07 -> R$ 65,60
+[2026-12-05 17:15:47]   [Mantido] patinete-eletrico-gm5: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:15:54]   [Mantido] walkie-talkie-baofeng-bf-777s: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:15:58]   [Confirmado] robo-aspirador-redroad-r11: R$ 1.399,00
+[2026-12-05 17:16:12]   [Mantido] robo-aspirador-redroad-r11-max: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:16:35]   [Mantido] lenovo-ideapad-slim-3-core5-16gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:16:43]   [Mantido] lenovo-ideapad-slim-3-ryzen5-8gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:16:50]   [Mantido] lenovo-loq-i5-13450hx-rtx3050-16gb-512gb: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:16:55]   [Mantido] lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled: não foi possível obter preço ao vivo (web).
+[2026-12-05 17:17:11]   [Mantido] redmi-14c: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:17:27]   [Mantido] galaxy-a16-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:17:44]   [Mantido] moto-g55-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:18:00]   [Mantido] galaxy-a55-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:18:16]   [Mantido] redmi-note-13-pro-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:18:37]   [Mantido] moto-edge-50-fusion: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:18:53]   [Mantido] poco-x7-pro-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:19:09]   [Mantido] galaxy-s24-fe: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:19:26]   [Mantido] galaxy-s24: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:19:47]   [Mantido] iphone-15: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:20:10]   [Mantido] iphone-16: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:20:25]   [Mantido] galaxy-s25-ultra: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:20:40]   [Mantido] galaxy-a06: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:20:55]   [Mantido] moto-g35-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:21:09]   [Mantido] realme-c75: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:21:31]   [Mantido] galaxy-a36-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:21:47]   [Mantido] moto-g85-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:22:03]   [Mantido] galaxy-a56-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:22:17]   [Mantido] moto-edge-50-pro: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:22:31]   [Mantido] poco-f7-pro: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:22:47]   [Mantido] xiaomi-14t: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:23:01]   [Mantido] xiaomi-15: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:23:15]   [Mantido] galaxy-s25: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:23:30]   [Mantido] galaxy-z-flip6: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:23:44]   [Mantido] moto-razr-50: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:24:00]   [Mantido] iphone-16e: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:24:19]   [Mantido] iphone-16-pro: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:24:38]   [Mantido] iphone-16-pro-max: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:24:53]   [Mantido] poco-x8-pro-5g: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:25:09]   [Mantido] galaxy-s26-ultra-512gb: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:25:26]   [Mantido] galaxy-s26-ultra-1tb: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:25:40]   [Mantido] lixeira-inteligente-16l: não foi possível obter preço ao vivo (ml).
+[2026-12-05 17:25:41] Coleta concluída: 34 conferidos ao vivo (19 alterados), 47 mantidos, 1 pulados.
+[2026-12-05 17:25:41] Iniciando atualização dos blocos de preço nos arquivos HTML...
+[2026-12-05 17:25:41]   Página p/acer-aspire-16-core-ultra-5.html atualizada!
+[2026-12-05 17:25:41]   Página p/air-fryer-mondial-family-4l-afn-40-bi.html atualizada!
+[2026-12-05 17:25:41]   Página p/asus-vivobook-go-15-i3-8gb-512gb.html atualizada!
+[2026-12-05 17:25:41]   Página p/asus-vivobook-go-15-i3-linux.html atualizada!
+[2026-12-05 17:25:41]   Página p/asus-vivobook-go-15-ryzen5-linux.html atualizada!
+[2026-12-05 17:25:41]   Página p/asus-vivobook-go-15-ryzen5-win11.html atualizada!
+[2026-12-05 17:25:41]   Página p/balanca-bioimpedancia-amazon.html atualizada!
+[2026-12-05 17:25:41]   Página p/balanca-bioimpedancia-ml.html atualizada!
+[2026-12-05 17:25:41]   Página p/basike-27w-direto.html atualizada!
+[2026-12-05 17:25:41]   Página p/basike-35w-cabo.html atualizada!
+[2026-12-05 17:25:41]   Página p/basike-65w.html atualizada!
+[2026-12-05 17:25:41]   Página p/bicicleta-eletrica-cavalletta-c10.html atualizada!
+[2026-12-05 17:25:41]   Página p/bicicleta-eletrica-cavalletta-c12.html atualizada!
+[2026-12-05 17:25:41]   Página p/bomba-pneu-portatil.html atualizada!
+[2026-12-05 17:25:41]   Página p/caixa-som-coolmusic.html atualizada!
+[2026-12-05 17:25:41]   Página p/cascata-led-10m.html atualizada!
+[2026-12-05 17:25:41]   Página p/combo-logitech-mk235.html atualizada!
+[2026-12-05 17:25:41]   Página p/dell-alienware-16-aurora-ac16250.html atualizada!
+[2026-12-05 17:25:41]   Página p/dock-station-dual-sata-clone.html atualizada!
+[2026-12-05 17:25:41]   Página p/galaxy-a06.html atualizada!
+[2026-12-05 17:25:41]   Página p/galaxy-a16-5g.html atualizada!
+[2026-12-05 17:25:41]   Página p/galaxy-a36-5g.html atualizada!
+[2026-12-05 17:25:41]   Página p/galaxy-a55-5g.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-a56-5g.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-book4.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s24-fe.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s24.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s25-ultra.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s25.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s26-ultra-1tb.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-s26-ultra-512gb.html atualizada!
+[2026-12-05 17:25:42]   Página p/galaxy-z-flip6.html atualizada!
+[2026-12-05 17:25:42]   Página p/garrafa-termica-1000.html atualizada!
+[2026-12-05 17:25:42]   Página p/hd-storage-5-baias-orico.html atualizada!
+[2026-12-05 17:25:42]   Página p/hub-7-em-1-usb-c-3a.html atualizada!
+[2026-12-05 17:25:42]   Página p/iphone-15.html atualizada!
+[2026-12-05 17:25:42]   Página p/iphone-16-pro-max.html atualizada!
+[2026-12-05 17:25:42]   Página p/iphone-16-pro.html atualizada!
+[2026-12-05 17:25:42]   Página p/iphone-16.html atualizada!
+[2026-12-05 17:25:42]   Página p/iphone-16e.html atualizada!
+[2026-12-05 17:25:43]   Página p/jbl-boombox-4.html atualizada!
+[2026-12-05 17:25:43]   Página p/jbl-partybox-stage-320.html atualizada!
+[2026-12-05 17:25:43]   Página p/kit-2-cameras-woosh.html atualizada!
+[2026-12-05 17:25:43]   Página p/kit-camisetas-dryfit.html atualizada!
+[2026-12-05 17:25:43]   Página p/kit-prateleiras-madeira.html atualizada!
+[2026-12-05 17:25:43]   Página p/kit-refletor-led-400w.html atualizada!
+[2026-12-05 17:25:44]   Página p/lenovo-ideapad-slim-3-core5-16gb-512gb.html atualizada!
+[2026-12-05 17:25:44]   Página p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html atualizada!
+[2026-12-05 17:25:44]   Página p/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.html atualizada!
+[2026-12-05 17:25:44]   Página p/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html atualizada!
+[2026-12-05 17:25:44]   Página p/lixeira-inteligente-16l.html atualizada!
+[2026-12-05 17:25:44]   Página p/luva-isolante-eletricista-400v.html atualizada!
+[2026-12-05 17:25:44]   Página p/mala-bordo-sweet-studio.html atualizada!
+[2026-12-05 17:25:44]   Página p/mochila-viagem-notebook-impermeavel-42l.html atualizada!
+[2026-12-05 17:25:44]   Página p/moto-edge-50-fusion.html atualizada!
+[2026-12-05 17:25:47]   Página p/moto-edge-50-pro.html atualizada!
+[2026-12-05 17:25:47]   Página p/moto-g35-5g.html atualizada!
+[2026-12-05 17:25:48]   Página p/moto-g55-5g.html atualizada!
+[2026-12-05 17:25:48]   Página p/moto-g85-5g.html atualizada!
+[2026-12-05 17:25:49]   Página p/moto-razr-50.html atualizada!
+[2026-12-05 17:25:49]   Página p/multimetro-digital-portatil-dt830b.html atualizada!
+[2026-12-05 17:25:49]   Página p/patinete-eletrico-dobravel-350w.html atualizada!
+[2026-12-05 17:25:49]   Página p/patinete-eletrico-gm5.html atualizada!
+[2026-12-05 17:25:49]   Página p/poco-f7-pro.html atualizada!
+[2026-12-05 17:25:50]   Página p/poco-x7-pro-5g.html atualizada!
+[2026-12-05 17:25:50]   Página p/poco-x8-pro-5g.html atualizada!
+[2026-12-05 17:25:50]   Página p/realme-c75.html atualizada!
+[2026-12-05 17:25:50]   Página p/redmi-14c.html atualizada!
+[2026-12-05 17:25:50]   Página p/redmi-note-13-pro-5g.html atualizada!
+[2026-12-05 17:25:50]   Página p/robo-aspirador-redroad-r11-max.html atualizada!
+[2026-12-05 17:25:50]   Página p/robo-aspirador-redroad-r11.html atualizada!
+[2026-12-05 17:25:50]   Página p/smart-tv-50-samsung-crystal-uhd-4k-du7700.html atualizada!
+[2026-12-05 17:25:50]   Página p/soundcore-p30i-anker.html atualizada!
+[2026-12-05 17:25:50]   Página p/ssd-nvme-1tb-sandisk.html atualizada!
+[2026-12-05 17:25:50]   Página p/ssd-nvme-500-wdgreen.html atualizada!
+[2026-12-05 17:25:50]   Página p/ssd-sata-1tb-sandisk.html atualizada!
+[2026-12-05 17:25:50]   Página p/ssd-sata-240-adata.html atualizada!
+[2026-12-05 17:25:50]   Página p/ssd-sata-500-sandisk.html atualizada!
+[2026-12-05 17:25:50]   Página p/vaio-fe16-ryzen7-linux.html atualizada!
+[2026-12-05 17:25:50]   Página p/walkie-talkie-baofeng-bf-777s.html atualizada!
+[2026-12-05 17:25:50]   Página p/xiaomi-14t.html atualizada!
+[2026-12-05 17:25:50]   Página p/xiaomi-15.html atualizada!
+[2026-12-05 17:25:51]   Cards atualizados em auto.html!
+[2026-12-05 17:25:51]   Cards atualizados em carregadores.html!
+[2026-12-05 17:25:51]   Cards atualizados em casa.html!
+[2026-12-05 17:25:51]   Cards atualizados em celulares.html!
+[2026-12-05 17:25:53]   Cards atualizados em index.html!
+[2026-12-05 17:25:53]   Cards atualizados em moda.html!
+[2026-12-05 17:25:53]   Cards atualizados em notebooks.html!
+[2026-12-05 17:25:54]   Cards atualizados em perifericos.html!
+[2026-12-05 17:25:54]   Cards atualizados em promocoes.html!
+[2026-12-05 17:25:54]   Cards atualizados em saude.html!
+[2026-12-05 17:25:54]   Cards atualizados em ssd.html!
+[2026-12-05 17:26:03]   Foto de 2026-12-05: 82 registros atualizados, 82 produtos, 1621 linhas no histórico.
+[2026-12-05 17:26:03]   Agregado gerado: 82 produtos, 40 dias, desde 2026-10-26.
+[2026-12-05 17:26:56]   [2026-12-05 17:26:46] [proteção] manifesto com 82 produtos (0 novos).
+[2026-12-05 17:26:56]   [2026-12-05 17:26:49] [proteção] tudo certo: nenhum produto removido.
+[2026-12-05 17:26:56]   [2026-12-05 17:26:56] [proteção] backup atualizado para 82 produto(s).
+[2026-12-05 17:26:56] Verificando alterações no repositório Git...
+[2026-12-05 17:27:02] Alterações detectadas:
+M auto.html
+ M carregadores.html
+ M casa.html
+ M celulares.html
+ M dados/historico.json
+ M dados/historico_precos.jsonl
+ M dados/produtos.json
+ M dados/produtos_backup/cartoes/auto.html/bicicleta-eletrica-cavalletta-c10@idx-0.html
+ M dados/produtos_backup/cartoes/auto.html/bicicleta-eletrica-cavalletta-c12@idx-0.html
+ M dados/produtos_backup/cartoes/auto.html/bomba-pneu-portatil@idx-0.html
+ M dados/produtos_backup/cartoes/auto.html/patinete-eletrico-dobravel-350w@idx-0.html
+ M dados/produtos_backup/cartoes/auto.html/patinete-eletrico-gm5@idx-0.html
+ M dados/produtos_backup/cartoes/carregadores.html/basike-27w-direto@idx-0.html
+ M dados/produtos_backup/cartoes/carregadores.html/basike-35w-cabo@idx-0.html
+ M dados/produtos_backup/cartoes/carregadores.html/basike-65w@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/air-fryer-mondial-family-4l-afn-40-bi@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/caixa-som-coolmusic@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/cascata-led-10m@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/jbl-boombox-4@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/jbl-partybox-stage-320@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/kit-2-cameras-woosh@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/kit-prateleiras-madeira@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/kit-refletor-led-400w@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/lixeira-inteligente-16l@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/robo-aspirador-redroad-r11-max@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/robo-aspirador-redroad-r11@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/smart-tv-50-samsung-crystal-uhd-4k-du7700@idx-0.html
+ M dados/produtos_backup/cartoes/casa.html/soundcore-p30i-anker@idx-0.html
+ M dados/produtos_backup/cartoes/index.html/acer-aspire-16-core-ultra-5@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/air-fryer-mondial-family-4l-afn-40-bi@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/asus-vivobook-go-15-i3-8gb-512gb@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/asus-vivobook-go-15-i3-linux@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/asus-vivobook-go-15-ryzen5-linux@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/asus-vivobook-go-15-ryzen5-win11@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/balanca-bioimpedancia-amazon@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/balanca-bioimpedancia-ml@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/basike-27w-direto@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/basike-35w-cabo@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/basike-65w@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/basike-65w@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/bicicleta-eletrica-cavalletta-c10@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/bicicleta-eletrica-cavalletta-c12@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/bomba-pneu-portatil@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/caixa-som-coolmusic@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/cascata-led-10m@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/combo-logitech-mk235@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/dell-alienware-16-aurora-ac16250@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/dock-station-dual-sata-clone@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-a06@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-a16-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-a36-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-a55-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-a56-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-book4@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-book4@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s24-fe@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s24@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s25-ultra@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s25@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s26-ultra-1tb@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-s26-ultra-512gb@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/galaxy-z-flip6@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/garrafa-termica-1000@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/hd-storage-5-baias-orico@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/hub-7-em-1-usb-c-3a@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/iphone-15@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/iphone-16-pro-max@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/iphone-16-pro@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/iphone-16@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/iphone-16e@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/jbl-boombox-4@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/jbl-boombox-4@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/jbl-partybox-stage-320@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/kit-2-cameras-woosh@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/kit-camisetas-dryfit@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/kit-prateleiras-madeira@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/kit-refletor-led-400w@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/lenovo-ideapad-slim-3-core5-16gb-512gb@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/lenovo-ideapad-slim-3-ryzen5-8gb-512gb@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/lixeira-inteligente-16l@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/luva-isolante-eletricista-400v@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/mala-bordo-sweet-studio@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/mochila-viagem-notebook-impermeavel-42l@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/moto-edge-50-fusion@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/moto-edge-50-pro@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/moto-g35-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/moto-g55-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/moto-g85-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/moto-razr-50@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/multimetro-digital-portatil-dt830b@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/patinete-eletrico-dobravel-350w@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/patinete-eletrico-gm5@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/poco-f7-pro@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/poco-x7-pro-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/poco-x8-pro-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/realme-c75@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/redmi-14c@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/redmi-note-13-pro-5g@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/robo-aspirador-redroad-r11-max@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/robo-aspirador-redroad-r11@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/smart-tv-50-samsung-crystal-uhd-4k-du7700@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/soundcore-p30i-anker@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/ssd-nvme-1tb-sandisk@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/ssd-nvme-1tb-sandisk@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/ssd-nvme-500-wdgreen@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/ssd-sata-1tb-sandisk@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/ssd-sata-240-adata@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/ssd-sata-500-sandisk@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/vaio-fe16-ryzen7-linux@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/walkie-talkie-baofeng-bf-777s@id-gridDestaques.html
+ M dados/produtos_backup/cartoes/index.html/xiaomi-14t@idx-1.html
+ M dados/produtos_backup/cartoes/index.html/xiaomi-15@idx-1.html
+ M dados/produtos_backup/cartoes/moda.html/kit-camisetas-dryfit@idx-0.html
+ M dados/produtos_backup/cartoes/moda.html/mala-bordo-sweet-studio@idx-0.html
+ M dados/produtos_backup/cartoes/moda.html/mochila-viagem-notebook-impermeavel-42l@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/acer-aspire-16-core-ultra-5@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/asus-vivobook-go-15-i3-8gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/asus-vivobook-go-15-i3-linux@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/asus-vivobook-go-15-ryzen5-linux@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/asus-vivobook-go-15-ryzen5-win11@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/dell-alienware-16-aurora-ac16250@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/galaxy-book4@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/lenovo-ideapad-slim-3-core5-16gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/lenovo-ideapad-slim-3-ryzen5-8gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled@idx-0.html
+ M dados/produtos_backup/cartoes/notebooks.html/vaio-fe16-ryzen7-linux@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/combo-logitech-mk235@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/dock-station-dual-sata-clone@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/hub-7-em-1-usb-c-3a@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/luva-isolante-eletricista-400v@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/multimetro-digital-portatil-dt830b@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/soundcore-p30i-anker@idx-0.html
+ M dados/produtos_backup/cartoes/perifericos.html/walkie-talkie-baofeng-bf-777s@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/acer-aspire-16-core-ultra-5@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/air-fryer-mondial-family-4l-afn-40-bi@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/asus-vivobook-go-15-i3-8gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/asus-vivobook-go-15-i3-linux@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/asus-vivobook-go-15-ryzen5-linux@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/asus-vivobook-go-15-ryzen5-win11@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/balanca-bioimpedancia-ml@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/basike-35w-cabo@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/basike-65w@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/bicicleta-eletrica-cavalletta-c10@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/bicicleta-eletrica-cavalletta-c12@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/bomba-pneu-portatil@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/caixa-som-coolmusic@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/cascata-led-10m@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/combo-logitech-mk235@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/dock-station-dual-sata-clone@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-a06@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-a16-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-a36-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-a55-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-a56-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-book4@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s24-fe@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s24@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s25-ultra@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s25@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s26-ultra-1tb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-s26-ultra-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/galaxy-z-flip6@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/garrafa-termica-1000@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/hub-7-em-1-usb-c-3a@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/iphone-15@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/iphone-16-pro-max@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/iphone-16-pro@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/iphone-16@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/iphone-16e@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/jbl-boombox-4@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/jbl-partybox-stage-320@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/kit-2-cameras-woosh@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/kit-camisetas-dryfit@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/kit-prateleiras-madeira@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/kit-refletor-led-400w@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/lenovo-ideapad-slim-3-core5-16gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/lenovo-ideapad-slim-3-ryzen5-8gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/mala-bordo-sweet-studio@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/mochila-viagem-notebook-impermeavel-42l@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-edge-50-fusion@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-edge-50-pro@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-g35-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-g55-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-g85-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/moto-razr-50@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/multimetro-digital-portatil-dt830b@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/patinete-eletrico-dobravel-350w@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/patinete-eletrico-gm5@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/poco-f7-pro@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/poco-x7-pro-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/poco-x8-pro-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/realme-c75@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/redmi-14c@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/redmi-note-13-pro-5g@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/robo-aspirador-redroad-r11-max@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/robo-aspirador-redroad-r11@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/smart-tv-50-samsung-crystal-uhd-4k-du7700@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/soundcore-p30i-anker@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/ssd-nvme-1tb-sandisk@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/ssd-nvme-500-wdgreen@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/ssd-sata-1tb-sandisk@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/ssd-sata-500-sandisk@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/vaio-fe16-ryzen7-linux@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/xiaomi-14t@idx-0.html
+ M dados/produtos_backup/cartoes/promocoes.html/xiaomi-15@idx-0.html
+ M dados/produtos_backup/cartoes/saude.html/balanca-bioimpedancia-amazon@idx-0.html
+ M dados/produtos_backup/cartoes/saude.html/balanca-bioimpedancia-ml@idx-0.html
+ M dados/produtos_backup/cartoes/saude.html/garrafa-termica-1000@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/dock-station-dual-sata-clone@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/hd-storage-5-baias-orico@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/ssd-nvme-1tb-sandisk@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/ssd-nvme-500-wdgreen@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/ssd-sata-1tb-sandisk@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/ssd-sata-240-adata@idx-0.html
+ M dados/produtos_backup/cartoes/ssd.html/ssd-sata-500-sandisk@idx-0.html
+ M dados/produtos_backup/catalogo.json
+ M dados/produtos_backup/paginas/acer-aspire-16-core-ultra-5.html
+ M dados/produtos_backup/paginas/air-fryer-mondial-family-4l-afn-40-bi.html
+ M dados/produtos_backup/paginas/asus-vivobook-go-15-i3-8gb-512gb.html
+ M dados/produtos_backup/paginas/asus-vivobook-go-15-i3-linux.html
+ M dados/produtos_backup/paginas/asus-vivobook-go-15-ryzen5-linux.html
+ M dados/produtos_backup/paginas/asus-vivobook-go-15-ryzen5-win11.html
+ M dados/produtos_backup/paginas/balanca-bioimpedancia-amazon.html
+ M dados/produtos_backup/paginas/balanca-bioimpedancia-ml.html
+ M dados/produtos_backup/paginas/basike-27w-direto.html
+ M dados/produtos_backup/paginas/basike-35w-cabo.html
+ M dados/produtos_backup/paginas/basike-65w.html
+ M dados/produtos_backup/paginas/bicicleta-eletrica-cavalletta-c10.html
+ M dados/produtos_backup/paginas/bicicleta-eletrica-cavalletta-c12.html
+ M dados/produtos_backup/paginas/bomba-pneu-portatil.html
+ M dados/produtos_backup/paginas/caixa-som-coolmusic.html
+ M dados/produtos_backup/paginas/cascata-led-10m.html
+ M dados/produtos_backup/paginas/combo-logitech-mk235.html
+ M dados/produtos_backup/paginas/dell-alienware-16-aurora-ac16250.html
+ M dados/produtos_backup/paginas/dock-station-dual-sata-clone.html
+ M dados/produtos_backup/paginas/galaxy-a06.html
+ M dados/produtos_backup/paginas/galaxy-a16-5g.html
+ M dados/produtos_backup/paginas/galaxy-a36-5g.html
+ M dados/produtos_backup/paginas/galaxy-a55-5g.html
+ M dados/produtos_backup/paginas/galaxy-a56-5g.html
+ M dados/produtos_backup/paginas/galaxy-book4.html
+ M dados/produtos_backup/paginas/galaxy-s24-fe.html
+ M dados/produtos_backup/paginas/galaxy-s24.html
+ M dados/produtos_backup/paginas/galaxy-s25-ultra.html
+ M dados/produtos_backup/paginas/galaxy-s25.html
+ M dados/produtos_backup/paginas/galaxy-s26-ultra-1tb.html
+ M dados/produtos_backup/paginas/galaxy-s26-ultra-512gb.html
+ M dados/produtos_backup/paginas/galaxy-z-flip6.html
+ M dados/produtos_backup/paginas/garrafa-termica-1000.html
+ M dados/produtos_backup/paginas/hd-storage-5-baias-orico.html
+ M dados/produtos_backup/paginas/hub-7-em-1-usb-c-3a.html
+ M dados/produtos_backup/paginas/iphone-15.html
+ M dados/produtos_backup/paginas/iphone-16-pro-max.html
+ M dados/produtos_backup/paginas/iphone-16-pro.html
+ M dados/produtos_backup/paginas/iphone-16.html
+ M dados/produtos_backup/paginas/iphone-16e.html
+ M dados/produtos_backup/paginas/jbl-boombox-4.html
+ M dados/produtos_backup/paginas/jbl-partybox-stage-320.html
+ M dados/produtos_backup/paginas/kit-2-cameras-woosh.html
+ M dados/produtos_backup/paginas/kit-camisetas-dryfit.html
+ M dados/produtos_backup/paginas/kit-prateleiras-madeira.html
+ M dados/produtos_backup/paginas/kit-refletor-led-400w.html
+ M dados/produtos_backup/paginas/lenovo-ideapad-slim-3-core5-16gb-512gb.html
+ M dados/produtos_backup/paginas/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html
+ M dados/produtos_backup/paginas/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.html
+ M dados/produtos_backup/paginas/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html
+ M dados/produtos_backup/paginas/lixeira-inteligente-16l.html
+ M dados/produtos_backup/paginas/luva-isolante-eletricista-400v.html
+ M dados/produtos_backup/paginas/mala-bordo-sweet-studio.html
+ M dados/produtos_backup/paginas/mochila-viagem-notebook-impermeavel-42l.html
+ M dados/produtos_backup/paginas/moto-edge-50-fusion.html
+ M dados/produtos_backup/paginas/moto-edge-50-pro.html
+ M dados/produtos_backup/paginas/moto-g35-5g.html
+ M dados/produtos_backup/paginas/moto-g55-5g.html
+ M dados/produtos_backup/paginas/moto-g85-5g.html
+ M dados/produtos_backup/paginas/moto-razr-50.html
+ M dados/produtos_backup/paginas/multimetro-digital-portatil-dt830b.html
+ M dados/produtos_backup/paginas/patinete-eletrico-dobravel-350w.html
+ M dados/produtos_backup/paginas/patinete-eletrico-gm5.html
+ M dados/produtos_backup/paginas/poco-f7-pro.html
+ M dados/produtos_backup/paginas/poco-x7-pro-5g.html
+ M dados/produtos_backup/paginas/poco-x8-pro-5g.html
+ M dados/produtos_backup/paginas/realme-c75.html
+ M dados/produtos_backup/paginas/redmi-14c.html
+ M dados/produtos_backup/paginas/redmi-note-13-pro-5g.html
+ M dados/produtos_backup/paginas/robo-aspirador-redroad-r11-max.html
+ M dados/produtos_backup/paginas/robo-aspirador-redroad-r11.html
+ M dados/produtos_backup/paginas/smart-tv-50-samsung-crystal-uhd-4k-du7700.html
+ M dados/produtos_backup/paginas/soundcore-p30i-anker.html
+ M dados/produtos_backup/paginas/ssd-nvme-1tb-sandisk.html
+ M dados/produtos_backup/paginas/ssd-nvme-500-wdgreen.html
+ M dados/produtos_backup/paginas/ssd-sata-1tb-sandisk.html
+ M dados/produtos_backup/paginas/ssd-sata-240-adata.html
+ M dados/produtos_backup/paginas/ssd-sata-500-sandisk.html
+ M dados/produtos_backup/paginas/vaio-fe16-ryzen7-linux.html
+ M dados/produtos_backup/paginas/walkie-talkie-baofeng-bf-777s.html
+ M dados/produtos_backup/paginas/xiaomi-14t.html
+ M dados/produtos_backup/paginas/xiaomi-15.html
+ M dados/produtos_protegidos.json
+ M index.html
+M  logs/precos_2026-12-04.log
+UU logs/protecao_2026-12-04.log
+ M moda.html
+ M notebooks.html
+ M p/acer-aspire-16-core-ultra-5.html
+ M p/air-fryer-mondial-family-4l-afn-40-bi.html
+ M p/asus-vivobook-go-15-i3-8gb-512gb.html
+ M p/asus-vivobook-go-15-i3-linux.html
+ M p/asus-vivobook-go-15-ryzen5-linux.html
+ M p/asus-vivobook-go-15-ryzen5-win11.html
+ M p/balanca-bioimpedancia-amazon.html
+ M p/balanca-bioimpedancia-ml.html
+ M p/basike-27w-direto.html
+ M p/basike-35w-cabo.html
+ M p/basike-65w.html
+ M p/bicicleta-eletrica-cavalletta-c10.html
+ M p/bicicleta-eletrica-cavalletta-c12.html
+ M p/bomba-pneu-portatil.html
+ M p/caixa-som-coolmusic.html
+ M p/cascata-led-10m.html
+ M p/combo-logitech-mk235.html
+ M p/dell-alienware-16-aurora-ac16250.html
+ M p/dock-station-dual-sata-clone.html
+ M p/galaxy-a06.html
+ M p/galaxy-a16-5g.html
+ M p/galaxy-a36-5g.html
+ M p/galaxy-a55-5g.html
+ M p/galaxy-a56-5g.html
+ M p/galaxy-book4.html
+ M p/galaxy-s24-fe.html
+ M p/galaxy-s24.html
+ M p/galaxy-s25-ultra.html
+ M p/galaxy-s25.html
+ M p/galaxy-s26-ultra-1tb.html
+ M p/galaxy-s26-ultra-512gb.html
+ M p/galaxy-z-flip6.html
+ M p/garrafa-termica-1000.html
+ M p/hd-storage-5-baias-orico.html
+ M p/hub-7-em-1-usb-c-3a.html
+ M p/iphone-15.html
+ M p/iphone-16-pro-max.html
+ M p/iphone-16-pro.html
+ M p/iphone-16.html
+ M p/iphone-16e.html
+ M p/jbl-boombox-4.html
+ M p/jbl-partybox-stage-320.html
+ M p/kit-2-cameras-woosh.html
+ M p/kit-camisetas-dryfit.html
+ M p/kit-prateleiras-madeira.html
+ M p/kit-refletor-led-400w.html
+ M p/lenovo-ideapad-slim-3-core5-16gb-512gb.html
+ M p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html
+ M p/lenovo-loq-i5-13450hx-rtx3050-16gb-512gb.html
+ M p/lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled.html
+ M p/lixeira-inteligente-16l.html
+ M p/luva-isolante-eletricista-400v.html
+ M p/mala-bordo-sweet-studio.html
+ M p/mochila-viagem-notebook-impermeavel-42l.html
+ M p/moto-edge-50-fusion.html
+ M p/moto-edge-50-pro.html
+ M p/moto-g35-5g.html
+ M p/moto-g55-5g.html
+ M p/moto-g85-5g.html
+ M p/moto-razr-50.html
+ M p/multimetro-digital-portatil-dt830b.html
+ M p/patinete-eletrico-dobravel-350w.html
+ M p/patinete-eletrico-gm5.html
+ M p/poco-f7-pro.html
+ M p/poco-x7-pro-5g.html
+ M p/poco-x8-pro-5g.html
+ M p/realme-c75.html
+ M p/redmi-14c.html
+ M p/redmi-note-13-pro-5g.html
+ M p/robo-aspirador-redroad-r11-max.html
+ M p/robo-aspirador-redroad-r11.html
+ M p/smart-tv-50-samsung-crystal-uhd-4k-du7700.html
+ M p/soundcore-p30i-anker.html
+ M p/ssd-nvme-1tb-sandisk.html
+ M p/ssd-nvme-500-wdgreen.html
+ M p/ssd-sata-1tb-sandisk.html
+ M p/ssd-sata-240-adata.html
+ M p/ssd-sata-500-sandisk.html
+ M p/vaio-fe16-ryzen7-linux.html
+ M p/walkie-talkie-baofeng-bf-777s.html
+ M p/xiaomi-14t.html
+ M p/xiaomi-15.html
+ M perifericos.html
+ M promocoes.html
+ M saude.html
+ M ssd.html
+?? logs/precos_2026-12-05.log
+?? logs/protecao_2026-12-05.log
+[2026-12-05 17:27:02] Executando git add e git commit...
