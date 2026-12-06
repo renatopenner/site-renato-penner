@@ -21,7 +21,7 @@ PRODUTO = {
     "categoria_nome": "Casa e áudio",
     "sub": "20.000 Pa · Base Autolimpante (90 dias) · Laser LDS (4 mapas) · Passa Pano 240 ml · 127V",
     "resumo": "Robô aspirador e passa pano 3 em 1 com 20.000 Pa de sucção e estação autolimpante para até 90 dias sem esvaziar manualmente. Mapeamento a laser LDS (armazena até 4 mapas), escova lateral extensível para cantos, Wi-Fi 2.4G/5G com Alexa/Google Home e autonomia de até 156 min.",
-    "link": "https://meli.la/1c4saDQ",
+    "link": "https://meli.la/2PY7of6",
     "preco_de": "R$ 1.999,99",
     "preco_por": "R$ 1.404,00",
     "preco_cartao": "15x R$ 93,60 sem juros cartão Mercado Pago · R$ 12,02 cashback Meli Dólar",
