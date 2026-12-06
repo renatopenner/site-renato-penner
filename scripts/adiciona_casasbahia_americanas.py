@@ -295,7 +295,7 @@ document.addEventListener('click',function(ev){{var a=ev.target&&ev.target.close
 </head>
 <body>
 <header class="header"><div class="wrap">
-  <div class="logo"><a href="../index.html">Penner Tech</a> <span class="tag">Curadoria Oficial</span></div>
+  <div class="logo"><a href="../index.html">Penner Tech</a> <span class="tag">Seleção Técnica</span></div>
   <nav class="nav">
     <a href="../index.html">Início</a>
     <a href="../casa.html">Casa</a>
