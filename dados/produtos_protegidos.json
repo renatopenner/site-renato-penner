@@ -1,7 +1,7 @@
 {
   "descricao": "Produtos que NUNCA podem sumir do site.",
   "versao": 1,
-  "atualizado_em": "2026-12-06",
+  "atualizado_em": "2026-12-07",
   "produtos": [
     {
       "slug": "acer-aspire-16-core-ultra-5",
@@ -27,6 +27,52 @@
       "fixado": false
     },
     {
+      "slug": "acer-aspire-go-i5-13420h-8gb-512gb",
+      "titulo": "Notebook Acer Aspire Go (Core i5-13420H · 8GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-acer-aspire-go-intel-core-i5-13420h-8gb-ram-512gb-ssd-156--full-hd-windows-11-ag15-71p-53gm-8297340%2Fp",
+      "pagina": "p/acer-aspire-go-i5-13420h-8gb-512gb.html",
+      "imagem": "img/acer-aspire-go-i5-13420h-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/acer-aspire-go-i5-13420h-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "acer-nitro-v15-i5-16gb-512gb-165hz",
+      "titulo": "Notebook Gamer Acer Nitro V15 (Core i5 · 16GB · 512GB SSD · 165Hz)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-gamer-acer-nitro-v15-intel-core-i5-512gb-ssd-16gb-ram-15-6%E2%80%9D-full-hd-165hz-ips-nvidia-rtx-4050-6gb-linux-anv15-52-52xm-8297339%2Fp",
+      "pagina": "p/acer-nitro-v15-i5-16gb-512gb-165hz.html",
+      "imagem": "img/acer-nitro-v15-i5-16gb-512gb-165hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/acer-nitro-v15-i5-16gb-512gb-165hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "air-fryer-mondial-family-4l-afn-40-bi",
       "titulo": "Fritadeira Elétrica Air Fryer Mondial Family 4 Litros AFN-40-BI",
       "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3169987&ued=https%3A%2F%2Fwww.americanas.com.br%2Fproduto%2F3149842521",
@@ -37,6 +83,29 @@
         {
           "pagina": "index.html",
           "grid": "idx:1"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "ar-condicionado-lg-dual-inverter-12000-btu",
+      "titulo": "Ar Condicionado LG Dual Inverter Compact+IA 12.000 BTUs Frio (220V)",
+      "link": "https://meli.la/1czKnWX",
+      "pagina": "p/ar-condicionado-lg-dual-inverter-12000-btu.html",
+      "imagem": "img/ar-condicionado-lg-dual-inverter-12000-btu.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/ar-condicionado-lg-dual-inverter-12000-btu.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
         },
         {
           "pagina": "promocoes.html",
@@ -300,6 +369,67 @@
       "fixado": false
     },
     {
+      "slug": "bicicleta-eletrica-colli-way-3-500w-48v",
+      "titulo": "Bicicleta Elétrica Colli Way 3.0 500W Bateria 48V",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fbicicleta-eletrica-colli-way-3-0-500-watts-bateria-48v-3-velocidades-1o7885v4456631g2%2Fp",
+      "pagina": "p/bicicleta-eletrica-colli-way-3-500w-48v.html",
+      "imagem": "img/bicicleta-eletrica-colli-way-3-500w-48v.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-colli-way-3-500w-48v.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "bicicleta-eletrica-lev-cruiser-c-1000w-aro20",
+      "titulo": "Bicicleta Elétrica Lev Cruiser C 1000W Aro 20\"",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fbicicleta-eletrica-aro-20--lev-cruiser-c-1000w-8387748%2Fp",
+      "pagina": "p/bicicleta-eletrica-lev-cruiser-c-1000w-aro20.html",
+      "imagem": "img/bicicleta-eletrica-lev-cruiser-c-1000w-aro20.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-lev-cruiser-c-1000w-aro20.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "bicicleta-eletrica-lev-onn-p1000-aro12",
+      "titulo": "Bicicleta Elétrica Autopropelida Lev Onn P1000 Aro 12\"",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fbicicleta-eletrica-aro-12--lev--onn-p1000-100w-8381959%2Fp",
+      "pagina": "p/bicicleta-eletrica-lev-onn-p1000-aro12.html",
+      "imagem": "img/bicicleta-eletrica-lev-onn-p1000-aro12.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-lev-onn-p1000-aro12.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "bomba-pneu-portatil",
       "titulo": "Bomba de Ar Portátil Digital B&amp;G",
       "link": "https://www.mercadolivre.com.br/bomba-de-encher-pneu-de-carro-bike-moto-portatil-digital-ex-bg/p/MLB29753519?pdp_filters=item_id%3AMLB7480431976&matt_word=renatopenner&matt_tool=86394049",
@@ -317,6 +447,29 @@
         },
         {
           "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "caixa-de-som-jbl-xtreme-4-preto",
+      "titulo": "Caixa de Som Bluetooth JBL Xtreme 4 Portátil (IP67)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fcaixa-de-som-bluetooth-jbl-xtreme-4-preto-17882323d8u839m1%2Fp",
+      "pagina": "p/caixa-de-som-jbl-xtreme-4-preto.html",
+      "imagem": "img/caixa-de-som-jbl-xtreme-4-preto.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/caixa-de-som-jbl-xtreme-4-preto.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
           "grid": "idx:0"
         }
       ],
@@ -411,6 +564,29 @@
       "fixado": false
     },
     {
+      "slug": "dell-inspiron-15-i5-16gb-1tb-ssd",
+      "titulo": "Notebook Dell Inspiron 15 (Core i5 · 16GB · 1TB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-dell-inspiron-15-i15-i1300-a60p-intel-core-i5-16gb-ram-1tb-ssd-156--full-hd-windows-11-8297315%2Fp",
+      "pagina": "p/dell-inspiron-15-i5-16gb-1tb-ssd.html",
+      "imagem": "img/dell-inspiron-15-i5-16gb-1tb-ssd.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/dell-inspiron-15-i5-16gb-1tb-ssd.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "dock-station-dual-sata-clone",
       "titulo": "Dock Station Duplo HD/SSD SATA 2.5\" e 3.5\" com Botão Clone",
       "link": "https://meli.la/1exPsGo",
@@ -432,6 +608,29 @@
         },
         {
           "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "fone-jbl-tune-530bt-bluetooth",
+      "titulo": "Fone de Ouvido Bluetooth JBL Tune 530BT On-Ear com Microfone",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fheadphone-bluetooth-jbl-tune-530bt-com-microfone-preto-8364226%2Fp",
+      "pagina": "p/fone-jbl-tune-530bt-bluetooth.html",
+      "imagem": "img/fone-jbl-tune-530bt-bluetooth.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/fone-jbl-tune-530bt-bluetooth.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
           "grid": "idx:0"
         }
       ],
@@ -735,6 +934,25 @@
       "fixado": false
     },
     {
+      "slug": "headset-gamer-logitech-g332",
+      "titulo": "Headset Gamer Logitech G332 Multiplataforma (P2)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fheadset-gamer-logitech-g332-pc-ps4-xbox-one-preto-8297637%2Fp",
+      "pagina": "p/headset-gamer-logitech-g332.html",
+      "imagem": "img/headset-gamer-logitech-g332.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/headset-gamer-logitech-g332.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "hub-7-em-1-usb-c-3a",
       "titulo": "Hub USB 7 em 1 Hrebos AD-227 (3 USB-A + 4 USB-C)",
       "link": "https://www.mercadolivre.com.br/hub-7-in-1-para-notebook-e-mac-com-3-usb-e-4-type-c-gbps-3a/p/MLB51860943?pdp_filters=item_id%3AMLB7726113448&matt_word=renatopenner&matt_tool=86394049",
@@ -903,6 +1121,29 @@
       "fixado": false
     },
     {
+      "slug": "kindle-2024-amazon-6-16gb-preto",
+      "titulo": "Kindle 2024 Amazon 6\" 16GB Wi-Fi Antirreflexo",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fkindle-2024-amazon-6--16gb-wi-fi-preto-8298357%2Fp",
+      "pagina": "p/kindle-2024-amazon-6-16gb-preto.html",
+      "imagem": "img/kindle-2024-amazon-6-16gb-preto.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/kindle-2024-amazon-6-16gb-preto.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "kit-2-cameras-woosh",
       "titulo": "Kit 2 Câmeras de Segurança Wi-Fi Woosh",
       "link": "https://meli.la/2RjSWFw",
@@ -1024,6 +1265,48 @@
       "pagina": "p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html",
       "imagem": "img/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-ryzen5-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 (Ryzen 7 8840HS · 16GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-lenovo-ideapad-slim-3-15ahp10-amd-ryzen-7-8840hs-16gb-512gb-ssd-windows-11-home-83ty000jbo-nr17914812i12713%2Fp",
+      "pagina": "p/lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb.html",
+      "imagem": "img/lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-ideapad-slim-3i-i5-13420h-8gb-512gb",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3i (Core i5-13420H · 8GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-lenovo-ideapad-slim-3i-intel-core-i5-13420h-8gb-ram-512gb-ssd-153--wuxga-windows-11-intel-uhd-graphics-83ns0002br-8297344%2Fp",
+      "pagina": "p/lenovo-ideapad-slim-3i-i5-13420h-8gb-512gb.html",
+      "imagem": "img/lenovo-ideapad-slim-3i-i5-13420h-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3i-i5-13420h-8gb-512gb.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -1171,6 +1454,339 @@
       "fixado": false
     },
     {
+      "slug": "monitor-acer-predator-x49-49-curvo-5k",
+      "titulo": "Monitor Gamer Acer Predator X49 Curvo UltraWide 49\" Dual QHD",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-acer-x49-xbmipphuzx-curvo-ultrawide-49--quad-hd-5k-preto-x-predator-series-um-sxxaa-x02-8363673%2Fp",
+      "pagina": "p/monitor-acer-predator-x49-49-curvo-5k.html",
+      "imagem": "img/monitor-acer-predator-x49-49-curvo-5k.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-acer-predator-x49-49-curvo-5k.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-agon-g50-24-ips-05ms",
+      "titulo": "Monitor Gamer AOC Agon G50 23,8\" IPS 0,5ms (24G50F/57)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-aoc-agon-g50-24g50f-57-238--full-hd-ips-05ms-hdmi-displayport-g-sync-8326684%2Fp",
+      "pagina": "p/monitor-aoc-agon-g50-24-ips-05ms.html",
+      "imagem": "img/monitor-aoc-agon-g50-24-ips-05ms.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-agon-g50-24-ips-05ms.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-agon-g50-27-144hz-ips",
+      "titulo": "Monitor Gamer AOC Agon G50 27\" IPS 144Hz 0,5ms",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-aoc-agon-g50-27g50f-57-27--full-hd-144hz-ips-05ms-hdmi-displayport-g-sync-8326688%2Fp",
+      "pagina": "p/monitor-aoc-agon-g50-27-144hz-ips.html",
+      "imagem": "img/monitor-aoc-agon-g50-27-144hz-ips.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-agon-g50-27-144hz-ips.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-b3-u27b3a-27-4k-ips",
+      "titulo": "Monitor 4K UHD AOC Série B3 27\" IPS (U27B3A/57)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-60hz-4k-uhd-widescreen-4ms-aoc-serie-b3-u27b3a-57-27--ips-led-2-hdmi-8298865%2Fp",
+      "pagina": "p/monitor-aoc-b3-u27b3a-27-4k-ips.html",
+      "imagem": "img/monitor-aoc-b3-u27b3a-27-4k-ips.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-b3-u27b3a-27-4k-ips.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-b35-22b35hm23-21-120hz",
+      "titulo": "Monitor Gamer AOC B35 21,5\" 120Hz 1ms Full HD (22B35HM23)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-120hz-1ms-aoc-b35-22b35hm23-215--full-hd-mprt-1-vga-8299931%2Fp",
+      "pagina": "p/monitor-aoc-b35-22b35hm23-21-120hz.html",
+      "imagem": "img/monitor-aoc-b35-22b35hm23-21-120hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-b35-22b35hm23-21-120hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-gaming-32-qhd-180hz",
+      "titulo": "Monitor Gamer AOC Gaming 32\" QHD (2560x1440) 180Hz 0,5ms",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-aoc-gaming-32--qhd-180hz-va-05ms-hdmi-displayport-8298887%2Fp",
+      "pagina": "p/monitor-aoc-gaming-32-qhd-180hz.html",
+      "imagem": "img/monitor-aoc-gaming-32-qhd-180hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-gaming-32-qhd-180hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-gaming-c27g4zp-27-300hz",
+      "titulo": "Monitor Gamer Curvo AOC Gaming 27\" 300Hz 0,3ms (C27G4Z/P)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-curvo-aoc-gaming-c27g4z-p-27--full-hd-300hz-03ms-hdmi-c27g4z-p-57-8297698%2Fp",
+      "pagina": "p/monitor-aoc-gaming-c27g4zp-27-300hz.html",
+      "imagem": "img/monitor-aoc-gaming-c27g4zp-27-300hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-gaming-c27g4zp-27-300hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-aoc-gaming-u34g4c-34-wqhd-180hz",
+      "titulo": "Monitor Gamer Curvo AOC Gaming 34\" WQHD 180Hz 0,5ms (U34G4C)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-curvo-aoc-gaming-u34g4c-34--wqhd-180hz-05ms-hdmi-displayport-freesync-u34g4c-57-8297696%2Fp",
+      "pagina": "p/monitor-aoc-gaming-u34g4c-34-wqhd-180hz.html",
+      "imagem": "img/monitor-aoc-gaming-u34g4c-34-wqhd-180hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-gaming-u34g4c-34-wqhd-180hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-benq-mobiuz-ex3410r-34-wqhd-144hz",
+      "titulo": "Monitor Gamer Curvo BenQ Mobiuz 34\" WQHD 144Hz (EX3410R)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-curvo-benq-mobiuz-34--ex3410r-2k-wqhd-144hz-com-alto-falante-8298982%2Fp",
+      "pagina": "p/monitor-benq-mobiuz-ex3410r-34-wqhd-144hz.html",
+      "imagem": "img/monitor-benq-mobiuz-ex3410r-34-wqhd-144hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-benq-mobiuz-ex3410r-34-wqhd-144hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-hq-34-curvo-ultrawide-180hz",
+      "titulo": "Monitor Gamer HQ 34\" Curvo UltraWide WQHD 180Hz 1ms",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-hq-34-preto-curvo-1ms-180hz-ultrawide-qhd-3440x1440-amd-freesync-hdmi-dp-hq34c180-179t6216x4194x24%2Fp",
+      "pagina": "p/monitor-hq-34-curvo-ultrawide-180hz.html",
+      "imagem": "img/monitor-hq-34-curvo-ultrawide-180hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-hq-34-curvo-ultrawide-180hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-hq-pro-24-100hz-full-hd",
+      "titulo": "Monitor HQ Pro 24\" 100Hz Full HD HDMI VESA",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-24-hq-pro-100hz-fullhd-1920x1080-widescreen-hdmi-vga-vesa-ajuste-de-inclinacao-m24100hq-u1779x11w4413248%2Fp",
+      "pagina": "p/monitor-hq-pro-24-100hz-full-hd.html",
+      "imagem": "img/monitor-hq-pro-24-100hz-full-hd.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-hq-pro-24-100hz-full-hd.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-lg-ultragear-24g411a-24-fhd",
+      "titulo": "Monitor Gamer LG UltraGear 24\" Full HD (24G411A-B)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-lg-24g411a-b-24%E2%80%9D-full-hd-preto-ultragear-g-8375117%2Fp",
+      "pagina": "p/monitor-lg-ultragear-24g411a-24-fhd.html",
+      "imagem": "img/monitor-lg-ultragear-24g411a-24-fhd.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-lg-ultragear-24g411a-24-fhd.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-lg-ultragear-24gn60r-24-144hz",
+      "titulo": "Monitor Gamer LG UltraGear 24\" IPS 144Hz 1ms (24GN60R-B)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-lg-ultragear-24gn60r-b-24%E2%80%9D-8409565%2Fp",
+      "pagina": "p/monitor-lg-ultragear-24gn60r-24-144hz.html",
+      "imagem": "img/monitor-lg-ultragear-24gn60r-24-144hz.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-lg-ultragear-24gn60r-24-144hz.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-lg-ultrawide-29wl500-29-ips",
+      "titulo": "Monitor UltraWide LG 29\" IPS Full HD (29WL500-B)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-ultrawide-lg-29wl500-b-29%E2%80%9D-full-hd-8409540%2Fp",
+      "pagina": "p/monitor-lg-ultrawide-29wl500-29-ips.html",
+      "imagem": "img/monitor-lg-ultrawide-29wl500-29-ips.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-lg-ultrawide-29wl500-29-ips.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "monitor-samsung-s24d332h-24-fhd",
+      "titulo": "Monitor Gamer Samsung S24D332H 24\" LED Full HD",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmonitor-gamer-samsung-s24d332h-24%E2%80%9D-led-full-hd-8430105%2Fp",
+      "pagina": "p/monitor-samsung-s24d332h-24-fhd.html",
+      "imagem": "img/monitor-samsung-s24d332h-24-fhd.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/monitor-samsung-s24d332h-24-fhd.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "moto-edge-50-fusion",
       "titulo": "Motorola Edge 50 Fusion (256GB)",
       "link": "https://lista.mercadolivre.com.br/motorola-edge-50-fusion-256gb?matt_word=renatopenner&matt_tool=86394049",
@@ -1285,6 +1901,44 @@
       "fixado": false
     },
     {
+      "slug": "motorola-moto-g17-128gb-4gb",
+      "titulo": "Smartphone Motorola Moto G17 128GB 4GB RAM Tela 6,7\" 50MP",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fsmartphone-motorola-moto-g17-4g-128gb-12gb--4gb-ram---8gb-ram-boost--camera-50mp-sony-lytia-600-roxo%2Fp",
+      "pagina": "p/motorola-moto-g17-128gb-4gb.html",
+      "imagem": "img/motorola-moto-g17-128gb-4gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/motorola-moto-g17-128gb-4gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "mouse-logitech-mx-anywhere-3s",
+      "titulo": "Mouse Sem Fio Logitech MX Anywhere 3S (8000 DPI · Silencioso)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fmouse-sem-fio-logitech-mx-anywhere-3s-rosa-1791kdz217806698%2Fp",
+      "pagina": "p/mouse-logitech-mx-anywhere-3s.html",
+      "imagem": "img/mouse-logitech-mx-anywhere-3s.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/mouse-logitech-mx-anywhere-3s.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "multimetro-digital-portatil-dt830b",
       "titulo": "Multímetro Digital Portátil DT830B com Bateria e Pontas de Prova",
       "link": "https://meli.la/2B9JKNY",
@@ -1302,6 +1956,25 @@
         },
         {
           "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "patinete-eletrico-colli-eflow-350w",
+      "titulo": "Patinete Elétrico Colli E-Flow 350W Bateria 36V Rodas 8,5\"",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fpatinete-eletrico-colli-e-flow-350-w-bateria-36v-rodas-de-8-5-polegadas-1u788544551f73g8%2Fp",
+      "pagina": "p/patinete-eletrico-colli-eflow-350w.html",
+      "imagem": "img/patinete-eletrico-colli-eflow-350w.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-colli-eflow-350w.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "auto.html",
           "grid": "idx:0"
         }
       ],
@@ -1469,6 +2142,29 @@
       "fixado": false
     },
     {
+      "slug": "robo-aspirador-electrolux-erb61-wifi",
+      "titulo": "Robô Aspirador 4 em 1 Electrolux Wi-Fi Experience ERB61",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Frobo-aspirador-electrolux-4-em-1-wi-fi-experience-ate-1h40-mapeamento-cinza-erb61--1757u6e9792g3516%2Fp",
+      "pagina": "p/robo-aspirador-electrolux-erb61-wifi.html",
+      "imagem": "img/robo-aspirador-electrolux-erb61-wifi.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/robo-aspirador-electrolux-erb61-wifi.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "robo-aspirador-redroad-r11",
       "titulo": "Robô Aspirador Redroad R11 20.000 Pa com Base Autolimpante e LiDAR",
       "link": "https://meli.la/2PY7of6",
@@ -1515,6 +2211,78 @@
       "fixado": false
     },
     {
+      "slug": "roteador-tplink-archer-c6-ac1300-gigabit",
+      "titulo": "Roteador TP-Link Archer C6 AC1300 Dual Band Gigabit",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Froteador-tp-link-archer-c6-gigabit-wi-fi-mu-mimo-ac1300%2Fp",
+      "pagina": "p/roteador-tplink-archer-c6-ac1300-gigabit.html",
+      "imagem": "img/roteador-tplink-archer-c6-ac1300-gigabit.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/roteador-tplink-archer-c6-ac1300-gigabit.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "samsung-galaxy-a17-256gb-8gb",
+      "titulo": "Samsung Galaxy A17 256GB 8GB RAM Super AMOLED 6,7\"",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fcelular-samsung-galaxy-a17-com-ia--256gb--8gb-ram--camera-de-50mp--tela-de-6-7---nfc--ip54--cinza%2Fp",
+      "pagina": "p/samsung-galaxy-a17-256gb-8gb.html",
+      "imagem": "img/samsung-galaxy-a17-256gb-8gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-a17-256gb-8gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "samsung-galaxy-a57-5g-256gb-8gb",
+      "titulo": "Samsung Galaxy A57 5G 256GB 8GB RAM Super AMOLED",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fsamsung-galaxy-a57-5g-256gb-8gb-ram-camera-50mp-ip68-tela-super-amoled-6-7--recursos-ai-escuro%2Fp",
+      "pagina": "p/samsung-galaxy-a57-5g-256gb-8gb.html",
+      "imagem": "img/samsung-galaxy-a57-5g-256gb-8gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-a57-5g-256gb-8gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "samsung-galaxy-book4-core5-8gb-512gb",
+      "titulo": "Notebook Samsung Galaxy Book4 (Intel Core 5 · 8GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-samsung-galaxy-book4-np750xgk-lg3br-intel-core-5-8gb-ram-512gb-ssd-156--full-hd-windows-11-8412236%2Fp",
+      "pagina": "p/samsung-galaxy-book4-core5-8gb-512gb.html",
+      "imagem": "img/samsung-galaxy-book4-core5-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-book4-core5-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "smart-tv-50-samsung-crystal-uhd-4k-du7700",
       "titulo": "Smart TV 50\" Crystal UHD 4K Samsung 50DU7700",
       "link": "https://www.awin1.com/cread.php?awinmid=85979&awinaffid=3169987&ued=https%3A%2F%2Fwww.casasbahia.com.br%2Fsmart-tv-50-crystal-uhd-4k-samsung-50du7700-2024-processador-crystal-4k-gaming-hub-design-sem-bordas-visual-livre-de-cabos-tela-sem-limites%2Fp%2F55064972",
@@ -1532,6 +2300,75 @@
         },
         {
           "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "smart-tv-lg-50-qned-miniled-50qned70bsa",
+      "titulo": "Smart TV 50\" LG 4K QNED Mini LED (50QNED70BSA · webOS 26)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fsmart-tv-50--lg-4k-ultra-hd-qned-mini-led-50qned70bsa-webos-26-2026-8404995%2Fp",
+      "pagina": "p/smart-tv-lg-50-qned-miniled-50qned70bsa.html",
+      "imagem": "img/smart-tv-lg-50-qned-miniled-50qned70bsa.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/smart-tv-lg-50-qned-miniled-50qned70bsa.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "smart-tv-samsung-55-crystal-uhd-u8000",
+      "titulo": "Smart TV 55\" Samsung 4K Crystal UHD (UN55U8000 · Tizen)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fsmart-tv-55--samsung-4k-uhd-crystal-uhd-un55u8000hgxzd-one-ui-tizen-2026-8413990%2Fp",
+      "pagina": "p/smart-tv-samsung-55-crystal-uhd-u8000.html",
+      "imagem": "img/smart-tv-samsung-55-crystal-uhd-u8000.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/smart-tv-samsung-55-crystal-uhd-u8000.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "smartwatch-samsung-galaxy-watch8-40mm",
+      "titulo": "Smartwatch Samsung Galaxy Watch8 40mm Bluetooth Grafite",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fsmartwatch-samsung-galaxy-watch8-40mm-grafite-32gb-bluetooth-8298944%2Fp",
+      "pagina": "p/smartwatch-samsung-galaxy-watch8-40mm.html",
+      "imagem": "img/smartwatch-samsung-galaxy-watch8-40mm.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/smartwatch-samsung-galaxy-watch8-40mm.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "saude.html",
           "grid": "idx:0"
         }
       ],
@@ -1675,6 +2512,44 @@
         },
         {
           "pagina": "ssd.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "tablet-samsung-galaxy-tab-s10-fe-128gb",
+      "titulo": "Tablet Samsung Galaxy Tab S10 FE com Capa e Caneta S Pen (8GB · 128GB)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Ftablet-samsung-galaxy-tab-s10-fe-com-capa-e-caneta--s-pen-8gb-ram-128gb-109--android-15-exynos-1580-wi-fi-8297275%2Fp",
+      "pagina": "p/tablet-samsung-galaxy-tab-s10-fe-128gb.html",
+      "imagem": "img/tablet-samsung-galaxy-tab-s10-fe-128gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/tablet-samsung-galaxy-tab-s10-fe-128gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "teclado-mecanico-warrior-royal-cross-tkl",
+      "titulo": "Teclado Gamer Mecânico Warrior Royal Cross TKL ABNT2 RGB",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fteclado-gamer-mecanico-royal-cross-tkl-blue-switch-abnt2-rgb-preto-warrior-tc312-7512407413%2Fp",
+      "pagina": "p/teclado-mecanico-warrior-royal-cross-tkl.html",
+      "imagem": "img/teclado-mecanico-warrior-royal-cross-tkl.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/teclado-mecanico-warrior-royal-cross-tkl.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "perifericos.html",
           "grid": "idx:0"
         }
       ],
