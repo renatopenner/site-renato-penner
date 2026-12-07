@@ -285,4 +285,5 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 .row-head h3{font-size:18px;font-weight:800;color:var(--texto);margin:0}
 .row-all{font-size:13px;font-weight:700;color:var(--acento);white-space:nowrap}
 .row-all:hover{text-decoration:underline}
-.grid-row{padding:6px 0 10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.grid-row{padding:6px 0 10px;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:960px){.grid-row{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
