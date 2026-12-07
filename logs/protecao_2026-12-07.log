@@ -153,3 +153,29 @@
 [2026-12-07 17:53:10] [proteção] OK: todos os produtos protegidos estão no site.
 [2026-12-07 18:04:45] [proteção] backup atualizado para 203 produto(s).
 [2026-12-07 18:04:46] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-12-07 18:15:20]   [proteção] backup ignorado para asus-vivobook-go-15-n150-4gb-128gb (estado com problema)
+[2026-12-07 18:15:20]   [proteção] backup ignorado para camera-dji-osmo-action-4-adventure (estado com problema)
+[2026-12-07 18:15:20]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para dell-inspiron-15-i5-16gb-1tb-ssd (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para fone-jbl-tune-530bt-bluetooth (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para kindle-2024-amazon-6-16gb-preto (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para monitor-aoc-gaming-c27g4zp-27-300hz (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para monitor-hq-pro-24-100hz-full-hd (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para patinete-eletrico-dobravel-350w (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para patinete-eletrico-gm5 (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para samsung-galaxy-a17-256gb-8gb (estado com problema)
+[2026-12-07 18:15:21]   [proteção] backup ignorado para xiaomi-poco-x7-5g-512gb-12gb (estado com problema)
+[2026-12-07 18:15:21] [proteção] backup atualizado para 191 produto(s).
+[2026-12-07 18:15:22] [proteção] PROBLEMA: asus-vivobook-go-15-n150-4gb-128gb / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: camera-dji-osmo-action-4-adventure / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: camera-fujifilm-instax-mini-12 / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: dell-inspiron-15-i5-16gb-1tb-ssd / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: fone-jbl-tune-530bt-bluetooth / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: kindle-2024-amazon-6-16gb-preto / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: monitor-aoc-gaming-c27g4zp-27-300hz / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: monitor-hq-pro-24-100hz-full-hd / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: patinete-eletrico-dobravel-350w / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: patinete-eletrico-gm5 / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: samsung-galaxy-a17-256gb-8gb / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] PROBLEMA: xiaomi-poco-x7-5g-512gb-12gb / card_ausente / index.html (id:gridCatalogo)
+[2026-12-07 18:15:22] [proteção] 12 problema(s). Rode --restaurar.

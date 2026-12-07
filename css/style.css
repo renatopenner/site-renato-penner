@@ -287,3 +287,17 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 .row-all:hover{text-decoration:underline}
 .grid-row{padding:6px 0 10px;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media(max-width:960px){.grid-row{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+
+/* --- Cards compactos SOMENTE nos Destaques da página inicial --- */
+#gridDestaques .grid-row{grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}
+#gridDestaques .card{border-radius:14px}
+#gridDestaques .thumb{aspect-ratio:16/10;padding:8px;background:#fff}
+#gridDestaques .thumb img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+#gridDestaques .badge{font-size:10px;padding:3px 7px;top:7px;left:7px}
+#gridDestaques .body{padding:10px 12px 12px;gap:6px;display:flex;flex-direction:column;flex:1}
+#gridDestaques .cat,#gridDestaques .sub,#gridDestaques .resumo,#gridDestaques .preco{display:none}
+#gridDestaques h3{font-size:13px;line-height:1.3;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
+#gridDestaques .compact-foot{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid var(--linha)}
+#gridDestaques .compact-price{font-size:13px;font-weight:800;color:var(--preco-por);white-space:nowrap}
+#gridDestaques .compact-btn{font-size:11px;font-weight:800;padding:6px 9px;border-radius:8px;background:var(--btn);color:var(--btn-texto);white-space:nowrap;text-decoration:none}
+#gridDestaques .compact-btn:hover{background:var(--btn-hover)}
