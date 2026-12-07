@@ -127,10 +127,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/acer-nitro-v15-i5-16gb-512gb-165hz.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -172,10 +168,6 @@
       "imagem": "img/apple-iphone-17-256gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/apple-iphone-17-256gb.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -248,10 +240,6 @@
       "imagem": "img/apple-macbook-pro-14-m3-16gb-1tb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/apple-macbook-pro-14-m3-16gb-1tb.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -648,10 +636,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-colli-way-3-500w-48v.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "auto.html",
           "grid": "idx:0"
         }
@@ -667,10 +651,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-lev-cruiser-c-1000w-aro20.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "auto.html",
           "grid": "idx:0"
         }
@@ -685,10 +665,6 @@
       "imagem": "img/bicicleta-eletrica-lev-onn-p1000-aro12.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/bicicleta-eletrica-lev-onn-p1000-aro12.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -731,10 +707,6 @@
       "imagem": "img/caixa-de-som-jbl-xtreme-4-preto.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/caixa-de-som-jbl-xtreme-4-preto.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -815,10 +787,6 @@
       "imagem": "img/camera-canon-eos-r50.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/camera-canon-eos-r50.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -929,10 +897,6 @@
       "imagem": "img/camera-dji-osmo-pocket-3-standard.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/camera-dji-osmo-pocket-3-standard.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -1100,10 +1064,6 @@
       "imagem": "img/camera-gopro-hero-13-black.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/camera-gopro-hero-13-black.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -1328,10 +1288,6 @@
       "imagem": "img/camera-sony-zv-e10.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/camera-sony-zv-e10.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -2234,10 +2190,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "notebooks.html",
           "grid": "idx:0"
         }
@@ -2444,10 +2396,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/monitor-acer-predator-x49-49-curvo-5k.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "perifericos.html",
           "grid": "idx:0"
         }
@@ -2462,10 +2410,6 @@
       "imagem": "img/monitor-aoc-agon-g50-24-ips-05ms.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-agon-g50-24-ips-05ms.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -2487,7 +2431,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2510,7 +2454,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2532,10 +2476,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-b35-22b35hm23-21-120hz.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -2554,10 +2494,6 @@
       "imagem": "img/monitor-aoc-gaming-32-qhd-180hz.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-gaming-32-qhd-180hz.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -2579,7 +2515,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2602,7 +2538,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2625,7 +2561,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2648,7 +2584,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -2667,7 +2603,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -2686,7 +2622,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2709,7 +2645,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2732,7 +2668,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2755,7 +2691,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2909,10 +2845,6 @@
       "imagem": "img/motorola-edge-70-fusion-256gb-12gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/motorola-edge-70-fusion-256gb-12gb.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -3133,10 +3065,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-colli-eflow-350w.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "auto.html",
           "grid": "idx:0"
         }
@@ -3312,10 +3240,6 @@
       "imagem": "img/robo-aspirador-electrolux-erb61-wifi.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/robo-aspirador-electrolux-erb61-wifi.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -3563,10 +3487,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-book4-core5-8gb-512gb.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -3655,10 +3575,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/smart-tv-lg-50-qned-miniled-50qned70bsa.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -3677,10 +3593,6 @@
       "imagem": "img/smart-tv-samsung-55-crystal-uhd-u8000.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/smart-tv-samsung-55-crystal-uhd-u8000.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -3862,10 +3774,6 @@
       "imagem": "img/tablet-samsung-galaxy-tab-s10-fe-128gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/tablet-samsung-galaxy-tab-s10-fe-128gb.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"

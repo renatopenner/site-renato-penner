@@ -28,6 +28,22 @@
       pinta(atual() === 'escuro' ? 'claro' : 'escuro');
     });
   }
+
+  /* Barra lateral de categorias: aberta no desktop, aba expansível no mobile */
+  var drawer = document.querySelector('.cat-drawer');
+  if (drawer) {
+    function syncDrawer() {
+      if (window.innerWidth > 960) drawer.setAttribute('open', '');
+      else drawer.removeAttribute('open');
+    }
+    syncDrawer();
+    var lastW = window.innerWidth;
+    window.addEventListener('resize', function () {
+      var w = window.innerWidth;
+      if ((lastW <= 960 && w > 960) || (lastW > 960 && w <= 960)) syncDrawer();
+      lastW = w;
+    });
+  }
 })();
 
 /* ------------------------------------------------------------------ */
