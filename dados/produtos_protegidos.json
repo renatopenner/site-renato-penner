@@ -27,6 +27,75 @@
       "fixado": false
     },
     {
+      "slug": "acer-aspire-5-ryzen5-16gb-linux",
+      "titulo": "Notebook Acer Aspire 5 (Ryzen 5 · 16GB RAM · Linux)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-acer-aspire-5-a515-45-r478-amd-ryzen-5-16gb-156%E2%80%9D-full-hd-linux-nx-aydal-00r-8297335%2Fp",
+      "pagina": "p/acer-aspire-5-ryzen5-16gb-linux.html",
+      "imagem": "img/acer-aspire-5-ryzen5-16gb-linux.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/acer-aspire-5-ryzen5-16gb-linux.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "acer-aspire-go-15-i3-8gb-256gb",
+      "titulo": "Notebook Acer Aspire Go 15 (Core i3 · 8GB · 256GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-acer-aspire-go-15-ag15-51p-35jz-intel-core-i3-8gb-ram-256gb-ssd-153--windows-11-nx-jgfal-005-8297342%2Fp",
+      "pagina": "p/acer-aspire-go-15-i3-8gb-256gb.html",
+      "imagem": "img/acer-aspire-go-15-i3-8gb-256gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/acer-aspire-go-15-i3-8gb-256gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "acer-aspire-go-15-i5-16gb-512gb",
+      "titulo": "Notebook Acer Aspire Go 15 (Core i5 · 16GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-acer-aspire-go-15-ag15-71p-59fh-intel-core-i5-16gb-ram-512gb-ssd-156%E2%80%9D-full-hd-windows-11-nx-jf6al-00c-8297330%2Fp",
+      "pagina": "p/acer-aspire-go-15-i5-16gb-512gb.html",
+      "imagem": "img/acer-aspire-go-15-i5-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/acer-aspire-go-15-i5-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "acer-aspire-go-i5-13420h-8gb-512gb",
       "titulo": "Notebook Acer Aspire Go (Core i5-13420H · 8GB · 512GB SSD)",
       "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-acer-aspire-go-intel-core-i5-13420h-8gb-ram-512gb-ssd-156--full-hd-windows-11-ag15-71p-53gm-8297340%2Fp",
@@ -172,6 +241,29 @@
       "fixado": false
     },
     {
+      "slug": "apple-macbook-pro-14-m3-16gb-1tb",
+      "titulo": "Apple MacBook Pro 14\" (Chip M3 · 16GB RAM · 1TB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-apple-macbook-pro-14%E2%80%9D-m3-16gb-ram-1tb-ssd-cinza-espacial-8387744%2Fp",
+      "pagina": "p/apple-macbook-pro-14-m3-16gb-1tb.html",
+      "imagem": "img/apple-macbook-pro-14-m3-16gb-1tb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/apple-macbook-pro-14-m3-16gb-1tb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "ar-condicionado-lg-dual-inverter-12000-btu",
       "titulo": "Ar Condicionado LG Dual Inverter Compact+IA 12.000 BTUs Frio (220V)",
       "link": "https://meli.la/1czKnWX",
@@ -189,6 +281,90 @@
         },
         {
           "pagina": "casa.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "asus-rog-strix-g16-ultra9-16gb-rtx5060",
+      "titulo": "Notebook Gamer ASUS ROG Strix G16 (Core Ultra 9 · RTX 5060)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-gamer-rog-strix-g16-s5007w-rtx-5060-core-ultra-9-16gb-ram-512gb-ssd-windows-11-home-16-led-nivel-ips-1785517857b7d8c8%2Fp",
+      "pagina": "p/asus-rog-strix-g16-ultra9-16gb-rtx5060.html",
+      "imagem": "img/asus-rog-strix-g16-ultra9-16gb-rtx5060.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/asus-rog-strix-g16-ultra9-16gb-rtx5060.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "asus-tuf-gaming-a16-ryzen7-16gb-rtx4050",
+      "titulo": "Notebook ASUS TUF Gaming A16 (Ryzen 7 · 16GB · RTX 4050)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-asus-tuf-gamer-a16-fa607nuq-nvidia-rtx-4050-amd-ryzen-7-16gb-ram-512gb-ssd-windows-11-home-16-lcd-led-144hz-ips-rl019w-1l78j0503q184864%2Fp",
+      "pagina": "p/asus-tuf-gaming-a16-ryzen7-16gb-rtx4050.html",
+      "imagem": "img/asus-tuf-gaming-a16-ryzen7-16gb-rtx4050.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/asus-tuf-gaming-a16-ryzen7-16gb-rtx4050.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "asus-vivobook-15-i5-1334u-8gb-512gb",
+      "titulo": "Notebook ASUS Vivobook 15 (Core i5-1334U · 8GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-asus-vivobook-15-intel-core-i5-1334u-8gb-ram-512gb-ssd-156--full-hd-windows-11-x1504va-nj3957w-8297314%2Fp",
+      "pagina": "p/asus-vivobook-15-i5-1334u-8gb-512gb.html",
+      "imagem": "img/asus-vivobook-15-i5-1334u-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/asus-vivobook-15-i5-1334u-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "asus-vivobook-15-ryzen7-5825u-16gb-512gb",
+      "titulo": "Notebook ASUS Vivobook 15 (Ryzen 7 5825U · 16GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-asus-vivobook-15-amd-ryzen7-5825u-16gb-512gb-ssd-w11-15-6-fhd-cool-silver-m1502ya-nj655w-17u5l3z742667389%2Fp",
+      "pagina": "p/asus-vivobook-15-ryzen7-5825u-16gb-512gb.html",
+      "imagem": "img/asus-vivobook-15-ryzen7-5825u-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/asus-vivobook-15-ryzen7-5825u-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
           "grid": "idx:0"
         }
       ],
@@ -224,6 +400,29 @@
       "pagina": "p/asus-vivobook-go-15-i3-linux.html",
       "imagem": "img/asus-vivobook-go15-silver-linux.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/asus-vivobook-go-15-i3-linux.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "asus-vivobook-go-15-n150-4gb-128gb",
+      "titulo": "Notebook ASUS Vivobook Go 15 (Intel N150 · 4GB · 128GB)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-asus-vivobook-go-15-e1504ta-intel-n150-4gb-ram-128gb-ufs-2-1-156--full-hd-windows-11---microsoft-365-personal-office-e1504ta-bq145ws-preto-8433624%2Fp",
+      "pagina": "p/asus-vivobook-go-15-n150-4gb-128gb.html",
+      "imagem": "img/asus-vivobook-go-15-n150-4gb-128gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/asus-vivobook-go-15-n150-4gb-128gb.html",
       "cartoes": [
         {
           "pagina": "index.html",
@@ -659,6 +858,29 @@
       "fixado": false
     },
     {
+      "slug": "dell-inspiron-15-i5-8gb-512gb",
+      "titulo": "Notebook Dell Inspiron 15 (Core i5 · 8GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-dell-inspiron-15-i15-i1300-a30p-intel-core-i5-8gb-ram-512gb-ssd-15-6--full-hd-windows-11-210-bngc-8297338%2Fp",
+      "pagina": "p/dell-inspiron-15-i5-8gb-512gb.html",
+      "imagem": "img/dell-inspiron-15-i5-8gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/dell-inspiron-15-i5-8gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "dock-station-dual-sata-clone",
       "titulo": "Dock Station Duplo HD/SSD SATA 2.5\" e 3.5\" com Botão Clone",
       "link": "https://meli.la/1exPsGo",
@@ -1021,6 +1243,75 @@
       "fixado": false
     },
     {
+      "slug": "hp-200-g2i-core7-150u-16gb-512gb",
+      "titulo": "Notebook HP 200 G2i (Intel Core 7 150U · 16GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-hp-200-g2i-intel-core-7-150u-16gb-ram-512gb-ssd-16--windows-11-e30qgat-ak4-prata-8433632%2Fp",
+      "pagina": "p/hp-200-g2i-core7-150u-16gb-512gb.html",
+      "imagem": "img/hp-200-g2i-core7-150u-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/hp-200-g2i-core7-150u-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "hp-256r-g9-i3-1315u-8gb-256gb",
+      "titulo": "Notebook HP 256R G9 (Core i3-1315U · 8GB · 256GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-hp-256r-g9-intel-core-i3-1315u-8gb-256gb-156%E2%80%9D-windows-11-intel-uhd-graphics-bq9k8at-ak4-8297343%2Fp",
+      "pagina": "p/hp-256r-g9-i3-1315u-8gb-256gb.html",
+      "imagem": "img/hp-256r-g9-i3-1315u-8gb-256gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/hp-256r-g9-i3-1315u-8gb-256gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "hp-256r-g9-i5-1334u-8gb-256gb",
+      "titulo": "Notebook HP 256R G9 (Core i5-1334U · 8GB · 256GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-hp-256r-g9-intel-core-i5-1334u-8gb-ram-256gb-ssd-156%E2%80%9D-windows-11-intel-uhd-graphics-bq9l1at-ak4-8297349%2Fp",
+      "pagina": "p/hp-256r-g9-i5-1334u-8gb-256gb.html",
+      "imagem": "img/hp-256r-g9-i5-1334u-8gb-256gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/hp-256r-g9-i5-1334u-8gb-256gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "hub-7-em-1-usb-c-3a",
       "titulo": "Hub USB 7 em 1 Hrebos AD-227 (3 USB-A + 4 USB-C)",
       "link": "https://www.mercadolivre.com.br/hub-7-in-1-para-notebook-e-mac-com-3-usb-e-4-type-c-gbps-3a/p/MLB51860943?pdp_filters=item_id%3AMLB7726113448&matt_word=renatopenner&matt_tool=86394049",
@@ -1323,6 +1614,25 @@
       "fixado": false
     },
     {
+      "slug": "lenovo-ideapad-slim-3-ryzen3-7320u-8gb",
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 (Ryzen 3 7320U · 8GB · 256GB)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-lenovo-ideapad-slim-3-15amn8-amd-ryzen-3-7320u-8gb-256gb-ssd-linux-83v8s00000-1k78f662o3002850%2Fp",
+      "pagina": "p/lenovo-ideapad-slim-3-ryzen3-7320u-8gb.html",
+      "imagem": "img/lenovo-ideapad-slim-3-ryzen3-7320u-8gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-ideapad-slim-3-ryzen3-7320u-8gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "lenovo-ideapad-slim-3-ryzen5-8gb-512gb",
       "titulo": "Notebook Lenovo IdeaPad Slim 3 (Ryzen 5 · 8GB · 512GB)",
       "link": "https://lmdee.link/nLjiQVrRY5cT",
@@ -1388,6 +1698,25 @@
       "fixado": false
     },
     {
+      "slug": "lenovo-legion-5i-ultra7-16gb-1tb",
+      "titulo": "Notebook Gamer Lenovo Legion 5i (Core Ultra 7 · 16GB · 1TB)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-gamer-lenovo-legion-5i-intel-core-ultra-7-255hx-16gb-1tb-ssd-rtx-5060-windows-11-15-1-83n20000bo-eclipse-black-17r622066v9f9022%2Fp",
+      "pagina": "p/lenovo-legion-5i-ultra7-16gb-1tb.html",
+      "imagem": "img/lenovo-legion-5i-ultra7-16gb-1tb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-legion-5i-ultra7-16gb-1tb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "lenovo-loq-i5-13450hx-rtx3050-16gb-512gb",
       "titulo": "Notebook Gamer Lenovo LOQ (i5-13450HX · RTX 3050 · 16GB · 512GB)",
       "link": "https://lmdee.link/yK8wEoxSxVFX",
@@ -1402,6 +1731,25 @@
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "lenovo-loq-i7-13645hx-16gb-rtx4050",
+      "titulo": "Notebook Gamer Lenovo LOQ (Core i7 · 16GB · 512GB · RTX 4050)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-gamer-lenovo-loq-intel-core-i7-13645hx-16gb-512gb-ssd-rtx-4050-windows-11-15-6-83kh000mbr-luna-grey-1u77c999545147n1%2Fp",
+      "pagina": "p/lenovo-loq-i7-13645hx-16gb-rtx4050.html",
+      "imagem": "img/lenovo-loq-i7-13645hx-16gb-rtx4050.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/lenovo-loq-i7-13645hx-16gb-rtx4050.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "notebooks.html",
@@ -2614,6 +2962,29 @@
       "fixado": false
     },
     {
+      "slug": "samsung-galaxy-book-go-snapdragon-4gb",
+      "titulo": "Notebook Samsung Galaxy Book Go (Snapdragon 7C · 4GB)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-samsung-galaxy-book-go-np340xla-l0abr-snapdragon-7c-gen-2-4gb-ram-14--full-hd-windows-11-8408358%2Fp",
+      "pagina": "p/samsung-galaxy-book-go-snapdragon-4gb.html",
+      "imagem": "img/samsung-galaxy-book-go-snapdragon-4gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-book-go-snapdragon-4gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "samsung-galaxy-book4-core5-8gb-512gb",
       "titulo": "Notebook Samsung Galaxy Book4 (Intel Core 5 · 8GB · 512GB SSD)",
       "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-samsung-galaxy-book4-np750xgk-lg3br-intel-core-5-8gb-ram-512gb-ssd-156--full-hd-windows-11-8412236%2Fp",
@@ -2624,6 +2995,52 @@
         {
           "pagina": "index.html",
           "grid": "id:gridDestaques"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "samsung-galaxy-book4-i3-8gb-256gb",
+      "titulo": "Notebook Samsung Galaxy Book4 (Core i3 · 8GB · 256GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-samsung-galaxy-book4-intel-core-i3-8gb-ram-ssd-256gb-156--full-hd-windows-11-np750xgj-kg5br-8364885%2Fp",
+      "pagina": "p/samsung-galaxy-book4-i3-8gb-256gb.html",
+      "imagem": "img/samsung-galaxy-book4-i3-8gb-256gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-book4-i3-8gb-256gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "samsung-galaxy-book6-core5-16gb-512gb",
+      "titulo": "Notebook Samsung Galaxy Book6 (Core 5 · 16GB · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-samsung-galaxy-book6-intel-core-5-325-16gb-ram-512gb-ssd-14--windows-11-np740vjg-la3br-grafite-8430370%2Fp",
+      "pagina": "p/samsung-galaxy-book6-core5-16gb-512gb.html",
+      "imagem": "img/samsung-galaxy-book6-core5-16gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-book6-core5-16gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2900,6 +3317,25 @@
         },
         {
           "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "vaio-fe16-i5-1334u-32gb-512gb",
+      "titulo": "Notebook VAIO FE16 (Core i5-1334U · 32GB RAM · 512GB SSD)",
+      "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fnotebook-vaio-fe-16-intel-core-i5-1334u-linux-32gb-ram-512gb-ssd-tela-16--ips-wuxga-antirreflexo-cinza-grafite-vjfe62f11x-b0111h-8325217%2Fp",
+      "pagina": "p/vaio-fe16-i5-1334u-32gb-512gb.html",
+      "imagem": "img/vaio-fe16-i5-1334u-32gb-512gb.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/vaio-fe16-i5-1334u-32gb-512gb.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
           "grid": "idx:0"
         }
       ],
