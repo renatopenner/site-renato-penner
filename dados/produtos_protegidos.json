@@ -13,7 +13,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -36,7 +36,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -82,7 +82,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -105,7 +105,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -128,7 +128,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -151,7 +151,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -174,7 +174,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -197,7 +197,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -220,7 +220,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "saude.html",
@@ -240,7 +240,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -263,7 +263,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "carregadores.html",
@@ -282,7 +282,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -305,11 +305,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
-          "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -332,7 +328,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -355,7 +351,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -397,7 +393,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "auto.html",
@@ -416,7 +412,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -439,7 +435,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -485,7 +481,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -508,7 +504,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -531,7 +527,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -554,7 +550,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "notebooks.html",
@@ -573,7 +569,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -596,7 +592,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -623,7 +619,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -646,7 +642,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -665,7 +661,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -684,7 +680,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -703,7 +699,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -722,7 +718,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -741,11 +737,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
-          "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -768,7 +760,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -787,7 +779,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -806,7 +798,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -825,7 +817,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -844,7 +836,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -863,7 +855,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -882,7 +874,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -901,7 +893,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -924,7 +916,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "ssd.html",
@@ -943,7 +935,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -962,7 +954,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -985,7 +977,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1004,7 +996,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1023,7 +1015,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1042,7 +1034,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1061,7 +1053,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1080,11 +1072,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
-          "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1107,7 +1095,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1130,7 +1118,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1153,7 +1141,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1176,7 +1164,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1199,7 +1187,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1222,7 +1210,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1245,7 +1233,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1268,7 +1256,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1310,7 +1298,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1333,7 +1321,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1356,7 +1344,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1379,7 +1367,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "casa.html",
@@ -1398,7 +1386,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -1417,7 +1405,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1440,7 +1428,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1796,7 +1784,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1815,7 +1803,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1834,7 +1822,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1853,7 +1841,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1872,7 +1860,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1891,7 +1879,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1910,7 +1898,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         }
       ],
       "fixado": false
@@ -1925,7 +1913,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1948,7 +1936,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -1990,7 +1978,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2013,7 +2001,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2037,7 +2025,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2056,7 +2044,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2075,7 +2063,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2094,7 +2082,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2113,7 +2101,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2132,7 +2120,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2151,7 +2139,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2174,7 +2162,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2197,7 +2185,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2220,7 +2208,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -2239,7 +2227,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         }
       ],
       "fixado": false
@@ -2292,7 +2280,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2338,7 +2326,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2361,7 +2349,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2384,7 +2372,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2411,11 +2399,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        },
-        {
-          "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2438,7 +2422,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2461,7 +2445,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2484,7 +2468,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "ssd.html",
@@ -2504,7 +2488,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2546,7 +2530,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -2565,7 +2549,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2588,7 +2572,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "id:gridDestaques"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "perifericos.html",
@@ -2607,7 +2591,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
@@ -2626,7 +2610,7 @@
       "cartoes": [
         {
           "pagina": "index.html",
-          "grid": "idx:1"
+          "grid": "id:gridCatalogo"
         },
         {
           "pagina": "promocoes.html",
