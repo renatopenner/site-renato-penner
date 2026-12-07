@@ -413,10 +413,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/asus-vivobook-go-15-n150-4gb-128gb.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -879,10 +875,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/camera-dji-osmo-action-4-adventure.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "perifericos.html",
           "grid": "idx:0"
         }
@@ -969,10 +961,6 @@
       "imagem": "img/camera-fujifilm-instax-mini-12.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/camera-fujifilm-instax-mini-12.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -1369,10 +1357,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/dell-inspiron-15-i5-16gb-1tb-ssd.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -1441,10 +1425,6 @@
       "imagem": "img/fone-jbl-tune-530bt-bluetooth.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/fone-jbl-tune-530bt-bluetooth.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -2010,10 +1990,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/kindle-2024-amazon-6-16gb-preto.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -2514,10 +2490,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/monitor-aoc-gaming-c27g4zp-27-300hz.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -2601,10 +2573,6 @@
       "imagem": "img/monitor-hq-pro-24-100hz-full-hd.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/monitor-hq-pro-24-100hz-full-hd.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
@@ -3080,10 +3048,6 @@
       "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-dobravel-350w.html",
       "cartoes": [
         {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
-        {
           "pagina": "promocoes.html",
           "grid": "idx:0"
         },
@@ -3102,10 +3066,6 @@
       "imagem": "img/patinete-gm5-p1.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-gm5.html",
       "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        },
         {
           "pagina": "promocoes.html",
           "grid": "idx:0"
@@ -3387,12 +3347,7 @@
       "pagina": "p/samsung-galaxy-a17-256gb-8gb.html",
       "imagem": "img/samsung-galaxy-a17-256gb-8gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-a17-256gb-8gb.html",
-      "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        }
-      ],
+      "cartoes": [],
       "fixado": false
     },
     {
@@ -3935,12 +3890,7 @@
       "pagina": "p/xiaomi-poco-x7-5g-512gb-12gb.html",
       "imagem": "img/xiaomi-poco-x7-5g-512gb-12gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/xiaomi-poco-x7-5g-512gb-12gb.html",
-      "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridCatalogo"
-        }
-      ],
+      "cartoes": [],
       "fixado": false
     },
     {
