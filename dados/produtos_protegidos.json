@@ -3447,12 +3447,7 @@
       "pagina": "p/samsung-galaxy-a57-5g-256gb-8gb.html",
       "imagem": "img/samsung-galaxy-a57-5g-256gb-8gb.jpg",
       "sitemap": "https://loja.pennertech.com.br/p/samsung-galaxy-a57-5g-256gb-8gb.html",
-      "cartoes": [
-        {
-          "pagina": "index.html",
-          "grid": "id:gridDestaques"
-        }
-      ],
+      "cartoes": [],
       "fixado": false
     },
     {
