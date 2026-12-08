@@ -292,17 +292,17 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 @media(max-width:960px){.grid-row{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
 
 /* --- Cards compactos SOMENTE nos Destaques da página inicial --- */
-#gridDestaques .grid-row{grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}
+#gridDestaques .grid-row{grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px}
 #gridDestaques .card{border-radius:14px}
 #gridDestaques .thumb{aspect-ratio:16/10;padding:0;background:#fff;overflow:hidden}
 #gridDestaques .thumb picture{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
 #gridDestaques .thumb img{width:100%;height:100%;padding:0;object-fit:contain;transform:scale(1.18);transition:transform .2s ease}
 #gridDestaques .card:hover .thumb img{transform:scale(1.24)}
 #gridDestaques .badge{font-size:10px;padding:3px 7px;top:7px;left:7px}
-#gridDestaques .body{padding:10px 12px 12px;gap:6px;display:flex;flex-direction:column;flex:1}
+#gridDestaques .body{padding:10px 11px 11px;gap:6px;display:flex;flex-direction:column;flex:1;min-width:0}
 #gridDestaques .cat,#gridDestaques .sub,#gridDestaques .resumo,#gridDestaques .preco{display:none}
 #gridDestaques h3{font-size:13px;line-height:1.3;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
-#gridDestaques .compact-foot{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid var(--linha)}
-#gridDestaques .compact-price{font-size:13px;font-weight:800;color:var(--preco-por);white-space:nowrap}
-#gridDestaques .compact-btn{font-size:11px;font-weight:800;padding:6px 9px;border-radius:8px;background:var(--btn);color:var(--btn-texto);white-space:nowrap;text-decoration:none}
+#gridDestaques .compact-foot{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;border-top:1px solid var(--linha)}
+#gridDestaques .compact-price{font-size:12.5px;font-weight:800;color:var(--preco-por);white-space:nowrap}
+#gridDestaques .compact-btn{font-size:11px;font-weight:800;padding:5px 8px;border-radius:8px;background:var(--btn);color:var(--btn-texto);white-space:nowrap;text-decoration:none}
 #gridDestaques .compact-btn:hover{background:var(--btn-hover)}
