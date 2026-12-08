@@ -288,3 +288,12 @@
 [2026-12-07 22:13:12] [proteção] backup atualizado para 204 produto(s).
 [2026-12-07 22:13:13] [proteção] PROBLEMA: ssd-sata-240-adata / imagem_trocada / img/ssd-sata-240-adata.jpg (hash diferente do fixado)
 [2026-12-07 22:13:13] [proteção] 1 problema(s). Rode --restaurar.
+[2026-12-07 22:14:31] [proteção] ssd-sata-240-adata: imagem refixada (img/ssd-sata-240-adata.jpg).
+[2026-12-07 22:14:31] [proteção] ssd-sata-240-adata: manifesto atualizado.
+[2026-12-07 22:14:33] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 22:14:34] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-12-07 22:16:11] [proteção] ssd-sata-240-adata: imagem refixada (img/ssd-sata-240-adata.jpg).
+[2026-12-07 22:16:11] [proteção] ssd-sata-240-adata: manifesto atualizado.
+[2026-12-07 22:16:14] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 22:16:20] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 22:16:22] [proteção] OK: todos os produtos protegidos estão no site.
