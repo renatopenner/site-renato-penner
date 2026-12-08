@@ -308,15 +308,20 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 #gridDestaques .compact-btn:hover{background:var(--btn-hover)}
 
 /* --- Busca no topo (header) + Banner rotativo de 5 ofertas --- */
-.nav-busca{flex:1;max-width:460px;min-width:180px}
+.nav-busca{flex:1;max-width:480px;min-width:180px;position:relative;display:flex;align-items:center}
 .nav-busca input{width:100%;background:var(--bg2);border:1px solid var(--borda-suave);color:var(--texto);
-padding:9px 14px;border-radius:999px;font-size:13.5px;transition:border-color .15s,background .15s,box-shadow .15s}
+padding:9px 44px 9px 16px;border-radius:999px;font-size:13.5px;transition:border-color .15s,background .15s,box-shadow .15s}
 .nav-busca input::placeholder{color:var(--placeholder)}
 .nav-busca input:focus{outline:none;background:var(--card);border-color:var(--acento);box-shadow:0 0 0 3px var(--radial1)}
+.nav-busca-btn{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;
+background:var(--acento);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:13px}
+.nav-busca-btn:hover{background:var(--acento2)}
 @media(max-width:860px){.nav{flex-wrap:wrap;height:auto;padding:10px 0;gap:10px}.nav-busca{order:3;flex:1 1 100%;max-width:none}}
 
+.top-banner-wrap{max-width:1320px;margin:14px auto 0;padding:0 22px}
+.top-banner-wrap .carousel{margin:0}
 .carousel{position:relative;margin:14px 0 22px;border-radius:18px;overflow:hidden;border:1px solid var(--card-borda);
-background:linear-gradient(120deg,#0b192c 0%,#0f2942 58%,#0369a1 100%);color:#f8fafc;box-shadow:var(--sombra)}
+background:linear-gradient(120deg,#081526 0%,#0f2942 58%,#0369a1 100%);color:#f8fafc;box-shadow:var(--sombra)}
 .car-track{display:flex;transition:transform .42s cubic-bezier(.22,.61,.36,1)}
 .car-slide{flex:0 0 100%;display:grid;grid-template-columns:1.25fr .9fr;align-items:center;gap:18px;padding:24px 52px;min-height:220px}
 .car-badge{display:inline-block;background:#38bdf8;color:#04121d;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:8px}
