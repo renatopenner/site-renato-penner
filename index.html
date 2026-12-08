@@ -3115,6 +3115,10 @@
     inp.addEventListener('search', filtra);
   }
 
+  try {
+    var qp = new URLSearchParams(location.search).get('q');
+    if (qp && inp) { inp.value = qp; }
+  } catch (e) {}
   filtra();
 })();
 </script>
