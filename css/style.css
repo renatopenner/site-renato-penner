@@ -306,3 +306,35 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 #gridDestaques .compact-price{font-size:12.5px;font-weight:800;color:var(--preco-por);white-space:nowrap}
 #gridDestaques .compact-btn{font-size:11px;font-weight:800;padding:5px 8px;border-radius:8px;background:var(--btn);color:var(--btn-texto);white-space:nowrap;text-decoration:none}
 #gridDestaques .compact-btn:hover{background:var(--btn-hover)}
+
+/* --- Busca no topo (header) + Banner rotativo de 5 ofertas --- */
+.nav-busca{flex:1;max-width:460px;min-width:180px}
+.nav-busca input{width:100%;background:var(--bg2);border:1px solid var(--borda-suave);color:var(--texto);
+padding:9px 14px;border-radius:999px;font-size:13.5px;transition:border-color .15s,background .15s,box-shadow .15s}
+.nav-busca input::placeholder{color:var(--placeholder)}
+.nav-busca input:focus{outline:none;background:var(--card);border-color:var(--acento);box-shadow:0 0 0 3px var(--radial1)}
+@media(max-width:860px){.nav{flex-wrap:wrap;height:auto;padding:10px 0;gap:10px}.nav-busca{order:3;flex:1 1 100%;max-width:none}}
+
+.carousel{position:relative;margin:14px 0 22px;border-radius:18px;overflow:hidden;border:1px solid var(--card-borda);
+background:linear-gradient(120deg,#0b192c 0%,#0f2942 58%,#0369a1 100%);color:#f8fafc;box-shadow:var(--sombra)}
+.car-track{display:flex;transition:transform .42s cubic-bezier(.22,.61,.36,1)}
+.car-slide{flex:0 0 100%;display:grid;grid-template-columns:1.25fr .9fr;align-items:center;gap:18px;padding:24px 52px;min-height:220px}
+.car-badge{display:inline-block;background:#38bdf8;color:#04121d;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:8px}
+.car-info h2{font-size:clamp(19px,2.4vw,27px);line-height:1.18;color:#fff;margin:0 0 6px}
+.car-sub{font-size:13.5px;color:#cbd5e1;margin:0 0 12px}
+.car-preco{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.car-de{font-size:13px;color:#94a3b8;text-decoration:line-through}
+.car-por{font-size:24px;font-weight:900;color:#fff}
+.car-cta{display:inline-flex;align-items:center;gap:6px;background:#38bdf8;color:#04121d;font-weight:900;font-size:13.5px;padding:10px 18px;border-radius:10px;text-decoration:none}
+.car-cta:hover{background:#7dd3fc}
+.car-img{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;padding:10px;height:180px;overflow:hidden}
+.car-img img{max-height:100%;max-width:100%;object-fit:contain}
+.car-arrow{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.22);
+background:rgba(15,23,42,.55);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
+.car-arrow:hover{background:rgba(2,132,199,.85)}
+.car-prev{left:10px}
+.car-next{right:10px}
+.car-dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:2}
+.car-dot{width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.35);cursor:pointer;padding:0;transition:width .2s,background .2s}
+.car-dot.on{width:22px;background:#38bdf8}
+@media(max-width:740px){.car-slide{grid-template-columns:1fr;padding:18px 42px 34px;text-align:left}.car-img{height:140px;order:-1}}
