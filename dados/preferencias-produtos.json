@@ -1,0 +1,29 @@
+{
+  "descricao": "Preferências de catálogo da loja Penner Tech (decisões do Renato).",
+  "versao": 1,
+  "atualizado_em": "2026-12-08",
+  "categorias": {
+    "robo-aspirador": {
+      "marcas_permitidas": [
+        "Xiaomi",
+        "Redroad"
+      ],
+      "marcas_bloqueadas": [
+        "Electrolux"
+      ],
+      "status": "restricao_temporaria",
+      "motivo": "Renato está analisando modelos melhores de outras marcas; até dar OK, só Xiaomi e Redroad nesta categoria.",
+      "produtos_ocultos": [
+        "robo-aspirador-electrolux-erb61-wifi"
+      ],
+      "revisar_quando": "Renato analisar modelos melhores de outras marcas e dar OK",
+      "aplicar_em": [
+        "dados/produtos.json",
+        "index.html",
+        "casa.html",
+        "promocoes.html",
+        "sitemap.xml"
+      ]
+    }
+  }
+}

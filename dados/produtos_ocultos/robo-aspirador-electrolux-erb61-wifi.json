@@ -1,0 +1,18 @@
+{
+  "slug": "robo-aspirador-electrolux-erb61-wifi",
+  "titulo": "Robô Aspirador 4 em 1 Electrolux Wi-Fi Experience ERB61",
+  "marca": "Electrolux",
+  "categoria": "robo-aspirador",
+  "motivo": "Preferência do Renato (08/12/2026): na categoria robô aspirador, por enquanto somente Xiaomi e Redroad, até ele analisar modelos melhores de outras marcas e dar OK.",
+  "acao": "ocultado (não apagado)",
+  "removido_em": "2026-12-08",
+  "pagina_original": "p/robo-aspirador-electrolux-erb61-wifi.html",
+  "imagem_preservada": "img/robo-aspirador-electrolux-erb61-wifi.jpg",
+  "como_restaurar": [
+    "mover dados/produtos_ocultos/<slug>.html de volta para p/",
+    "reinserir o objeto do produto em dados/produtos.json (git show <commit>^:dados/produtos.json)",
+    "reinserir card em index.html, casa.html e promocoes.html (git show <commit>^:<pagina>)",
+    "reinserir <url> no sitemap.xml",
+    "rodar: python scripts/protege_produtos.py --rotina"
+  ]
+}

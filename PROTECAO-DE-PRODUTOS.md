@@ -100,6 +100,15 @@ Exclusão é decisão consciente e exige três passos:
 Sem isso, o guardião (e o robô do GitHub) recoloca o produto no ar — que é o comportamento
 desejado: **produto descontinuado se oculta/desativa, não se apaga**.
 
+### Preferências de catálogo e ocultação (a partir de 08/12/2026)
+
+- Regras de marcas permitidas por categoria ficam em `PREFERENCIAS-DE-CATALOGO.md` e
+  `dados/preferencias-produtos.json` — consulte antes de adicionar produto.
+- Produto ocultado por preferência (não descontinuado) mantém a página guardada em
+  `dados/produtos_ocultos/` com um JSON de metadados e o passo a passo de restauração.
+- Exemplo vigente: robô aspirador só Xiaomi e Redroad; o Electrolux ERB61 foi ocultado em
+  08/12/2026 (`dados/produtos_ocultos/robo-aspirador-electrolux-erb61-wifi.json`).
+
 ## Clones
 
 Existem dois clones locais do repositório:
