@@ -1292,3 +1292,617 @@
 [2026-12-07 22:47:53] [proteção] backup atualizado para 205 produto(s).
 [2026-12-07 22:47:56] [proteção] backup atualizado para 205 produto(s).
 [2026-12-07 22:47:58] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-12-07 23:07:12] [proteção] dell-inspiron-15-i7-16gb-1tb-ssd: manifesto atualizado.
+[2026-12-07 23:07:15] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:15:23] [proteção] acer-aspire-5-ryzen5-16gb-linux: manifesto atualizado.
+[2026-12-07 23:15:30] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:15:32] [proteção] acer-aspire-go-15-i3-8gb-256gb: manifesto atualizado.
+[2026-12-07 23:15:38] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:15:38] [proteção] acer-aspire-go-15-i5-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:15:51] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:15:53] [proteção] acer-aspire-go-i5-13420h-8gb-512gb: manifesto atualizado.
+[2026-12-07 23:16:07] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:10] [proteção] acer-nitro-v15-i5-16gb-512gb-165hz: manifesto atualizado.
+[2026-12-07 23:16:13] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:15] [proteção] air-fryer-mondial-family-4l-afn-40-bi: manifesto atualizado.
+[2026-12-07 23:16:18] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:19] [proteção] apple-iphone-17-256gb: manifesto atualizado.
+[2026-12-07 23:16:22] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:23] [proteção] apple-iphone-17-pro-256gb: manifesto atualizado.
+[2026-12-07 23:16:26] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:28] [proteção] apple-iphone-17-pro-max-256gb: manifesto atualizado.
+[2026-12-07 23:16:31] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:16:32] [proteção] apple-iphone-17e-256gb: manifesto atualizado.
+[2026-12-07 23:16:35] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:22:04] [proteção] apple-macbook-pro-14-m3-16gb-1tb: manifesto atualizado.
+[2026-12-07 23:22:06]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:06]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:06]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:07] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:07] [proteção] asus-rog-strix-g16-ultra9-16gb-rtx5060: manifesto atualizado.
+[2026-12-07 23:22:09]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:09]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:09]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:10] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:10] [proteção] asus-tuf-gaming-a16-ryzen7-16gb-rtx4050: manifesto atualizado.
+[2026-12-07 23:22:12]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:12]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:12]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:13] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:13] [proteção] asus-vivobook-15-i5-1334u-8gb-512gb: manifesto atualizado.
+[2026-12-07 23:22:15]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:15]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:15]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:16] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:16] [proteção] asus-vivobook-15-ryzen7-5825u-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:22:18]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:18]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:18]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:19] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:19] [proteção] asus-vivobook-go-15-n150-4gb-128gb: manifesto atualizado.
+[2026-12-07 23:22:21]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:21]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:21]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:22] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:22] [proteção] balanca-bioimpedancia-amazon: manifesto atualizado.
+[2026-12-07 23:22:23]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:23]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:23]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:25] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:25] [proteção] basike-27w-direto: manifesto atualizado.
+[2026-12-07 23:22:26]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:26]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:26]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:27] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:27] [proteção] bicicleta-eletrica-colli-way-3-500w-48v: manifesto atualizado.
+[2026-12-07 23:22:29]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:29]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:29]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:30] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:30] [proteção] bicicleta-eletrica-lev-cruiser-c-1000w-aro20: manifesto atualizado.
+[2026-12-07 23:22:32]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:32]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:32]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:33] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:33] [proteção] bicicleta-eletrica-lev-onn-p1000-aro12: manifesto atualizado.
+[2026-12-07 23:22:34]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:34]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:34]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:36] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:36] [proteção] caixa-de-som-jbl-xtreme-4-preto: manifesto atualizado.
+[2026-12-07 23:22:37]   [proteção] backup ignorado para camera-canon-eos-r10 (estado com problema)
+[2026-12-07 23:22:37]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:37]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:38] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:22:38] [proteção] camera-canon-eos-r10: manifesto atualizado.
+[2026-12-07 23:22:40]   [proteção] backup ignorado para camera-canon-eos-r100 (estado com problema)
+[2026-12-07 23:22:40]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:41] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:22:41] [proteção] camera-canon-eos-r100: manifesto atualizado.
+[2026-12-07 23:22:42]   [proteção] backup ignorado para camera-canon-eos-r50 (estado com problema)
+[2026-12-07 23:22:43] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 23:22:44] [proteção] camera-canon-eos-r50: manifesto atualizado.
+[2026-12-07 23:22:46] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:27:43] [proteção] camera-canon-eos-r7: manifesto atualizado.
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-canon-eos-r8 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-canon-eos-rebel-t7 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-canon-powershot-sx740-hs (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:27:46]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:27:47] [proteção] backup atualizado para 192 produto(s).
+[2026-12-07 23:27:47] [proteção] camera-canon-eos-r8: manifesto atualizado.
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-canon-eos-rebel-t7 (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-canon-powershot-sx740-hs (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:27:48]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:27:50] [proteção] backup atualizado para 193 produto(s).
+[2026-12-07 23:27:50] [proteção] camera-canon-eos-rebel-t7: manifesto atualizado.
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-canon-powershot-sx740-hs (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:27:51]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:27:53] [proteção] backup atualizado para 194 produto(s).
+[2026-12-07 23:27:53] [proteção] camera-canon-powershot-sx740-hs: manifesto atualizado.
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:27:54]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:27:56] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:27:56] [proteção] camera-dji-osmo-action-4-adventure: manifesto atualizado.
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:27:57]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:27:59] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:27:59] [proteção] camera-dji-osmo-pocket-3-standard: manifesto atualizado.
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:00]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:02] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:28:02] [proteção] camera-dji-osmo-pocket-4-standard: manifesto atualizado.
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:03]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:04] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:28:05] [proteção] camera-dji-osmo-pocket-4p-standard: manifesto atualizado.
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:06]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:07] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:28:07] [proteção] camera-dji-osmo-pocket-4p-vlog: manifesto atualizado.
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-fujifilm-instax-mini-12 (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:09]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:10] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:28:10] [proteção] camera-fujifilm-instax-mini-12: manifesto atualizado.
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-fujifilm-instax-mini-evo (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:12]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:13] [proteção] backup atualizado para 196 produto(s).
+[2026-12-07 23:28:13] [proteção] camera-fujifilm-instax-mini-evo: manifesto atualizado.
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-fujifilm-x-s20 (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:14]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:16] [proteção] backup atualizado para 197 produto(s).
+[2026-12-07 23:28:16] [proteção] camera-fujifilm-x-s20: manifesto atualizado.
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-gopro-hero-11-black (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:17]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:18] [proteção] backup atualizado para 198 produto(s).
+[2026-12-07 23:28:18] [proteção] camera-gopro-hero-11-black: manifesto atualizado.
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-gopro-hero-12-black (estado com problema)
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:20]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:21] [proteção] backup atualizado para 199 produto(s).
+[2026-12-07 23:28:21] [proteção] camera-gopro-hero-12-black: manifesto atualizado.
+[2026-12-07 23:28:23]   [proteção] backup ignorado para camera-gopro-hero-13-black (estado com problema)
+[2026-12-07 23:28:23]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:23]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:23]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:23]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:24] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:28:24] [proteção] camera-gopro-hero-13-black: manifesto atualizado.
+[2026-12-07 23:28:26]   [proteção] backup ignorado para camera-insta360-x4-8k (estado com problema)
+[2026-12-07 23:28:26]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:26]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:26]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:27] [proteção] backup atualizado para 201 produto(s).
+[2026-12-07 23:28:27] [proteção] camera-insta360-x4-8k: manifesto atualizado.
+[2026-12-07 23:28:29]   [proteção] backup ignorado para camera-kodak-pixpro-az405 (estado com problema)
+[2026-12-07 23:28:29]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:29]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:30] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:28:30] [proteção] camera-kodak-pixpro-az405: manifesto atualizado.
+[2026-12-07 23:28:31]   [proteção] backup ignorado para camera-kodak-pixpro-fz55 (estado com problema)
+[2026-12-07 23:28:31]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:32] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:28:32] [proteção] camera-kodak-pixpro-fz55: manifesto atualizado.
+[2026-12-07 23:28:34]   [proteção] backup ignorado para camera-nikon-z30 (estado com problema)
+[2026-12-07 23:28:35] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 23:28:35] [proteção] camera-nikon-z30: manifesto atualizado.
+[2026-12-07 23:28:38] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:34:27] [proteção] camera-nikon-z50-ii: manifesto atualizado.
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-panasonic-lumix-g100d (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-sony-alpha-a6400 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-sony-alpha-a6700 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-sony-alpha-a7-iv (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-sony-zv-1-ii (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:29]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:30] [proteção] backup atualizado para 189 produto(s).
+[2026-12-07 23:34:30] [proteção] camera-panasonic-lumix-g100d: manifesto atualizado.
+[2026-12-07 23:34:32]   [proteção] backup ignorado para camera-sony-alpha-a6400 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para camera-sony-alpha-a6700 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para camera-sony-alpha-a7-iv (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para camera-sony-zv-1-ii (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:32]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:33] [proteção] backup atualizado para 190 produto(s).
+[2026-12-07 23:34:33] [proteção] camera-sony-alpha-a6400: manifesto atualizado.
+[2026-12-07 23:34:35]   [proteção] backup ignorado para camera-sony-alpha-a6700 (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para camera-sony-alpha-a7-iv (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para camera-sony-zv-1-ii (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:35]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:36] [proteção] backup atualizado para 191 produto(s).
+[2026-12-07 23:34:36] [proteção] camera-sony-alpha-a6700: manifesto atualizado.
+[2026-12-07 23:34:38]   [proteção] backup ignorado para camera-sony-alpha-a7-iv (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para camera-sony-zv-1-ii (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:38]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:39] [proteção] backup atualizado para 192 produto(s).
+[2026-12-07 23:34:39] [proteção] camera-sony-alpha-a7-iv: manifesto atualizado.
+[2026-12-07 23:34:41]   [proteção] backup ignorado para camera-sony-zv-1-ii (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:41]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:42] [proteção] backup atualizado para 193 produto(s).
+[2026-12-07 23:34:42] [proteção] camera-sony-zv-1-ii: manifesto atualizado.
+[2026-12-07 23:34:43]   [proteção] backup ignorado para camera-sony-zv-e10 (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:43]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:44] [proteção] backup atualizado para 194 produto(s).
+[2026-12-07 23:34:44] [proteção] camera-sony-zv-e10: manifesto atualizado.
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:46]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:47] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:34:47] [proteção] dell-inspiron-15-i5-16gb-1tb-ssd: manifesto atualizado.
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:49]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:50] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:34:50] [proteção] dell-inspiron-15-i5-8gb-512gb: manifesto atualizado.
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:52]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:53] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:34:53] [proteção] fone-jbl-tune-530bt-bluetooth: manifesto atualizado.
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-a06 (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:55]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:56] [proteção] backup atualizado para 195 produto(s).
+[2026-12-07 23:34:56] [proteção] galaxy-a06: manifesto atualizado.
+[2026-12-07 23:34:57]   [proteção] backup ignorado para galaxy-a16-5g (estado com problema)
+[2026-12-07 23:34:57]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:34:57]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:34:57]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:34:58]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:34:58]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:34:58]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:34:58]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:34:58]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:34:58] [proteção] backup atualizado para 196 produto(s).
+[2026-12-07 23:34:59] [proteção] galaxy-a16-5g: manifesto atualizado.
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-a36-5g (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:00]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:01] [proteção] backup atualizado para 197 produto(s).
+[2026-12-07 23:35:01] [proteção] galaxy-a36-5g: manifesto atualizado.
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-a55-5g (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:03]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:04] [proteção] backup atualizado para 198 produto(s).
+[2026-12-07 23:35:04] [proteção] galaxy-a55-5g: manifesto atualizado.
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-a56-5g (estado com problema)
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:06]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:07] [proteção] backup atualizado para 199 produto(s).
+[2026-12-07 23:35:07] [proteção] galaxy-a56-5g: manifesto atualizado.
+[2026-12-07 23:35:09]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:35:09]   [proteção] backup ignorado para galaxy-s24-fe (estado com problema)
+[2026-12-07 23:35:09]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:09]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:09]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:09] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:35:10] [proteção] galaxy-s24-fe: manifesto atualizado.
+[2026-12-07 23:35:11]   [proteção] backup ignorado para galaxy-s24 (estado com problema)
+[2026-12-07 23:35:11]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:11]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:11]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:12] [proteção] backup atualizado para 201 produto(s).
+[2026-12-07 23:35:12] [proteção] galaxy-s24: manifesto atualizado.
+[2026-12-07 23:35:14]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:14]   [proteção] backup ignorado para galaxy-s25-ultra (estado com problema)
+[2026-12-07 23:35:14]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:15] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:35:15] [proteção] galaxy-s25-ultra: manifesto atualizado.
+[2026-12-07 23:35:17]   [proteção] backup ignorado para galaxy-s25 (estado com problema)
+[2026-12-07 23:35:17]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:18] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:35:18] [proteção] galaxy-s25: manifesto atualizado.
+[2026-12-07 23:35:20]   [proteção] backup ignorado para galaxy-s26-ultra-1tb (estado com problema)
+[2026-12-07 23:35:21] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 23:35:21] [proteção] galaxy-s26-ultra-1tb: manifesto atualizado.
+[2026-12-07 23:35:24] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:40:50] [proteção] galaxy-s26-ultra-512gb: manifesto atualizado.
+[2026-12-07 23:40:52]   [proteção] backup ignorado para galaxy-z-flip6 (estado com problema)
+[2026-12-07 23:40:52]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:40:52]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:40:52]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:40:52]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:40:52]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:40:53] [proteção] backup atualizado para 199 produto(s).
+[2026-12-07 23:40:53] [proteção] galaxy-z-flip6: manifesto atualizado.
+[2026-12-07 23:40:55]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:40:55]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:40:55]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:40:55]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:40:55]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:40:56] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:40:57] [proteção] headset-gamer-logitech-g332: manifesto atualizado.
+[2026-12-07 23:40:59]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:40:59]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:40:59]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:40:59]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:40:59]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:40:59] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:41:00] [proteção] hp-200-g2i-core7-150u-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:02]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:41:02]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:02]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:41:02]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:41:02]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:02] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:41:03] [proteção] hp-256r-g9-i3-1315u-8gb-256gb: manifesto atualizado.
+[2026-12-07 23:41:04]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:41:04]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:04]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:41:04]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:41:04]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:05] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:41:05] [proteção] hp-256r-g9-i5-1334u-8gb-256gb: manifesto atualizado.
+[2026-12-07 23:41:07]   [proteção] backup ignorado para iphone-15 (estado com problema)
+[2026-12-07 23:41:07]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:07]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:41:07]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:41:07]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:08] [proteção] backup atualizado para 200 produto(s).
+[2026-12-07 23:41:08] [proteção] iphone-15: manifesto atualizado.
+[2026-12-07 23:41:10]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:10]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:41:10]   [proteção] backup ignorado para iphone-16-pro-max (estado com problema)
+[2026-12-07 23:41:10]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:11] [proteção] backup atualizado para 201 produto(s).
+[2026-12-07 23:41:11] [proteção] iphone-16-pro-max: manifesto atualizado.
+[2026-12-07 23:41:13]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:13]   [proteção] backup ignorado para iphone-16-pro (estado com problema)
+[2026-12-07 23:41:13]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:14] [proteção] backup atualizado para 202 produto(s).
+[2026-12-07 23:41:14] [proteção] iphone-16-pro: manifesto atualizado.
+[2026-12-07 23:41:16]   [proteção] backup ignorado para iphone-16 (estado com problema)
+[2026-12-07 23:41:16]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:17] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:41:17] [proteção] iphone-16: manifesto atualizado.
+[2026-12-07 23:41:19]   [proteção] backup ignorado para iphone-16e (estado com problema)
+[2026-12-07 23:41:20] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 23:41:20] [proteção] iphone-16e: manifesto atualizado.
+[2026-12-07 23:41:23] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:23] [proteção] kindle-2024-amazon-6-16gb-preto: manifesto atualizado.
+[2026-12-07 23:41:26] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:26] [proteção] lenovo-ideapad-slim-3-core5-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:29] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:29] [proteção] lenovo-ideapad-slim-3-ryzen3-7320u-8gb: manifesto atualizado.
+[2026-12-07 23:41:31] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:32] [proteção] lenovo-ideapad-slim-3-ryzen5-8gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:34] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:34] [proteção] lenovo-ideapad-slim-3-ryzen7-8840hs-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:37] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:37] [proteção] lenovo-ideapad-slim-3i-i5-13420h-8gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:40] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:40] [proteção] lenovo-legion-5i-ultra7-16gb-1tb: manifesto atualizado.
+[2026-12-07 23:41:43] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:43] [proteção] lenovo-loq-i5-13450hx-rtx3050-16gb-512gb: manifesto atualizado.
+[2026-12-07 23:41:46] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:41:46] [proteção] lenovo-loq-i7-13645hx-16gb-rtx4050: manifesto atualizado.
+[2026-12-07 23:41:49] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 23:54:04] [proteção] lenovo-yoga-slim-7i-ultra5-16gb-512gb-oled: manifesto atualizado.
+[2026-12-07 23:54:07]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:07]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:08] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:08] [proteção] monitor-acer-predator-x49-49-curvo-5k: manifesto atualizado.
+[2026-12-07 23:54:10]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:10]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:11] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:11] [proteção] monitor-aoc-agon-g50-24-ips-05ms: manifesto atualizado.
+[2026-12-07 23:54:13]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:13]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:14] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:14] [proteção] monitor-aoc-agon-g50-27-144hz-ips: manifesto atualizado.
+[2026-12-07 23:54:16]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:16]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:17] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:17] [proteção] monitor-aoc-b3-u27b3a-27-4k-ips: manifesto atualizado.
+[2026-12-07 23:54:19]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:19]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:20] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:20] [proteção] monitor-aoc-b35-22b35hm23-21-120hz: manifesto atualizado.
+[2026-12-07 23:54:22]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:22]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:23] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:23] [proteção] monitor-aoc-gaming-32-qhd-180hz: manifesto atualizado.
+[2026-12-07 23:54:25]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:25]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:26] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:26] [proteção] monitor-aoc-gaming-c27g4zp-27-300hz: manifesto atualizado.
+[2026-12-07 23:54:28]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:28]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:29] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:29] [proteção] monitor-aoc-gaming-u34g4c-34-wqhd-180hz: manifesto atualizado.
+[2026-12-07 23:54:31]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:31]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:32] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:32] [proteção] monitor-benq-mobiuz-ex3410r-34-wqhd-144hz: manifesto atualizado.
+[2026-12-07 23:54:34]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:34]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:35] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:35] [proteção] monitor-hq-34-curvo-ultrawide-180hz: manifesto atualizado.
+[2026-12-07 23:54:38]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:38]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:38] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:38] [proteção] monitor-lg-ultragear-24g411a-24-fhd: manifesto atualizado.
+[2026-12-07 23:54:41]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:41]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:41] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:41] [proteção] monitor-samsung-s24d332h-24-fhd: manifesto atualizado.
+[2026-12-07 23:54:43]   [proteção] backup ignorado para moto-edge-50-fusion (estado com problema)
+[2026-12-07 23:54:43]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:44] [proteção] backup atualizado para 203 produto(s).
+[2026-12-07 23:54:44] [proteção] moto-edge-50-fusion: manifesto atualizado.
+[2026-12-07 23:54:47]   [proteção] backup ignorado para moto-g35-5g (estado com problema)
+[2026-12-07 23:54:47] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 23:54:47] [proteção] moto-g35-5g: manifesto atualizado.
+[2026-12-07 23:54:51] [proteção] backup atualizado para 205 produto(s).
