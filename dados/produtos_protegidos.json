@@ -1391,6 +1391,25 @@
       "fixado": false
     },
     {
+      "slug": "dell-inspiron-15-i7-16gb-1tb-ssd",
+      "titulo": "Notebook Dell Inspiron 15 (Core i7 · 16GB RAM · 1TB SSD)",
+      "link": "https://lista.mercadolivre.com.br/notebook-dell-inspiron-15-i7-16gb-1tb-ssd?matt_word=renatopenner&matt_tool=86394049",
+      "pagina": "p/dell-inspiron-15-i7-16gb-1tb-ssd.html",
+      "imagem": "img/dell-inspiron-15-i7-16gb-1tb-ssd.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/dell-inspiron-15-i7-16gb-1tb-ssd.html",
+      "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
+          "pagina": "notebooks.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "dock-station-dual-sata-clone",
       "titulo": "Dock Station Duplo HD/SSD SATA 2.5\" e 3.5\" com Botão Clone",
       "link": "https://meli.la/1exPsGo",
