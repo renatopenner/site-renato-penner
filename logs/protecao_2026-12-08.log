@@ -212,3 +212,9 @@
 [2026-12-08 08:53:01] [proteção] xiaomi-15: manifesto atualizado.
 [2026-12-08 08:53:04] [proteção] backup atualizado para 205 produto(s).
 [2026-12-08 08:53:06] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-12-08 09:03:35] [proteção] OK: todos os produtos protegidos estão no site.
+[2026-12-08 09:18:20]   [proteção] backup ignorado para air-fryer-mondial-family-4l-afn-40-bi (estado com problema)
+[2026-12-08 09:18:21] [proteção] backup atualizado para 204 produto(s).
+[2026-12-08 09:18:22] [proteção] PROBLEMA: air-fryer-mondial-family-4l-afn-40-bi / pagina_link_divergente / esperado https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fproduto%2F3149842521
+[2026-12-08 09:18:22] [proteção] PROBLEMA: air-fryer-mondial-family-4l-afn-40-bi / catalogo_link_divergente / catálogo: https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fbusca%2Fair%2520fryer%2520mondial%2520family%25204l%2520afn%252040%2520bi | esperado: https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Fproduto%2F3149842521
+[2026-12-08 09:18:22] [proteção] 2 problema(s). Rode --restaurar.
