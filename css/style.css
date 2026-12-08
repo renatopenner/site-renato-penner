@@ -294,8 +294,10 @@ background:linear-gradient(135deg,rgba(21,128,61,.12),rgba(21,128,61,.04));borde
 /* --- Cards compactos SOMENTE nos Destaques da página inicial --- */
 #gridDestaques .grid-row{grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}
 #gridDestaques .card{border-radius:14px}
-#gridDestaques .thumb{aspect-ratio:16/10;padding:8px;background:#fff}
-#gridDestaques .thumb img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+#gridDestaques .thumb{aspect-ratio:16/10;padding:0;background:#fff;overflow:hidden}
+#gridDestaques .thumb picture{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#gridDestaques .thumb img{width:100%;height:100%;object-fit:contain;transform:scale(1.18);transition:transform .2s ease}
+#gridDestaques .card:hover .thumb img{transform:scale(1.24)}
 #gridDestaques .badge{font-size:10px;padding:3px 7px;top:7px;left:7px}
 #gridDestaques .body{padding:10px 12px 12px;gap:6px;display:flex;flex-direction:column;flex:1}
 #gridDestaques .cat,#gridDestaques .sub,#gridDestaques .resumo,#gridDestaques .preco{display:none}
