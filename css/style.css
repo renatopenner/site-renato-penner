@@ -105,7 +105,7 @@ transition:transform .15s,background .15s}
 .direta-estoque{display:inline-block;background:var(--chip-on-fundo);border:1px solid var(--verde);color:var(--verde);
 font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
 .thumb img.foto-cheia{object-fit:cover;padding:0;filter:none}
-.thumb img{width:100%;height:100%;object-fit:contain;padding:22px;filter:none}
+.thumb img{width:100%;height:100%;object-fit:contain;padding:4px;filter:none}
 .thumb .sem{color:var(--placeholder);font-size:12px;font-weight:700;letter-spacing:.08em}
 .thumb .ph{width:62%;height:auto;opacity:.55}
 .badge{position:absolute;top:12px;left:12px;background:rgba(8,19,31,.82);border:1px solid rgba(255,255,255,.16);
@@ -142,11 +142,12 @@ font-size:14px;padding:12px 16px;border-radius:11px;border:0;cursor:pointer}
 .sec h2{font-size:26px;letter-spacing:-.01em}
 .sec p{color:var(--texto-sub);margin-top:6px;max-width:720px}
 .prod{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;padding:44px 0 30px;align-items:start}
-.prod .foto{background:linear-gradient(180deg,var(--foto1),var(--foto2));border:1px solid var(--card-borda);
-border-radius:20px;padding:26px;display:flex;align-items:center;justify-content:center;min-height:380px}
+.prod .foto{background:#fff;border:1px solid var(--card-borda);
+border-radius:20px;padding:10px;display:flex;align-items:center;justify-content:center;min-height:380px;overflow:hidden}
 .prod .foto.foto-cheia{padding:0;overflow:hidden;align-items:stretch}
 .prod .foto.foto-cheia img{width:100%;height:100%;max-height:460px;object-fit:cover;border-radius:20px;filter:none}
-.prod .foto img{max-width:100%;max-height:430px;object-fit:contain;filter:none}
+.prod .foto picture{width:100%;display:flex;align-items:center;justify-content:center}
+.prod .foto img{width:100%;max-width:100%;max-height:450px;object-fit:contain;filter:none}
 .prod h1{font-size:34px;margin-top:8px}
 .prod .pmeta{color:var(--texto-sub);margin:10px 0 18px}
 .box{background:var(--card);border:1px solid var(--card-borda);border-radius:14px;padding:16px 18px;margin:14px 0;

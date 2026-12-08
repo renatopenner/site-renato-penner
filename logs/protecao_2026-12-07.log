@@ -284,3 +284,7 @@
 [2026-12-07 22:05:58] [proteção] manifesto com 205 produtos (1 novos).
 [2026-12-07 22:06:15] [proteção] tudo certo: nenhum produto removido.
 [2026-12-07 22:06:20] [proteção] backup atualizado para 205 produto(s).
+[2026-12-07 22:13:12]   [proteção] backup ignorado para ssd-sata-240-adata (estado com problema)
+[2026-12-07 22:13:12] [proteção] backup atualizado para 204 produto(s).
+[2026-12-07 22:13:13] [proteção] PROBLEMA: ssd-sata-240-adata / imagem_trocada / img/ssd-sata-240-adata.jpg (hash diferente do fixado)
+[2026-12-07 22:13:13] [proteção] 1 problema(s). Rode --restaurar.
