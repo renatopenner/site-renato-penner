@@ -2,7 +2,11 @@
 [2026-12-10 08:14:24] [proteção] manifesto com 204 produtos (0 novos).
 [2026-12-10 08:14:29] [proteção] tudo certo: nenhum produto removido.
 [2026-12-10 08:14:41] [proteção] backup atualizado para 204 produto(s).
+<<<<<<< Updated upstream
 [2026-12-10 21:08:15]   [proteção] novo produto registrado: tomada-inteligente-tuya-wifi-16a
 [2026-12-10 21:08:17] [proteção] manifesto com 205 produtos (1 novos).
 [2026-12-10 21:08:20] [proteção] tudo certo: nenhum produto removido.
 [2026-12-10 21:08:29] [proteção] backup atualizado para 205 produto(s).
+=======
+[2026-12-10 08:14:49] [proteção] OK: todos os produtos protegidos estão no site.
+>>>>>>> Stashed changes
