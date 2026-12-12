@@ -2,9 +2,9 @@
 <html class="dark" lang="pt-BR">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Calculadora de Consumo de Energia — Penner Tech</title>
-<meta name="description" content="Descubra em segundos quanto o seu aparelho gasta por mês e por ano na conta de luz. Calculadora gratuita da Penner Tech."/>
+<meta name="description" content="Monte a lista dos seus aparelhos e descubra quanto eles gastam por mês e por ano na conta de luz. Calculadora gratuita da Penner Tech."/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
@@ -17,228 +17,275 @@
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
-  body{
-    font-family:'Inter',system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt);
-    -webkit-font-smoothing:antialiased; min-height:100dvh; display:flex; flex-direction:column; align-items:center;
-  }
-  .wrap{width:100%; max-width:480px; padding:0 16px 32px; flex:1}
-  header{width:100%; background:#151b2a; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:20}
-  .header-in{max-width:480px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:10px 16px}
-  .brand{display:flex; align-items:center; gap:8px; font-weight:700; letter-spacing:-.01em}
-  .bolt{font-size:22px; line-height:1}
-  .chip{padding:2px 10px; border-radius:999px; background:rgba(16,185,129,.15); color:var(--green-l); font-size:11px; font-weight:500}
-  h1{font-size:28px; line-height:36px; letter-spacing:-.02em; font-weight:700; margin:24px 0 4px}
-  .sub{color:var(--muted); font-size:14px; margin:0 0 20px}
-  .card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px;
-        box-shadow:0 8px 24px rgba(0,0,0,.28); margin-bottom:16px}
-  label{display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:500;
-        color:var(--muted); margin-bottom:8px; letter-spacing:.01em}
-  label .tag{color:var(--amber); font-size:11px}
-  .field{display:flex; align-items:center; gap:8px; background:var(--input); border:1px solid rgba(148,163,184,.2);
-         border-radius:12px; padding:12px 14px; transition:border-color .2s, box-shadow .2s; margin-bottom:16px}
-  .field:focus-within{border-color:var(--green); box-shadow:0 0 0 3px rgba(16,185,129,.18)}
-  .field .ic{color:var(--green-l); font-size:20px}
-  .field input{flex:1; min-width:0; background:transparent; border:0; outline:none; color:var(--txt);
-               font-size:16px; font-variant-numeric:tabular-nums; font-family:inherit}
-  .field .unit{color:var(--muted); font-size:12px; white-space:nowrap}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);
+       -webkit-font-smoothing:antialiased;min-height:100dvh;display:flex;flex-direction:column;align-items:center}
+  .wrap{width:100%;max-width:520px;padding:0 16px 40px;flex:1}
+  header{width:100%;background:#151b2a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .header-in{max-width:520px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:10px 16px}
+  .brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:-.01em}
+  .chip{padding:2px 10px;border-radius:999px;background:rgba(16,185,129,.15);color:var(--green-l);font-size:11px;font-weight:500}
+  h1{font-size:26px;line-height:34px;letter-spacing:-.02em;font-weight:700;margin:22px 0 4px}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 18px;line-height:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;
+        box-shadow:0 8px 24px rgba(0,0,0,.28);margin-bottom:14px}
+  h2{font-size:15px;font-weight:600;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+  h2 .material-symbols-outlined{font-size:18px;color:var(--green-l)}
+  label{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-bottom:6px;letter-spacing:.01em}
+  .field{display:flex;align-items:center;gap:8px;background:var(--input);border:1px solid rgba(148,163,184,.2);
+         border-radius:10px;padding:10px 12px;transition:border-color .2s,box-shadow .2s}
+  .field:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(16,185,129,.18)}
+  .field input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:var(--txt);
+               font-size:15px;font-variant-numeric:tabular-nums;font-family:inherit}
+  .field .unit{color:var(--muted);font-size:11px;white-space:nowrap}
   input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
   input[type=number]{-moz-appearance:textfield}
-  .result{background:var(--green); color:#04231a; border-radius:12px; padding:24px;
-          box-shadow:0 8px 24px rgba(0,0,0,.28); margin-bottom:16px}
-  .result .top{display:flex; justify-content:space-between; align-items:center; margin-bottom:4px}
-  .result .lbl{font-size:12px; text-transform:uppercase; letter-spacing:.08em; opacity:.8; font-weight:600}
-  .result .badge{background:rgba(4,35,26,.14); border-radius:999px; padding:2px 10px; font-size:11px; font-weight:600;
-                 font-variant-numeric:tabular-nums}
-  .big{font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.02em; font-variant-numeric:tabular-nums}
-  .big small{font-size:14px; font-weight:500; opacity:.85; letter-spacing:0}
-  .split{display:flex; justify-content:space-between; gap:8px; margin-top:14px; padding-top:12px;
-         border-top:1px solid rgba(4,35,26,.15); font-size:12px; font-weight:500; font-variant-numeric:tabular-nums}
-  h2{font-size:18px; font-weight:600; margin:0 0 4px}
-  .row{margin-bottom:16px}
-  .row-top{display:flex; justify-content:space-between; align-items:baseline; font-size:14px; margin-bottom:6px}
-  .row-top .val{font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums}
-  .row-top .val b{font-weight:600}
-  .g{color:var(--green-l)} .r{color:var(--red)}
-  .bar{height:8px; border-radius:999px; background:#2e3544; overflow:hidden; display:flex}
-  .bar i{display:block; height:100%; transition:width .3s ease}
-  .bar .gf{background:var(--green)} .bar .rf{background:var(--red)}
-  .btn{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:14px 16px;
-       border-radius:10px; background:var(--green); color:#04231a; font-weight:600; font-size:15px;
-       border:0; cursor:pointer; text-decoration:none; font-family:inherit}
-  .btn.ghost{background:transparent; color:var(--txt); border:1px solid rgba(148,163,184,.35); font-weight:600}
-  .btn:active{transform:scale(.98)}
-  .hint{font-size:12px; color:var(--muted); line-height:18px; margin:12px 0 0}
-  footer{width:100%; text-align:center; padding:24px 16px; color:var(--muted); font-size:12px}
-  footer a{color:var(--green-l); text-decoration:none}
-  .presets{display:flex; flex-wrap:wrap; gap:8px; margin:-4px 0 16px}
-  .preset{border:1px solid rgba(148,163,184,.28); background:transparent; color:var(--txt); border-radius:999px;
-          padding:6px 12px; font-size:12px; cursor:pointer; font-family:inherit}
+  .grid3{display:grid;grid-template-columns:1fr 96px 84px;gap:8px;align-items:end}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 16px;border-radius:10px;
+       background:var(--green);color:#04231a;font-weight:600;font-size:15px;border:0;cursor:pointer;
+       text-decoration:none;font-family:inherit;margin-top:12px}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid rgba(148,163,184,.35)}
+  .btn:active{transform:scale(.99)}
+  .result{background:var(--green);color:#04231a;border-radius:12px;padding:20px;
+          box-shadow:0 8px 24px rgba(0,0,0,.28);margin-bottom:14px}
+  .result .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.8;font-weight:700}
+  .big{font-size:38px;line-height:1.05;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:2px}
+  .big small{font-size:13px;font-weight:500;opacity:.85;letter-spacing:0}
+  .split{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:10px;
+         border-top:1px solid rgba(4,35,26,.15);font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
+  .item{border-bottom:1px solid rgba(148,163,184,.1);padding:10px 0}
+  .item:last-child{border-bottom:0}
+  .item-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .item-nome{font-size:14px;font-weight:500}
+  .item-det{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}
+  .item-val{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .bar{height:6px;border-radius:999px;background:#2e3544;overflow:hidden;margin-top:6px}
+  .bar i{display:block;height:100%;background:var(--green);transition:width .25s}
+  .del{background:transparent;border:0;color:var(--muted);cursor:pointer;padding:4px;display:flex}
+  .del:hover{color:var(--red)}
+  .empty{color:var(--muted);font-size:13px;text-align:center;padding:18px 0}
+  .presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .preset{border:1px solid rgba(148,163,184,.28);background:transparent;color:var(--txt);border-radius:999px;
+          padding:5px 10px;font-size:11px;cursor:pointer;font-family:inherit}
   .preset:active{transform:scale(.97)}
+  .hint{font-size:11px;color:var(--muted);line-height:17px;margin:10px 0 0}
+  footer{width:100%;text-align:center;padding:22px 16px;color:var(--muted);font-size:12px}
+  footer a{color:var(--green-l);text-decoration:none}
 </style>
 </head>
 <body>
 <header>
   <div class="header-in">
-    <div class="brand"><span class="bolt">⚡</span><span>Penner Tech</span></div>
+    <div class="brand"><span>⚡</span><span>Penner Tech</span></div>
     <span class="chip">Calculadora</span>
   </div>
 </header>
 
 <main class="wrap">
   <h1>Quanto gasta?</h1>
-  <p class="sub">Descubra o custo do seu aparelho na conta de luz</p>
+  <p class="sub">Monte a lista dos seus aparelhos e veja o total na conta de luz.</p>
 
   <section class="card">
-    <label for="potencia"><span>Potência do aparelho (W)</span><span class="tag">Watts</span></label>
+    <h2><span class="material-symbols-outlined">payments</span> Preço da energia</h2>
+    <label for="tarifa">Preço do kWh (R$)</label>
     <div class="field">
-      <span class="ic material-symbols-outlined">bolt</span>
-      <input id="potencia" type="number" inputmode="decimal" min="0" step="10" value="1100" placeholder="1100"/>
-      <span class="unit">W</span>
-    </div>
-
-    <label for="horas"><span>Horas de uso por dia</span><span class="tag">Média diária</span></label>
-    <div class="field">
-      <span class="ic material-symbols-outlined">schedule</span>
-      <input id="horas" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="8" placeholder="8"/>
-      <span class="unit">h/dia</span>
-    </div>
-
-    <label for="tarifa"><span>Preço do kWh (R$)</span><span class="tag">Veja na sua conta</span></label>
-    <div class="field" style="margin-bottom:8px">
-      <span class="ic material-symbols-outlined">payments</span>
-      <span class="unit" style="color:var(--txt)">R$</span>
-      <input id="tarifa" type="number" inputmode="decimal" min="0" step="0.01" value="1.00" placeholder="1,00"/>
+      <span class="unit" style="color:var(--txt);font-size:14px">R$</span>
+      <input id="tarifa" type="number" inputmode="decimal" min="0" step="0.01" value="1.00"/>
       <span class="unit">/kWh</span>
     </div>
+    <p class="hint">Está na sua conta de luz. Se não souber, deixe R$ 1,00 para ter uma ideia.</p>
+  </section>
 
-    <div class="presets">
-      <button class="preset" data-pp="100" data-hh="8">Ventilador 100 W</button>
-      <button class="preset" data-pp="800" data-hh="8">Ar 9.000 BTUs</button>
-      <button class="preset" data-pp="1100" data-hh="8">Ar 12.000 BTUs</button>
-      <button class="preset" data-pp="150" data-hh="24">Geladeira 150 W</button>
-      <button class="preset" data-pp="5500" data-hh="0.5">Chuveiro 30 min</button>
+  <section class="card">
+    <h2><span class="material-symbols-outlined">add_circle</span> Adicionar aparelho</h2>
+    <div class="grid3">
+      <div>
+        <label for="nome">Aparelho</label>
+        <div class="field"><input id="nome" type="text" placeholder="Ex: Ar do quarto" maxlength="28"/></div>
+      </div>
+      <div>
+        <label for="pot">Potência</label>
+        <div class="field"><input id="pot" type="number" inputmode="numeric" min="0" step="10" value="1100" placeholder="1100"/><span class="unit">W</span></div>
+      </div>
+      <div>
+        <label for="hor">Horas/dia</label>
+        <div class="field"><input id="hor" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="8" placeholder="8"/><span class="unit">h</span></div>
+      </div>
     </div>
-    <p class="hint">A potência está na etiqueta atrás do aparelho. Se não achar, use um dos atalhos acima.</p>
+    <div class="presets" id="presets"></div>
+    <button class="btn" id="add"><span class="material-symbols-outlined" style="font-size:20px">add</span> Adicionar à lista</button>
   </section>
 
   <section class="result">
-    <div class="top">
-      <span class="lbl">Custo estimado</span>
-      <span class="badge" id="kwh-mes">264,0 kWh/mês</span>
-    </div>
-    <div class="big"><span id="mes">R$ 264,00</span> <small>por mês</small></div>
+    <div class="lbl">Total estimado</div>
+    <div class="big"><span id="total-mes">R$ 0,00</span> <small>por mês</small></div>
     <div class="split">
-      <span id="dia">R$ 8,80 por dia</span>
-      <span id="ano">R$ 3.168,00 por ano</span>
+      <span id="total-kwh">0,0 kWh/mês</span>
+      <span id="total-ano">R$ 0,00 por ano</span>
     </div>
   </section>
 
   <section class="card">
-    <h2>Comparação rápida</h2>
-    <p class="hint" style="margin:0 0 16px">Todos com 8 h por dia, exceto geladeira (24 h) e chuveiro (30 min).</p>
-    <div id="comparacao"></div>
+    <h2><span class="material-symbols-outlined">list_alt</span> Meus aparelhos <span id="contador" style="color:var(--muted);font-weight:400">(0)</span></h2>
+    <div id="lista"><div class="empty">Nenhum aparelho ainda. Adicione o primeiro acima. 👆</div></div>
+    <button class="btn ghost" id="limpar" style="display:none">Limpar lista</button>
   </section>
 
-  <a class="btn" id="btn-excel" href="/materiais/Calculadora_Consumo_Energia.xlsx" download>
+  <a class="btn ghost" id="btn-excel" href="/materiais/Calculadora_Consumo_Energia.xlsx" download>
     <span class="material-symbols-outlined" style="font-size:20px">download</span>
     <span>Baixar planilha do Excel</span>
   </a>
 
-  <p class="hint">
-    A planilha abre no Excel, Google Planilhas ou LibreOffice e calcula o custo de qualquer aparelho,
-    com a tabela de comparação e dicas para reduzir a conta.
-  </p>
+  <p class="hint">A planilha abre no Excel, Google Planilhas ou LibreOffice, com a tabela de comparação e dicas para reduzir a conta.</p>
 </main>
 
-<footer>
-  Penner Tech · <a href="https://loja.pennertech.com.br" target="_blank" rel="noopener">loja.pennertech.com.br</a>
-</footer>
+<footer>Penner Tech · <a href="https://loja.pennertech.com.br" target="_blank" rel="noopener">loja.pennertech.com.br</a></footer>
 
 <script>
 (function () {
-  var BRL = function (v) {
-    return 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  };
-  var num = function (v, d) {
-    return v.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
-  };
-
-  var elPot = document.getElementById('potencia');
-  var elHor = document.getElementById('horas');
-  var elTar = document.getElementById('tarifa');
-  var elMes = document.getElementById('mes');
-  var elDia = document.getElementById('dia');
-  var elAno = document.getElementById('ano');
-  var elBadge = document.getElementById('kwh-mes');
-  var box = document.getElementById('comparacao');
-
-  var ITENS = [
-    { nome: 'Ventilador de coluna', w: 100, h: 8 },
-    { nome: 'Ar 12.000 BTUs', w: 1100, h: 8 },
-    { nome: 'Geladeira frost free', w: 150, h: 24 },
-    { nome: 'Chuveiro (30 min/dia)', w: 5500, h: 0.5 }
+  var PRESETS = [
+    ['Ar 12.000 BTUs', 1100, 8],
+    ['Ar 9.000 BTUs', 800, 8],
+    ['Ventilador', 100, 8],
+    ['Geladeira', 150, 24],
+    ['Chuveiro', 5500, 0.5],
+    ['Lâmpada LED', 9, 5],
+    ['Máquina de lavar', 500, 1],
+    ['TV', 100, 4],
+    ['Computador', 200, 6],
+    ['Micro-ondas', 1200, 0.5]
   ];
 
-  function calc(w, h, tarifa) {
-    var kwhMes = (w * h * 30) / 1000;
-    return { kwh: kwhMes, mes: kwhMes * tarifa };
+  var CHAVE = 'pennertech.aparelhos.v1';
+  var aparelhos = [];
+
+  var elTar = document.getElementById('tarifa');
+  var elNome = document.getElementById('nome');
+  var elPot = document.getElementById('pot');
+  var elHor = document.getElementById('hor');
+  var lista = document.getElementById('lista');
+  var contador = document.getElementById('contador');
+  var totalMes = document.getElementById('total-mes');
+  var totalAno = document.getElementById('total-ano');
+  var totalKwh = document.getElementById('total-kwh');
+  var btnLimpar = document.getElementById('limpar');
+
+  function brl(v) {
+    return 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function num(v, d) {
+    return v.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function tarifa() {
+    return Math.max(0, parseFloat(elTar.value) || 0);
+  }
+  function kwhDe(a) {
+    return (a.w * a.h * 30) / 1000;
+  }
+
+  function salvar() {
+    try { localStorage.setItem(CHAVE, JSON.stringify(aparelhos)); } catch (e) {}
+  }
+  function carregar() {
+    try {
+      var d = JSON.parse(localStorage.getItem(CHAVE) || '[]');
+      if (Array.isArray(d)) aparelhos = d.filter(function (a) { return a && a.w >= 0; });
+    } catch (e) { aparelhos = []; }
   }
 
   function render() {
+    var t = tarifa();
+    var somaKwh = 0, somaRs = 0;
+    aparelhos.forEach(function (a) {
+      a.kwh = kwhDe(a);
+      a.rs = a.kwh * t;
+      somaKwh += a.kwh;
+      somaRs += a.rs;
+    });
+
+    totalMes.textContent = brl(somaRs);
+    totalAno.textContent = brl(somaRs * 12) + ' por ano';
+    totalKwh.textContent = num(somaKwh, 1) + ' kWh/mês';
+    contador.textContent = '(' + aparelhos.length + ')';
+    btnLimpar.style.display = aparelhos.length ? 'flex' : 'none';
+
+    if (!aparelhos.length) {
+      lista.innerHTML = '<div class="empty">Nenhum aparelho ainda. Adicione o primeiro acima. 👆</div>';
+      return;
+    }
+
+    var maior = Math.max.apply(null, aparelhos.map(function (a) { return a.rs; }).concat([0.01]));
+    var html = '';
+    aparelhos.forEach(function (a, i) {
+      var pct = Math.min(100, (a.rs / maior) * 100);
+      html += '<div class="item">' +
+        '<div class="item-top">' +
+          '<div style="min-width:0">' +
+            '<div class="item-nome">' + escapeHtml(a.nome) + '</div>' +
+            '<div class="item-det">' + a.w + ' W · ' + num(a.h, 1) + ' h/dia · ' + num(a.kwh, 1) + ' kWh/mês</div>' +
+          '</div>' +
+          '<div style="display:flex;align-items:center;gap:6px">' +
+            '<span class="item-val">' + brl(a.rs) + '</span>' +
+            '<button class="del" data-i="' + i + '" aria-label="Remover"><span class="material-symbols-outlined" style="font-size:18px">delete</span></button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></div>' +
+      '</div>';
+    });
+    lista.innerHTML = html;
+
+    Array.prototype.forEach.call(lista.querySelectorAll('.del'), function (b) {
+      b.addEventListener('click', function () {
+        aparelhos.splice(parseInt(b.dataset.i, 10), 1);
+        salvar(); render();
+      });
+    });
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  document.getElementById('add').addEventListener('click', function () {
     var w = Math.max(0, parseFloat(elPot.value) || 0);
     var h = Math.min(24, Math.max(0, parseFloat(elHor.value) || 0));
-    var t = Math.max(0, parseFloat(elTar.value) || 0);
-
-    var kwhDia = (w * h) / 1000;
-    var kwhMes = kwhDia * 30;
-    var custoDia = kwhDia * t;
-    var custoMes = kwhMes * t;
-
-    elMes.textContent = BRL(custoMes);
-    elDia.textContent = BRL(custoDia) + ' por dia';
-    elAno.textContent = BRL(custoMes * 12) + ' por ano';
-    elBadge.textContent = num(kwhMes, 1) + ' kWh/mês';
-
-    var dados = ITENS.map(function (it) { return { nome: it.nome, r: calc(it.w, it.h, t) }; });
-    var maximo = Math.max.apply(null, dados.map(function (d) { return d.r.mes; }).concat([custoMes, 0.01]));
-
-    var html = '';
-    if (custoMes > 0) {
-      html += linha('Seu aparelho', custoMes, kwhMes, maximo, true);
+    if (!w || !h) {
+      alert('Coloque a potência em watts e as horas de uso por dia.');
+      return;
     }
-    dados.forEach(function (d) {
-      html += linha(d.nome, d.r.mes, d.r.kwh, maximo, false);
-    });
-    box.innerHTML = html;
-  }
+    var nome = (elNome.value || '').trim() || ('Aparelho ' + (aparelhos.length + 1));
+    aparelhos.push({ nome: nome, w: w, h: h });
+    elNome.value = '';
+    salvar(); render();
+    if (navigator.vibrate) { navigator.vibrate(15); }
+  });
 
-  function linha(nome, custo, kwh, maximo, destaque) {
-    var pct = Math.min(100, (custo / maximo) * 100);
-    var cor = custo > maximo * 0.5 ? 'rf' : 'gf';
-    var cls = custo > maximo * 0.5 ? 'r' : 'g';
-    return '<div class="row">' +
-      '<div class="row-top"><span' + (destaque ? ' style="font-weight:600"' : '') + '>' + nome + '</span>' +
-      '<span class="val">' + num(kwh, 1) + ' kWh · <b class="' + cls + '">' + BRL(custo) + '/mês</b></span></div>' +
-      '<div class="bar"><i class="' + cor + '" style="width:' + pct.toFixed(1) + '%"></i></div>' +
-      '</div>';
-  }
+  btnLimpar.addEventListener('click', function () {
+    if (confirm('Apagar todos os aparelhos da lista?')) {
+      aparelhos = [];
+      salvar(); render();
+    }
+  });
 
-  [elPot, elHor, elTar].forEach(function (el) { el.addEventListener('input', render); });
+  elTar.addEventListener('input', render);
 
-  Array.prototype.forEach.call(document.querySelectorAll('.preset'), function (b) {
+  var box = document.getElementById('presets');
+  PRESETS.forEach(function (p) {
+    var b = document.createElement('button');
+    b.className = 'preset';
+    b.type = 'button';
+    b.textContent = p[0];
     b.addEventListener('click', function () {
-      elPot.value = b.dataset.pp;
-      elHor.value = b.dataset.hh;
-      render();
+      elNome.value = p[0];
+      elPot.value = p[1];
+      elHor.value = p[2];
+      elNome.focus();
     });
+    box.appendChild(b);
   });
 
-  // botão do Excel: baixa o arquivo e, se estiver offline, avisa
-  document.getElementById('btn-excel').addEventListener('click', function (ev) {
-    var link = this.getAttribute('href');
-    if (!link) { ev.preventDefault(); }
-  });
-
+  carregar();
   render();
 })();
 </script>
