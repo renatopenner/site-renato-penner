@@ -29,6 +29,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png?v=c11102d6">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=8f32fdca">
 <link rel="stylesheet" href="css/style.css?v=20261207i">
+<link rel="stylesheet" href="css/stitch-loja.css?v=1">
 
 
 <script>
@@ -189,6 +190,7 @@
       <a href="casa.html" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px;border-radius:12px;background:var(--card,#fff);border:1px solid var(--borda,#e2e8f0);text-decoration:none;color:var(--texto,#0f172a);font-size:12.5px;font-weight:700;text-align:center;"><span style="font-size:22px;">🏡</span><span>Casa &amp; Áudio</span></a>
     </div>
   </section>
+  <div id="pt-amz-quads" class="amz-quad-grid"></div>
   <section class="sec" id="secDestaques"><h2>Destaques</h2><p>O que eu indico primeiro quando alguém me pergunta.</p></section>
   <div id="gridDestaques">
   <div class="grid">
@@ -315,6 +317,8 @@
       <div class="body">
         <span class="cat">Auto &amp; Autopropelidos</span>
         <h3><a href="p/bicicleta-eletrica-ny-s9-2-preta.html" style="color:inherit">Bicicleta Elétrica NY-S9-2 Preta (750W · 48V 12Ah · Aro 16x4.0)</a></h3>
+        <span class="sub">Motor 750W · Bateria Lítio 48V 12Ah · 32 km/h · Autonomia 40–45 km · Pneus 16x4,0"</span>
+        <p class="resumo">Bicicleta elétrica autopropelida NY-S9-2 Preta com motor de 750W, bateria de lítio 48V 12.000mAh, pneus largos 16x4,0", freios mecânicos e capacidade para até 150 kg.</p>
         <div class="compact-foot"><span class="compact-price">R$ 4.599,00</span><a class="compact-btn" href="p/bicicleta-eletrica-ny-s9-2-preta.html">Conferir oferta</a></div>
       </div>
     </article>
@@ -3222,6 +3226,41 @@ padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.5);font:13.5px/1.45 'Segoe 
     var pm = (c.textContent || '').match(/R\$\s*([0-9.]+,[0-9]{2})/);
     c.dataset.priceNum = pm ? parseFloat(pm[1].replace(/\./g,'').replace(',','.')) : 999999;
   });
+
+  
+  var quadMount = document.getElementById('pt-amz-quads');
+  if(quadMount){
+    var quadDefs = [
+      { title: 'Ofertas e Lançamentos', cats: ['auto','perifericos'], link: 'promocoes.html', linkText: 'Ver todas as ofertas →' },
+      { title: 'Notebooks & Produtividade', cats: ['notebooks'], link: 'notebooks.html', linkText: 'Explorar notebooks →' },
+      { title: 'Wi-Fi 7, Monitores & Redes', cats: ['perifericos'], link: 'perifericos.html', linkText: 'Ver periféricos →' },
+      { title: 'Celulares, SSDs & Casa', cats: ['celulares','ssd','casa'], link: 'celulares.html', linkText: 'Ver mais categorias →' }
+    ];
+    quadDefs.forEach(function(q){
+      var pool = combined.filter(function(c){ return q.cats.indexOf(c.getAttribute('data-cat')) >= 0; });
+      // Deduplicate by href
+      var seenH = {};
+      var items = [];
+      for(var i=0;i<pool.length && items.length<4;i++){
+        var a = pool[i].querySelector('h3 a');
+        var img = pool[i].querySelector('img');
+        if(!a || !img) continue;
+        var href = a.getAttribute('href');
+        if(seenH[href]) continue;
+        seenH[href] = true;
+        items.push({ href: href, title: a.textContent.trim(), src: img.getAttribute('src') });
+      }
+      if(!items.length) return;
+      var card = document.createElement('div');
+      card.className = 'amz-quad-card';
+      card.innerHTML = '<h3>' + q.title + '</h3><div class="amz-quad-mini">' +
+        items.map(function(it){
+          return '<a class="amz-quad-item" href="' + it.href + '"><img src="' + it.src + '" alt="" loading="lazy"><span>' + it.title + '</span></a>';
+        }).join('') +
+        '</div><a class="amz-quad-link" href="' + q.link + '">' + q.linkText + '</a>';
+      quadMount.appendChild(card);
+    });
+  }
 
   // 1. Build Amazon / Mercado Livre Horizontal Shelves
   if(shelvesMount){
