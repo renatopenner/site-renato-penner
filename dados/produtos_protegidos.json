@@ -3285,7 +3285,8 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": false
+      "fixado": true,
+      "imagem_sha256": "f1daf82fc738c8e20f3f6ada2e4a1744fc487844d0adcc0afc719e42ec02d353"
     },
     {
       "slug": "roteador-tplink-archer-c6-ac1300-gigabit",
@@ -3319,7 +3320,8 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": false
+      "fixado": true,
+      "imagem_sha256": "d68331efffa3b7a0f97bcb742f228165d5d4c5b8acf0c7c608da8d11bd7aee53"
     },
     {
       "slug": "samsung-galaxy-a07-128gb-4gb",
