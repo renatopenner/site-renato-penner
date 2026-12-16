@@ -3281,6 +3281,10 @@
       "sitemap": "https://loja.pennertech.com.br/p/roteador-huawei-wifi-be3-wifi-7.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
           "pagina": "perifericos.html",
           "grid": "idx:0"
         }
@@ -3316,6 +3320,10 @@
       "sitemap": "https://loja.pennertech.com.br/p/roteador-xiaomi-be5000-wifi-7.html",
       "cartoes": [
         {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
+        {
           "pagina": "perifericos.html",
           "grid": "idx:0"
         }
@@ -3330,6 +3338,10 @@
       "imagem": "img/roteador-xiaomi-wifi-7.png",
       "sitemap": "https://loja.pennertech.com.br/p/roteador-xiaomi-wifi-7.html",
       "cartoes": [
+        {
+          "pagina": "index.html",
+          "grid": "id:gridCatalogo"
+        },
         {
           "pagina": "perifericos.html",
           "grid": "idx:0"
