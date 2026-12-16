@@ -3273,6 +3273,21 @@
       "fixado": false
     },
     {
+      "slug": "roteador-huawei-wifi-be3-wifi-7",
+      "titulo": "Roteador HUAWEI WiFi BE3 3.6 Gbps Dual-Band Wi-Fi 7",
+      "link": "https://meli.la/2TSbK7p",
+      "pagina": "p/roteador-huawei-wifi-be3-wifi-7.html",
+      "imagem": "img/roteador-huawei-wifi-be3-wifi-7.png",
+      "sitemap": "https://loja.pennertech.com.br/p/roteador-huawei-wifi-be3-wifi-7.html",
+      "cartoes": [
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
       "slug": "roteador-tplink-archer-c6-ac1300-gigabit",
       "titulo": "Roteador TP-Link Archer C6 AC1300 Dual Band Gigabit",
       "link": "https://www.awin1.com/cread.php?awinmid=22193&awinaffid=3174371&ued=https%3A%2F%2Fwww.americanas.com.br%2Froteador-tp-link-archer-c6-gigabit-wi-fi-mu-mimo-ac1300%2Fp",
@@ -3293,12 +3308,17 @@
     },
     {
       "slug": "roteador-xiaomi-wifi-7",
-      "titulo": "",
-      "link": "",
+      "titulo": "Roteador Xiaomi Wi-Fi 7 (MLO · Alta Velocidade) — Penner Tech",
+      "link": "https://s.click.aliexpress.com/e/_c37isv9B",
       "pagina": "p/roteador-xiaomi-wifi-7.html",
       "imagem": "img/roteador-xiaomi-wifi-7.png",
-      "sitemap": "",
-      "cartoes": [],
+      "sitemap": "https://loja.pennertech.com.br/p/roteador-xiaomi-wifi-7.html",
+      "cartoes": [
+        {
+          "pagina": "perifericos.html",
+          "grid": "idx:0"
+        }
+      ],
       "fixado": false
     },
     {
