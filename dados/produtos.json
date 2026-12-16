@@ -204,18 +204,6 @@
     "ultima_conferencia": "15/12/2026"
   },
   {
-    "slug": "patinete-eletrico-dobravel-350w",
-    "title": "Patinete Elétrico 350W Dobrável com App Bluetooth",
-    "file": "patinete-eletrico-dobravel-350w.html",
-    "cat": "Mercado Livre · Mais Vendido · 4º em Elétricos",
-    "link": "https://meli.la/1zdtX1P",
-    "preco_de": "R$ 1.999,90",
-    "preco_por": "R$ 1.035,40",
-    "preco_cartao": "ou R$ 1.089,90 em outros meios / até 10x",
-    "cupom": "",
-    "ultima_conferencia": "15/12/2026"
-  },
-  {
     "slug": "ssd-nvme-1tb-sandisk",
     "title": "SSD NVMe 1 TB SanDisk",
     "file": "ssd-nvme-1tb-sandisk.html",
@@ -500,18 +488,6 @@
     "preco_de": "R$ 216,00",
     "preco_por": "R$ 65,60",
     "preco_cartao": "3x R$ 21,87 sem juros",
-    "cupom": "",
-    "ultima_conferencia": "15/12/2026"
-  },
-  {
-    "slug": "patinete-eletrico-gm5",
-    "title": "Patinete Elétrico GM5 P1 Preto Dobrável",
-    "file": "patinete-eletrico-gm5.html",
-    "cat": "Mercado Livre",
-    "link": "https://meli.la/2tLEqgs",
-    "preco_de": "R$ 3.165,00",
-    "preco_por": "R$ 1.260,03",
-    "preco_cartao": "24x R$ 52,50 sem juros",
     "cupom": "",
     "ultima_conferencia": "15/12/2026"
   },
@@ -2494,5 +2470,77 @@
     "preco_cartao": "",
     "cupom": "",
     "ultima_conferencia": "15/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-gm5-p5-350w-ipx4",
+    "title": "Patinete Elétrico GM5 P5 Dobrável 350W com Bluetooth e Suspensão Dupla",
+    "file": "patinete-eletrico-gm5-p5-350w-ipx4.html",
+    "cat": "Mercado Livre · 70% OFF · Nota 4.9",
+    "link": "https://meli.la/2GRDNzK",
+    "preco_de": "R$ 5.665,00",
+    "preco_por": "R$ 1.699,50",
+    "preco_cartao": "18x R$ 94,42 sem juros",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-honeywhale-m2-max-ipx4",
+    "title": "Patinete Elétrico Honeywhale HW-M2 Max 500W Suspensão Dupla IPX4",
+    "file": "patinete-eletrico-honeywhale-m2-max-ipx4.html",
+    "cat": "Mercado Livre · Mais Vendido · Loja Oficial",
+    "link": "https://meli.la/2ZPoTJZ",
+    "preco_de": "R$ 4.331,67",
+    "preco_por": "R$ 2.199,00",
+    "preco_cartao": "18x R$ 122,17 sem juros",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-trailforge-800w-ip54",
+    "title": "Patinete Elétrico Trailforge 800W 45 km Autonomia IP54 Suporta 150 kg",
+    "file": "patinete-eletrico-trailforge-800w-ip54.html",
+    "cat": "Mercado Livre · 41% OFF · IP54 · 150 kg",
+    "link": "https://meli.la/2Ew5GFy",
+    "preco_de": "R$ 3.899,00",
+    "preco_por": "R$ 2.300,41",
+    "preco_cartao": "18x R$ 151,15",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-honeywhale-m2-max-b-ipx4",
+    "title": "Patinete Elétrico Honeywhale M2 MAX-B 500W com Banco 32 km IPX4",
+    "file": "patinete-eletrico-honeywhale-m2-max-b-ipx4.html",
+    "cat": "Mercado Livre · 15º em Elétricos · +1000 Vendidos",
+    "link": "https://meli.la/2Cqps1s",
+    "preco_de": "R$ 5.165,00",
+    "preco_por": "R$ 2.599,00",
+    "preco_cartao": "18x R$ 144,39 sem juros",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-tluokm-350w-ip54",
+    "title": "Patinete Elétrico Dobrável Tluokm 350W Pneu Antipinchadura IP54 Bluetooth",
+    "file": "patinete-eletrico-tluokm-350w-ip54.html",
+    "cat": "Mercado Livre · IP54 · Pneu Antifuro",
+    "link": "https://meli.la/29Nng88",
+    "preco_de": "",
+    "preco_por": "R$ 2.988,00",
+    "preco_cartao": "12x R$ 249,00 sem juros",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
+  },
+  {
+    "slug": "patinete-eletrico-kukirin-g2-800w-ipx4",
+    "title": "Patinete Elétrico KuKirin G2 800W 45 km/h 55 km Autonomia Pneu 10\" IPX4",
+    "file": "patinete-eletrico-kukirin-g2-800w-ipx4.html",
+    "cat": "Mercado Livre · Alta Performance · IPX4",
+    "link": "https://meli.la/12RcpYm",
+    "preco_de": "",
+    "preco_por": "R$ 4.699,00",
+    "preco_cartao": "12x R$ 391,58 sem juros",
+    "cupom": "",
+    "ultima_conferencia": "16/12/2026"
   }
 ]

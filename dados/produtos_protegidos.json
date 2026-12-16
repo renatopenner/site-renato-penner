@@ -1,7 +1,7 @@
 {
   "descricao": "Produtos que NUNCA podem sumir do site.",
   "versao": 1,
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "produtos": [
     {
       "slug": "acer-aspire-16-core-ultra-5",
@@ -3074,12 +3074,12 @@
       "fixado": false
     },
     {
-      "slug": "patinete-eletrico-dobravel-350w",
-      "titulo": "Patinete Elétrico 350W Dobrável com App Bluetooth",
-      "link": "https://meli.la/1zdtX1P",
-      "pagina": "p/patinete-eletrico-dobravel-350w.html",
-      "imagem": "img/patinete-eletrico-dobravel-350w.jpg",
-      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-dobravel-350w.html",
+      "slug": "patinete-eletrico-gm5-p5-350w-ipx4",
+      "titulo": "Patinete Elétrico GM5 P5 Dobrável 350W com Bluetooth e Suspensão Dupla",
+      "link": "https://meli.la/2GRDNzK",
+      "pagina": "p/patinete-eletrico-gm5-p5-350w-ipx4.html",
+      "imagem": "img/patinete-eletrico-gm5-p5-350w-ipx4.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-gm5-p5-350w-ipx4.html",
       "cartoes": [
         {
           "pagina": "promocoes.html",
@@ -3093,12 +3093,12 @@
       "fixado": false
     },
     {
-      "slug": "patinete-eletrico-gm5",
-      "titulo": "Patinete Elétrico GM5 P1 Preto Dobrável",
-      "link": "https://meli.la/2tLEqgs",
-      "pagina": "p/patinete-eletrico-gm5.html",
-      "imagem": "img/patinete-gm5-p1.jpg",
-      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-gm5.html",
+      "slug": "patinete-eletrico-honeywhale-m2-max-b-ipx4",
+      "titulo": "Patinete Elétrico Honeywhale M2 MAX-B 500W com Banco 32 km IPX4",
+      "link": "https://meli.la/2Cqps1s",
+      "pagina": "p/patinete-eletrico-honeywhale-m2-max-b-ipx4.html",
+      "imagem": "img/patinete-eletrico-honeywhale-m2-max-b-ipx4.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-honeywhale-m2-max-b-ipx4.html",
       "cartoes": [
         {
           "pagina": "promocoes.html",
@@ -3109,8 +3109,75 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": true,
-      "imagem_sha256": "77a202c195e120c396c0768447edaf80e7985ee951ab1e38c5511fbe53be31af"
+      "fixado": false
+    },
+    {
+      "slug": "patinete-eletrico-honeywhale-m2-max-ipx4",
+      "titulo": "Patinete Elétrico Honeywhale HW-M2 Max 500W Suspensão Dupla IPX4",
+      "link": "https://meli.la/2ZPoTJZ",
+      "pagina": "p/patinete-eletrico-honeywhale-m2-max-ipx4.html",
+      "imagem": "img/patinete-eletrico-honeywhale-m2-max-ipx4.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-honeywhale-m2-max-ipx4.html",
+      "cartoes": [
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "patinete-eletrico-kukirin-g2-800w-ipx4",
+      "titulo": "Patinete Elétrico KuKirin G2 800W 45 km/h 55 km Autonomia Pneu 10\" IPX4",
+      "link": "https://meli.la/12RcpYm",
+      "pagina": "p/patinete-eletrico-kukirin-g2-800w-ipx4.html",
+      "imagem": "img/patinete-eletrico-kukirin-g2-800w-ipx4.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-kukirin-g2-800w-ipx4.html",
+      "cartoes": [
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "patinete-eletrico-tluokm-350w-ip54",
+      "titulo": "Patinete Elétrico Dobrável Tluokm 350W Pneu Antipinchadura IP54 Bluetooth",
+      "link": "https://meli.la/29Nng88",
+      "pagina": "p/patinete-eletrico-tluokm-350w-ip54.html",
+      "imagem": "img/patinete-eletrico-tluokm-350w-ip54.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-tluokm-350w-ip54.html",
+      "cartoes": [
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
+    },
+    {
+      "slug": "patinete-eletrico-trailforge-800w-ip54",
+      "titulo": "Patinete Elétrico Trailforge 800W 45 km Autonomia IP54 Suporta 150 kg",
+      "link": "https://meli.la/2Ew5GFy",
+      "pagina": "p/patinete-eletrico-trailforge-800w-ip54.html",
+      "imagem": "img/patinete-eletrico-trailforge-800w-ip54.jpg",
+      "sitemap": "https://loja.pennertech.com.br/p/patinete-eletrico-trailforge-800w-ip54.html",
+      "cartoes": [
+        {
+          "pagina": "promocoes.html",
+          "grid": "idx:0"
+        },
+        {
+          "pagina": "auto.html",
+          "grid": "idx:0"
+        }
+      ],
+      "fixado": false
     },
     {
       "slug": "poco-f7-pro",
