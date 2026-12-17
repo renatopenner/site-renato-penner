@@ -843,7 +843,8 @@
           "grid": "idx:0"
         }
       ],
-      "fixado": false
+      "fixado": true,
+      "imagem_sha256": "172f1af76e463db749a946174783991e517a833dfde0b3041026f7e9c054590b"
     },
     {
       "slug": "camera-canon-eos-r7",
